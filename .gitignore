@@ -46,3 +46,14 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# Python local environment
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/dist/
+
+# Locally held third-party leaflet PDFs and extracted full text
+/data/raw/pils/
+/data/processed/

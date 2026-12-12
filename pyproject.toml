@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medileaf"
+version = "0.1.0"
+description = "Patient information leaflet corpus and page-aware extraction"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["PyMuPDF==1.27.2.3", "Pillow>=10,<14"]
+ocr = ["PyMuPDF==1.27.2.3", "Pillow>=10,<14", "winocr==0.0.15; sys_platform == 'win32'"]
+
+[project.scripts]
+medileaf = "medileaf.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
