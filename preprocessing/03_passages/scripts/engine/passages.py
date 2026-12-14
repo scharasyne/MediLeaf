@@ -229,12 +229,12 @@ def normalized(s):
     return re.sub(r" {2,}", " ", s.replace("\u00ad", "")).strip()
 
 
-def sections(items):
+def sections(items, is_heading=heading):
     groups = []
     i = 0
     while i < len(items):
         a = items[i]
-        if not a.table and heading(a.text):
+        if not a.table and is_heading(a.text):
             title = a.text
             while (
                 i + 1 < len(items)
@@ -414,7 +414,7 @@ def product(m):
     )
 
 
-def build(doc, pdf_path, vision, count):
+def build(doc, pdf_path, vision, count, *, refined=False):
     lid = doc["leaflet_id"]
     digest = doc["source_pdf_sha256"]
     check(sha256(pdf_path.read_bytes()).hexdigest() == digest, lid)
@@ -462,7 +462,12 @@ def build(doc, pdf_path, vision, count):
     )
     check(sorted(offsets) == list(range(len(source))), lid)
     reading = "".join(source[i] for i in offsets)
-    groups = sections(items)
+    if refined:
+        from .refine import clinical_pack, combine, join_headings, refined_heading
+
+        groups = sections(items, refined_heading)
+    else:
+        groups = sections(items)
     titles = {fingerprint(t.lower()) for t, _ in groups if t}
     titles.update(
         fingerprint(a.text.lower())
@@ -489,11 +494,23 @@ def build(doc, pdf_path, vision, count):
             audit["unassigned_heading_candidates"] = possible
             audit["flags"].append("check_section_boundaries")
     chunks = []
+    if refined:
+        groups = join_headings(groups)
+    segment = clinical_pack if refined else pack
     for j, (title, group) in enumerate(groups, 1):
-        for start, s in pack(title, group, count, reading):
+        for start, s in segment(title, group, count, reading):
+            context = {}
+            if refined and title and len(group) > 1:
+                context = {
+                    "heading_lines": group[0].text.splitlines(),
+                    "heading_spans": spans_for(
+                        offsets[group[0].start : group[1].start]
+                    ),
+                }
             chunks.append(
                 dict(
                     base,
+                    **context,
                     chunk_id=f"{lid}-{len(chunks) + 1:04}",
                     section_id=j,
                     section_heading=title,
@@ -504,6 +521,8 @@ def build(doc, pdf_path, vision, count):
             )
     check(chunks and chunks[0]["start"] == 0, lid)
     check({c["section_id"] for c in chunks} == set(range(1, len(groups) + 1)), lid)
+    if refined:
+        chunks = combine(chunks, count)
     for i, c in enumerate(chunks):
         start = c["start"]
         end = c["end"] = chunks[i + 1]["start"] if i + 1 < len(chunks) else len(source)
@@ -661,8 +680,9 @@ def publish(root, out, rows, reports, count):
         [json.loads(l) for l in target.read_text().splitlines()] == subset,
         "JSONL roundtrip",
     )
-    dest = root / "reports"
-    with (dest / "passage_review.csv").open("w", newline="") as stream:
+    dest = root / "preprocessing/03_passages/history/reports"
+    dest.mkdir(parents=True, exist_ok=True)
+    with (root / "preprocessing/01_selection/inputs/previous_selection.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(
             [
@@ -706,7 +726,7 @@ def publish(root, out, rows, reports, count):
     summary = [
         "# Passage quality control",
         "",
-        "Draft for manual review. The 100-leaflet subset is provisional. See [selection and methods](../docs/passages.md).",
+        "Draft for manual review. The 100-leaflet subset is provisional. See [selection and methods](../README.md).",
         "",
         "| Measure | Selected | Full pool |",
         "|---|---:|---:|",
@@ -766,7 +786,7 @@ def publish(root, out, rows, reports, count):
             "",
             "PDF hashes, page counts, page slices, complete canonical span coverage, non-formatting character retention, detected section coverage, required product fields, unique chunk IDs and token recounts passed. These checks cannot prove PDF completeness or correct clinical meaning.",
             "",
-            "The [review queue](passage_review.csv) lists every document. P0 identifies confirmed problems, P1 possible clinical differences or missing content, P2 other layout or extraction flags and P3 remaining documents. Independent OCR is noisy. Differences are review prompts and agreement cannot rule out errors. Inspect the original render before accepting a passage.",
+            "The [review queue](../../../01_selection/inputs/previous_selection.csv) lists every document. P0 identifies confirmed problems, P1 possible clinical differences or missing content, P2 other layout or extraction flags and P3 remaining documents. Independent OCR is noisy. Differences are review prompts and agreement cannot rule out errors. Inspect the original render before accepting a passage.",
             "",
             "Local audit.json contains page evidence and duplicates.json lists matching chunk IDs across the pool. Repeated content remains in both datasets.",
         ]
@@ -786,9 +806,7 @@ def priority(flags):
     return "P2" if flags else "P3"
 
 
-def run(root, ids=()):
-    directory = root / "resources/PIL Text Extraction"
-    vision = root / "tmp/pdfs/vision"
+def token_counter():
     candidates = (
         [Path(os.environ["MEDILEAF_TOKENIZER"])]
         if "MEDILEAF_TOKENIZER" in os.environ
@@ -805,6 +823,13 @@ def run(root, ids=()):
     def count(s):
         return len(tokenizer.encode(s, add_special_tokens=False).ids)
 
+    return count
+
+
+def run(root, ids=()):
+    directory = root / "resources/PIL Text Extraction"
+    vision = root / "preprocessing/01_selection/inputs/vision"
+    count = token_counter()
     rows, reports = [], {}
     for path in sorted((directory / "step4_direct").glob("*.json")):
         if ids and path.stem not in ids:
@@ -829,7 +854,7 @@ def run(root, ids=()):
             "pages": pages,
         }
     check(len(reports) == (len(ids) if ids else 117), "Incomplete input")
-    out = root / "data/processed" / ("pilot" if ids else "passages")
+    out = root / "preprocessing/03_passages/history" / ("pilot" if ids else "passages")
     out.mkdir(parents=True, exist_ok=True)
     by_text = defaultdict(list)
     for c in rows:

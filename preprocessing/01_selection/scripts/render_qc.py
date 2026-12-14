@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pymupdf
 
-output = Path("tmp/pdfs/vision")
+output = Path(__file__).resolve().parents[1] / "inputs/vision"
 output.mkdir(parents=True, exist_ok=True)
 for source in sorted(Path("resources/PIL Text Extraction/step4_direct").glob("*.json")):
     if sys.argv[1:] and source.stem not in sys.argv[1:]:

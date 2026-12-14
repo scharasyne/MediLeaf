@@ -18,5 +18,12 @@ ocr = ["PyMuPDF==1.27.2.3", "Pillow>=10,<14", "winocr==0.0.15; sys_platform == '
 [project.scripts]
 medileaf = "medileaf.__main__:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+include-package-data = false
+packages = ["medileaf", "medileaf.selection", "medileaf.extraction", "medileaf.engine"]
+
+[tool.setuptools.package-dir]
+medileaf = "src/medileaf"
+"medileaf.selection" = "preprocessing/01_selection/scripts"
+"medileaf.extraction" = "preprocessing/02_extraction/scripts"
+"medileaf.engine" = "preprocessing/03_passages/scripts/engine"

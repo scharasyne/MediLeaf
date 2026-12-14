@@ -24,10 +24,15 @@ def main():
     extraction.add_argument("--native-only", action="store_true", help="Flag scan pages instead of running Windows OCR")
     passages = commands.add_parser("passages", help="Audit and chunk the local Step 4 direct collection")
     passages.add_argument("ids", nargs="*", help="Optional leaflet IDs for an isolated pilot")
+    commands.add_parser("refine", help="Refine all sections of the existing 100-leaflet selection")
     args = parser.parse_args()
     try:
         if args.command == "import-workspace":
             result = import_workspace(args.workspace, args.repo)
+        elif args.command == "refine":
+            from .refine import run
+
+            result = run(args.repo)
         elif args.command == "passages":
             from .passages import run
 

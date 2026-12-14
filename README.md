@@ -1,5 +1,7 @@
 # MediLeaf
 
+The current [English-only preprocessing workflow](preprocessing/README.md) contains the [100-leaflet dataset](preprocessing/04_final/outputs/chunks_100_english.jsonl) and [verification results](preprocessing/04_final/reports/QC.md). The earlier corpus and extraction commands are documented below.
+
 MediLeaf is a patient information leaflet corpus and extraction pipeline for an OTC medication RAG research prototype. The December 2026 release starts from 117 verified-format leaflets. Step 3 selects 59 Philippine FDA OTC leaflets from that pool, and Step 4 extracts page-aware text for the screened set and the full pool.
 
 | Track | Leaflets | Pages | OCR pages | Pages for review |
@@ -16,8 +18,8 @@ MediLeaf is a patient information leaflet corpus and extraction pipeline for an 
 | `data/raw/pils/` | Local PDFs stored once under their SHA-256 hashes |
 | `data/processed/v1/screened/` | Local JSON for the 59-leaflet screened track |
 | `data/processed/v1/direct/` | Local JSON for the 117-leaflet direct track |
-| `reports/` | Extraction results and the page review queue |
-| `docs/` | Implementation guide, source policy, and prior review notes |
+| [Preprocessing](preprocessing/README.md) | Step-specific scripts, datasets, and audit reports |
+| `docs/` | Implementation guide and source policy |
 
 ## Verify the public checkout
 
@@ -51,8 +53,4 @@ python -m medileaf extract --output data/processed/regenerated
 
 For text PDFs on another platform, install `.[pdf]` and run with `--native-only`. Pages needing OCR are marked for follow-up.
 
-The [Step 3 manifest](data/manifests/step3_manifest.csv) records eligibility and source evidence. The [extraction report](reports/extraction_summary.md) and [page review queue](reports/extraction_review_queue.csv) record the outstanding review. See [data access and provenance](docs/data_access.md) for the local payloads and source terms.
-
-## Passage preparation
-
-See the [rebuild instructions and offset conventions](docs/passages.md), [quality report](reports/passage_qc.md) and [manual review queue](reports/passage_review.csv).
+The [Step 3 manifest](data/manifests/step3_manifest.csv) records eligibility and source evidence. The [extraction report](preprocessing/02_extraction/reports/extraction_summary.md) and [page review queue](preprocessing/02_extraction/reports/extraction_review_queue.csv) record the outstanding review. See [data access and provenance](docs/data_access.md) for the local payloads and source terms.

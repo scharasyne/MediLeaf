@@ -57,6 +57,3 @@ __pycache__/
 # Locally held third-party leaflet PDFs and extracted full text
 /data/raw/pils/
 /data/processed/
-
-# Local PDF renders and independent OCR
-/tmp/pdfs/

@@ -1,6 +1,6 @@
 # Passage quality control
 
-Draft for manual review. The 100-leaflet subset is provisional. See [selection and methods](../docs/passages.md).
+Draft for manual review. The 100-leaflet subset is provisional. See [selection and methods](../README.md).
 
 | Measure | Selected | Full pool |
 |---|---:|---:|
@@ -36,6 +36,6 @@ Draft for manual review. The 100-leaflet subset is provisional. See [selection a
 
 PDF hashes, page counts, page slices, complete canonical span coverage, non-formatting character retention, detected section coverage, required product fields, unique chunk IDs and token recounts passed. These checks cannot prove PDF completeness or correct clinical meaning.
 
-The [review queue](passage_review.csv) lists every document. P0 identifies confirmed problems, P1 possible clinical differences or missing content, P2 other layout or extraction flags and P3 remaining documents. Independent OCR is noisy. Differences are review prompts and agreement cannot rule out errors. Inspect the original render before accepting a passage.
+The [review queue](../../../01_selection/inputs/previous_selection.csv) lists every document. P0 identifies confirmed problems, P1 possible clinical differences or missing content, P2 other layout or extraction flags and P3 remaining documents. Independent OCR is noisy. Differences are review prompts and agreement cannot rule out errors. Inspect the original render before accepting a passage.
 
 Local audit.json contains page evidence and duplicates.json lists matching chunk IDs across the pool. Repeated content remains in both datasets.
