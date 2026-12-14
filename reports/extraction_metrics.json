@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "snapshot_version": "step3-v1-2026-12-12",
+  "screened": {
+    "pdfs": 59,
+    "pages": 81,
+    "pages_with_native_text": 45,
+    "pages_with_ocr_text": 36,
+    "pages_ocr_attempted": 38,
+    "pages_flagged_for_review": 67,
+    "pdfs_flagged_for_review": 55,
+    "pages_unreadable_or_partial": 0,
+    "pages_blank": 0
+  },
+  "direct": {
+    "pdfs": 117,
+    "pages": 258,
+    "pages_with_native_text": 196,
+    "pages_with_ocr_text": 62,
+    "pages_ocr_attempted": 64,
+    "pages_flagged_for_review": 127,
+    "pdfs_flagged_for_review": 91,
+    "pages_unreadable_or_partial": 0,
+    "pages_blank": 0
+  },
+  "review_flags_direct": {
+    "verify_ocr_text_against_page": 62,
+    "verify_column_reading_order": 73,
+    "verify_rotated_text_order": 23,
+    "native_and_ocr_text_differ": 9
+  }
+}

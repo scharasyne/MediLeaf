@@ -1,0 +1,4206 @@
+[
+  {
+    "leaflet_id": "PIL-04c6196436c095f3",
+    "source_pdf": "data/raw/pils/04/04c6196436c095f373d8cf242b6aee5a77e0387b786a66a7f0e9c553581cc3b6.pdf",
+    "source_pdf_sha256": "04c6196436c095f373d8cf242b6aee5a77e0387b786a66a7f0e9c553581cc3b6",
+    "source_url": "https://drive.google.com/file/d/1PKJ2ErA6WGHpb3rYUb-kgsO4078h0jMu/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Tusedex",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY34979",
+    "printed_revision": "2022-03-23",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY34979",
+        "brand": "Tusedex",
+        "active_ingredients": "Paracetamol + Phenylephrine Hydrochloride + Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "325 mg/25 mg/10 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-09-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY34979"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY34979 - Tusedex - 325 mg-25 mg-10 mg Capsule.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY34979",
+        "brand": "Tusedex",
+        "active_ingredients": "Paracetamol + Phenylephrine Hydrochloride + Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "325 mg/25 mg/10 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-09-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY34979"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-0559c0b287be92d2",
+    "source_pdf": "data/raw/pils/05/0559c0b287be92d2f8ee4565ec770f55bd8b666f1de433f18101a6a824987441.pdf",
+    "source_pdf_sha256": "0559c0b287be92d2f8ee4565ec770f55bd8b666f1de433f18101a6a824987441",
+    "source_url": "https://drive.google.com/file/d/1Y1s-1PD-Kydd7Xozbfc3CbjzTRi6UBQf/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Anaseran",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY18300",
+    "printed_revision": "2022-09-13",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY18300",
+        "brand": "Anaseran",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-12-27",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY18300"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY18300 - Anaseran - 500 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY18300",
+        "brand": "Anaseran",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-12-27",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY18300"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-0589dac4983771a1",
+    "source_pdf": "data/raw/pils/05/0589dac4983771a19c5c73ed28ba6a490e048f8fcfe6d935801914d003a4bbda.pdf",
+    "source_pdf_sha256": "0589dac4983771a19c5c73ed28ba6a490e048f8fcfe6d935801914d003a4bbda",
+    "source_url": "https://drive.google.com/file/d/1q2j_BCLOIlMrFvLjlVugF4LmDmXtOMJ8/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Simtec",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY48304",
+    "printed_revision": "2023-02-15",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY48304",
+        "brand": "Simtec",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "10mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-08-19",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY48304"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DR-XY48304 - Simtec - 10 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY48304",
+        "brand": "Simtec",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "10mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-08-19",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY48304"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-0998c68fdeb64205",
+    "source_pdf": "data/raw/pils/09/0998c68fdeb6420570872564f80e1900e75505c6aef7242cf842873bdfbe6177.pdf",
+    "source_pdf_sha256": "0998c68fdeb6420570872564f80e1900e75505c6aef7242cf842873bdfbe6177",
+    "source_url": "https://drive.google.com/file/d/14qHMw94EQhgIJRR0RWWAaQo_q4_tdCXh/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY45681",
+    "printed_revision": "2021-08",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY45681",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg / 5 mL Oral Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY45681"
+      },
+      {
+        "product_id": "DRHR-1753",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "100 mg/mL Suspension for Oral Drops (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRHR-1753"
+      },
+      {
+        "product_id": "DRHR-1754",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "120 mg/5 mL Oral Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2036-11-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRHR-1754"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY45681 - Unbranded - 250 mg-5 mL Oral Suspension (Orange Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY45681",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg / 5 mL Oral Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY45681"
+      },
+      {
+        "product_id": "DRHR-1753",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "100 mg/mL Suspension for Oral Drops (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRHR-1753"
+      },
+      {
+        "product_id": "DRHR-1754",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "120 mg/5 mL Oral Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2036-11-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRHR-1754"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-0d4ac7d0018f5233",
+    "source_pdf": "data/raw/pils/0d/0d4ac7d0018f5233b3b76c981bd5bf1c1a2122ebb7a45d861c835d3c496dd7f5.pdf",
+    "source_pdf_sha256": "0d4ac7d0018f5233b3b76c981bd5bf1c1a2122ebb7a45d861c835d3c496dd7f5",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.15151.pdf",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Boots Wind Relief Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 15151",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "emc 15151",
+        "brand": "Boots Wind Relief Tablets",
+        "active_ingredients": "Aluminium hydroxide gel + magnesium hydroxide + simeticone",
+        "registered_strength_and_form": "170 mg as aluminium oxide / 164 mg / 25 mg chewable tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/15151/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/emc 15151 - Boots Wind Relief Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-0efa5646f3931b13",
+    "source_pdf": "data/raw/pils/0e/0efa5646f3931b13e07e408ef36b5a35ac8410d77c289cb846d493f2131148cf.pdf",
+    "source_pdf_sha256": "0efa5646f3931b13e07e408ef36b5a35ac8410d77c289cb846d493f2131148cf",
+    "source_url": "https://drive.google.com/file/d/1KawJL1osWBYqwDmsasqOM48yeqwRcxyI/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Disudrin",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY46248",
+    "printed_revision": "2022-11",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY46248",
+        "brand": "Disudrin",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate",
+        "registered_strength_and_form": "5 mg/1 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-02-08",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY46248"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY46248 - Disudrin - 5 mg-1 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY46248",
+        "brand": "Disudrin",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate",
+        "registered_strength_and_form": "5 mg/1 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-02-08",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY46248"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-137110acd9b80169",
+    "source_pdf": "data/raw/pils/13/137110acd9b80169bbdd80a156e49e85d6aeb9f882cfec3358761aaee372bba8.pdf",
+    "source_pdf_sha256": "137110acd9b80169bbdd80a156e49e85d6aeb9f882cfec3358761aaee372bba8",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.13356.pdf",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Mucogel Suspension",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 13356",
+    "printed_revision": "2022-11",
+    "page_count": 3,
+    "product_mappings": [
+      {
+        "product_id": "emc 13356",
+        "brand": "Mucogel Suspension",
+        "active_ingredients": "Aluminium hydroxide + magnesium hydroxide",
+        "registered_strength_and_form": "220 mg / 195 mg per 5 mL oral suspension",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/13356/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/emc 13356 - Mucogel Suspension.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-195b89535763da3b",
+    "source_pdf": "data/raw/pils/19/195b89535763da3b979f2e8db7c3830a7079f9fa88246aa6eec95ba5b7dcce10.pdf",
+    "source_pdf_sha256": "195b89535763da3b979f2e8db7c3830a7079f9fa88246aa6eec95ba5b7dcce10",
+    "source_url": "https://drive.google.com/file/d/1vSV50E16L1ct5Ag4K4dE2XLtQ3s5Ep1T/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Ambrolem",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7015",
+    "printed_revision": "2024-05-20",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7015",
+        "brand": "Ambrolem",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "30 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-08-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7015"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-7015 - Ambrolem - 30 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7015",
+        "brand": "Ambrolem",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "30 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-08-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7015"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-198d1d388dc9a92e",
+    "source_pdf": "data/raw/pils/19/198d1d388dc9a92e5d6c8933304f25d69ec55b020bb3cbd069ec368382d822d8.pdf",
+    "source_pdf_sha256": "198d1d388dc9a92e5d6c8933304f25d69ec55b020bb3cbd069ec368382d822d8",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.100748.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Imodium SoftGels 2 mg Capsules",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 100748",
+    "printed_revision": "2026-02",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 100748",
+        "brand": "Imodium SoftGels 2 mg Capsules",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg soft capsule",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/100748/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 100748 - Imodium SoftGels 2 mg Capsules.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-1eee2f45376398ba",
+    "source_pdf": "data/raw/pils/1e/1eee2f45376398ba133f107ae534d49ee1093f769b2e38b8be4093e15fe60433.pdf",
+    "source_pdf_sha256": "1eee2f45376398ba133f107ae534d49ee1093f769b2e38b8be4093e15fe60433",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.8329.pdf",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Boots Max Strength Cold & Flu Relief Capsules",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 8329",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "emc 8329",
+        "brand": "Boots Max Strength Cold & Flu Relief Capsules",
+        "active_ingredients": "Paracetamol + caffeine + phenylephrine hydrochloride",
+        "registered_strength_and_form": "500 mg / 25 mg / 6.1 mg hard capsule",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/8329/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/emc 8329 - Boots Max Strength Cold & Flu Relief Capsules.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-23763c9c4917d081",
+    "source_pdf": "data/raw/pils/23/23763c9c4917d0813b660e7d51bcd7eb5199583f509b120af47d6a4a6a5a2c1a.pdf",
+    "source_pdf_sha256": "23763c9c4917d0813b660e7d51bcd7eb5199583f509b120af47d6a4a6a5a2c1a",
+    "source_url": "https://drive.google.com/file/d/17OMGewK_QwlLwySt3prQAjcd68Djgwc-/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY28501",
+    "printed_revision": "2021-04",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY28501",
+        "brand": "None",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "125 mg Rectal Suppository",
+        "route": "Rectal",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-04-03",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY28501"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY28501 - Unbranded - 125 mg Rectal Suppository.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY28501",
+        "brand": "None",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "125 mg Rectal Suppository",
+        "route": "Rectal",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-04-03",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY28501"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-23fb6c256a7e35db",
+    "source_pdf": "data/raw/pils/23/23fb6c256a7e35dbccfeb310dbb213a6d0e6cfcd82ca40d987c8d162b8db0ef6.pdf",
+    "source_pdf_sha256": "23fb6c256a7e35dbccfeb310dbb213a6d0e6cfcd82ca40d987c8d162b8db0ef6",
+    "source_url": "https://drive.google.com/file/d/1dyhHv5nIA-bj48tp89KzFnuc1XXB8fCN/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Mucolem Plus",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7145",
+    "printed_revision": "2018-11-15",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7145",
+        "brand": "Mucolem Plus",
+        "active_ingredients": "Paracetamol/Phenylephrine Hydrochloride/Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "325 mg/25 mg/10 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-01-07",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7145"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-7145 - Mucolem Plus - 325 mg-25 mg-10 mg Capsule.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7145",
+        "brand": "Mucolem Plus",
+        "active_ingredients": "Paracetamol/Phenylephrine Hydrochloride/Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "325 mg/25 mg/10 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-01-07",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7145"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-241a62a9cca02170",
+    "source_pdf": "data/raw/pils/24/241a62a9cca0217023eecc3151cb3505e344114847728e9403e9bed0e933b642.pdf",
+    "source_pdf_sha256": "241a62a9cca0217023eecc3151cb3505e344114847728e9403e9bed0e933b642",
+    "source_url": "https://medsinfoportal.sahpra.org.za/pil/0516c492fe9d9e1684fe5ed093526304.pdf",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Gelusil-S 200 mg / 200 mg / 20 mg Tablets",
+    "language": "English",
+    "country": "South Africa",
+    "primary_product_id": "SAHPRA 241a62",
+    "printed_revision": "2021-05-07",
+    "page_count": 8,
+    "product_mappings": [
+      {
+        "product_id": "SAHPRA 241a62",
+        "brand": "Gelusil-S 200 mg / 200 mg / 20 mg Tablets",
+        "active_ingredients": "Aluminium hydroxide + magnesium hydroxide + simethicone",
+        "registered_strength_and_form": "200 mg / 200 mg / 20 mg tablet",
+        "route": "Oral",
+        "classification": "OTC",
+        "registration_expiry": "",
+        "record_url": "https://medsinfoportal.sahpra.org.za/pil/0516c492fe9d9e1684fe5ed093526304.pdf"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/SAHPRA 241a62 - Gelusil-S 200 mg - 200 mg - 20 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-24491c1c302732de",
+    "source_pdf": "data/raw/pils/24/24491c1c302732de02bb1d47700d677084876dda5a769697fc197e1158ce1582.pdf",
+    "source_pdf_sha256": "24491c1c302732de02bb1d47700d677084876dda5a769697fc197e1158ce1582",
+    "source_url": "https://drive.google.com/file/d/1eMZS31p3D_sYNgZ_XsM45UmfyjwnMi7-/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "One-Cet",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY43686",
+    "printed_revision": "2021-09",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY43686",
+        "brand": "One-Cet",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-09-03",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY43686"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DR-XY43686 - One-Cet - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY43686",
+        "brand": "One-Cet",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-09-03",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY43686"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-28e33271fc45339b",
+    "source_pdf": "data/raw/pils/28/28e33271fc45339b9430e3854e6a17e4f3f659a79d45c6977344bcee258d157e.pdf",
+    "source_pdf_sha256": "28e33271fc45339b9430e3854e6a17e4f3f659a79d45c6977344bcee258d157e",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.8552.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Boots Diarrhoea Relief 2 mg Orodispersible Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 8552",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "emc 8552",
+        "brand": "Boots Diarrhoea Relief 2 mg Orodispersible Tablets",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg orodispersible tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/8552/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 8552 - Boots Diarrhoea Relief 2 mg Orodispersible Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-29002b50c33c5ff9",
+    "source_pdf": "data/raw/pils/29/29002b50c33c5ff9749dc34abc746b2342d751db1b2f3428264a9f1a9fb65711.pdf",
+    "source_pdf_sha256": "29002b50c33c5ff9749dc34abc746b2342d751db1b2f3428264a9f1a9fb65711",
+    "source_url": "https://drive.google.com/file/d/1GbOQZ69-bY6GXV8NnEC-d6CmFrqhjfTQ/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Amectuss",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-525",
+    "printed_revision": "2017-08-01",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-525",
+        "brand": "Amectuss",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "15 mg/ 5mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-09-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-525"
+      },
+      {
+        "product_id": "DRP-664",
+        "brand": "Amectuss",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "30 mg/5 mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2030-02-17",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-664"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-525 - Amectuss - shared leaflet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-2dcb88ed99b468d5",
+    "source_pdf": "data/raw/pils/2d/2dcb88ed99b468d55d4943f04d379dd4427b8533c11923a62510277a5d1c974c.pdf",
+    "source_pdf_sha256": "2dcb88ed99b468d55d4943f04d379dd4427b8533c11923a62510277a5d1c974c",
+    "source_url": "https://medsinfoportal.sahpra.org.za/pil/9ff0927b19932b101f1ea8efcf5ac19e.pdf",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Adco Mayogel Suspension",
+    "language": "English",
+    "country": "South Africa",
+    "primary_product_id": "SAHPRA 2dcb88",
+    "printed_revision": "2023-07-12",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "SAHPRA 2dcb88",
+        "brand": "Adco Mayogel Suspension",
+        "active_ingredients": "Aluminium hydroxide + magnesium trisilicate",
+        "registered_strength_and_form": "600 mg / 600 mg per 15 mL oral suspension",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://medsinfoportal.sahpra.org.za/pil/9ff0927b19932b101f1ea8efcf5ac19e.pdf"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/SAHPRA 2dcb88 - Adco Mayogel Suspension.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-2f25ce5965c47a62",
+    "source_pdf": "data/raw/pils/2f/2f25ce5965c47a620a1ce74e048373120baad9ebfa91e8dbb0d5076d5195c920.pdf",
+    "source_pdf_sha256": "2f25ce5965c47a620a1ce74e048373120baad9ebfa91e8dbb0d5076d5195c920",
+    "source_url": "https://drive.google.com/file/d/1Gf6G8Zzoln1XPzKrXPbTgULwVGLj8X4Z/view?usp=drivesdk",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Monnax Plus",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-2912-05",
+    "printed_revision": "2022-07",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-2912-05",
+        "brand": "Monnax Plus",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide + Simethicone",
+        "registered_strength_and_form": "200 mg/200 mg/25 mg per Chewable Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-2912-05"
+      },
+      {
+        "product_id": "DR-XY26946",
+        "brand": "Monnax Plus",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide + Simethicone",
+        "registered_strength_and_form": "225 mg/200 mg/25 mg per 5 mL Suspension",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-04-20",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY26946"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-2912-05 - Monnax Plus - shared leaflet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-2912-05",
+        "brand": "Monnax Plus",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide + Simethicone",
+        "registered_strength_and_form": "200 mg/200 mg/25 mg per Chewable Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-2912-05"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-2f5d8bfeeff43dec",
+    "source_pdf": "data/raw/pils/2f/2f5d8bfeeff43dec9a470acf7967ecca2fe63c65c90b6352fdf1f22b17452b7b.pdf",
+    "source_pdf_sha256": "2f5d8bfeeff43dec9a470acf7967ecca2fe63c65c90b6352fdf1f22b17452b7b",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.522.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Imodium Classic 2 mg Capsules",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 522",
+    "printed_revision": "2026-02",
+    "page_count": 4,
+    "product_mappings": [
+      {
+        "product_id": "emc 522",
+        "brand": "Imodium Classic 2 mg Capsules",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg capsule",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/522/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 522 - Imodium Classic 2 mg Capsules.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-2fdfb87a842fdf94",
+    "source_pdf": "data/raw/pils/2f/2fdfb87a842fdf940b91f2bba6beba42ea56c82994680de05219aaddafaf6e11.pdf",
+    "source_pdf_sha256": "2fdfb87a842fdf940b91f2bba6beba42ea56c82994680de05219aaddafaf6e11",
+    "source_url": "https://drive.google.com/file/d/17Xa1V1FJmmrSuUYmyeZmtCFB0pBJut7T/view",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Harvimide",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY22591-B",
+    "printed_revision": "2024-07",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY22591-B",
+        "brand": "Harvimide",
+        "active_ingredients": "Loperamide (as hydrochloride)",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC)",
+        "registration_expiry": "2031-03-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY22591-B"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/DR-XY22591-B - Harvimide - 2 mg Capsule.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY22591-B",
+        "brand": "Harvimide",
+        "active_ingredients": "Loperamide (as hydrochloride)",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC)",
+        "registration_expiry": "2031-03-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY22591-B"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-3089b5885cbc3182",
+    "source_pdf": "data/raw/pils/30/3089b5885cbc3182d412ba3c5042143ac72c01ff3272690799a598259529b5ae.pdf",
+    "source_pdf_sha256": "3089b5885cbc3182d412ba3c5042143ac72c01ff3272690799a598259529b5ae",
+    "source_url": "https://drive.google.com/file/d/1gjvfiHoSfR1NAuvmfRCpmtTiuqfUmseE/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Nasalnova",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-11136",
+    "printed_revision": "2022-03",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-11136",
+        "brand": "Nasalnova",
+        "active_ingredients": "Paracetamol + Phenylephrine Hydrochloride + Chlorpheniramine Maleate",
+        "registered_strength_and_form": "500 mg/10 mg/2 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-02-04",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11136"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-11136 - Nasalnova - 500 mg-10 mg-2 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-11136",
+        "brand": "Nasalnova",
+        "active_ingredients": "Paracetamol + Phenylephrine Hydrochloride + Chlorpheniramine Maleate",
+        "registered_strength_and_form": "500 mg/10 mg/2 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-02-04",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11136"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-331d025a095a3ab3",
+    "source_pdf": "data/raw/pils/33/331d025a095a3ab35a226dd56e51c2ef14f658943872ec2188274b2a869bc767.pdf",
+    "source_pdf_sha256": "331d025a095a3ab35a226dd56e51c2ef14f658943872ec2188274b2a869bc767",
+    "source_url": "https://drive.google.com/file/d/19Xa69oHAl47iOQvWq35r6d413gTm8nZa/view",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Ziridim",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-3707-06",
+    "printed_revision": "2023-07-26",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-3707-06",
+        "brand": "Ziridim",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707-06"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707-06 - Ziridim - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-3707-06",
+        "brand": "Ziridim",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707-06"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-3611ce364b06719d",
+    "source_pdf": "data/raw/pils/36/3611ce364b06719dfb0c4e9daa67e55fd37fff826e279a9d9a03c11715428e2b.pdf",
+    "source_pdf_sha256": "3611ce364b06719dfb0c4e9daa67e55fd37fff826e279a9d9a03c11715428e2b",
+    "source_url": "https://drive.google.com/file/d/1lktCgJHy_SyqGuV2LzOMzs6o4YKjpSMX/view?usp=drivesdk",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "United Home Lormide",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-X6084",
+    "printed_revision": "2018-06",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-X6084",
+        "brand": "United Home Lormide",
+        "active_ingredients": "Loperamide Hydrochloride",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-05-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-X6084"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/DR-X6084 - United Home Lormide - 2 mg Capsule.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-X6084",
+        "brand": "United Home Lormide",
+        "active_ingredients": "Loperamide Hydrochloride",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-05-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-X6084"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-36d1059995a4bf72",
+    "source_pdf": "data/raw/pils/36/36d1059995a4bf72b8dd82f3591d8eb2a40269bf36ddc7555edb4e58de7da8b2.pdf",
+    "source_pdf_sha256": "36d1059995a4bf72b8dd82f3591d8eb2a40269bf36ddc7555edb4e58de7da8b2",
+    "source_url": "https://cima.aemps.es/cima/pdfs/p/57623/P_57623.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "CINFATOS ANTITUSIVO 2 mg/ ml SOLUCION ORAL",
+    "language": "Spanish",
+    "country": "Spain",
+    "primary_product_id": "57623",
+    "printed_revision": "2022-06",
+    "page_count": 6,
+    "product_mappings": [
+      {
+        "product_id": "57623",
+        "brand": "CINFATOS ANTITUSIVO 2 mg/ ml SOLUCION ORAL",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "2 mg/mL oral solution",
+        "route": "Oral",
+        "classification": "Nonprescription",
+        "registration_expiry": "",
+        "record_url": "https://cima.aemps.es/cima/dochtml/p/57623/P_57623.html"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/57623 - CINFATOS ANTITUSIVO 2 mg- ml SOLUCION ORAL.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-3cac9a80a32a327b",
+    "source_pdf": "data/raw/pils/3c/3cac9a80a32a327b927f62b7189e9902d48f5a7a1f64d4a8e91c2b061303f59e.pdf",
+    "source_pdf_sha256": "3cac9a80a32a327b927f62b7189e9902d48f5a7a1f64d4a8e91c2b061303f59e",
+    "source_url": "https://drive.google.com/file/d/11clRx1BzSHvRRQvFlQvPsfhvezd_0kI4/view?usp=drivesdk",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-10554",
+    "printed_revision": "2024-07-04",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-10554",
+        "brand": "Unbranded",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g (1% w/w) Cream",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-10-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-10554"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DRP-10554 - Unbranded - 10 mg-g (1% w-w) Cream.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-42772a20052ea8c8",
+    "source_pdf": "data/raw/pils/42/42772a20052ea8c811d6051525a8ce2229900af65129c9870cf0d74a3bea5cca.pdf",
+    "source_pdf_sha256": "42772a20052ea8c811d6051525a8ce2229900af65129c9870cf0d74a3bea5cca",
+    "source_url": "https://drive.google.com/file/d/1bBnsds_MFs0_piIUIEs4tOav7GHXhBHm/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Alagesic",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7860",
+    "printed_revision": "2022-06-10",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7860",
+        "brand": "Alagesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "100 mg/ml Suspension (Orange Flavor)",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-11-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7860"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-7860 - Alagesic - 100 mg-mL Suspension (Orange Flavor).pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-441d12d213d4884c",
+    "source_pdf": "data/raw/pils/44/441d12d213d4884c602bba24aeeeb733b01860dc93f1246ff590ada211c38a5e.pdf",
+    "source_pdf_sha256": "441d12d213d4884c602bba24aeeeb733b01860dc93f1246ff590ada211c38a5e",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.102509.pdf",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Clotrimazole 1% Cream",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 102509",
+    "printed_revision": "2025-10",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 102509",
+        "brand": "Clotrimazole 1% Cream",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g cutaneous cream",
+        "route": "External topical",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/102509/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/emc 102509 - Clotrimazole 1% Cream.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-448e9d5af68c5543",
+    "source_pdf": "data/raw/pils/44/448e9d5af68c55433a735c94ccd5a44509231e615ab12bbbaa6b179b564313a8.pdf",
+    "source_pdf_sha256": "448e9d5af68c55433a735c94ccd5a44509231e615ab12bbbaa6b179b564313a8",
+    "source_url": "https://drive.google.com/file/d/1Hz2Ki8JWbTEaBsQ_lp94kN8fTtjpha4n/view?usp=drivesdk",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Novamet",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-11339",
+    "printed_revision": "2022-10",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-11339",
+        "brand": "Novamet",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "1% w/w Cream",
+        "route": "External topical",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-03-07",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11339"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DRP-11339 - Novamet - 1% w-w Cream.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-11339",
+        "brand": "Novamet",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "1% w/w Cream",
+        "route": "External topical",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-03-07",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11339"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-45125218bc836980",
+    "source_pdf": "data/raw/pils/45/45125218bc8369803ae5eef9b442a6b1de4aab30fef1feabb966d55e575dbd42.pdf",
+    "source_pdf_sha256": "45125218bc8369803ae5eef9b442a6b1de4aab30fef1feabb966d55e575dbd42",
+    "source_url": "https://drive.google.com/file/d/1Xe9aW9PWGk6m7gpCu2Ojc74laOaGwznM/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Cetirilife",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-8727-03",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-8727-03",
+        "brand": "Cetirilife",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "10 mg Film-Coated Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-02-20",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8727-03"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-8727-03 - Cetirilife - 10 mg Film-Coated Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-8727-03",
+        "brand": "Cetirilife",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "10 mg Film-Coated Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-02-20",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8727-03"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-45a152bb25fedba1",
+    "source_pdf": "data/raw/pils/45/45a152bb25fedba1c91d04c51dabd90b2b43235c59e509b996d3e2dc75dc8613.pdf",
+    "source_pdf_sha256": "45a152bb25fedba1c91d04c51dabd90b2b43235c59e509b996d3e2dc75dc8613",
+    "source_url": "https://cima.aemps.es/cima/pdfs/p/83679/P_83679.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "INTERTOS 15 MG COMPRIMIDOS",
+    "language": "Spanish",
+    "country": "Spain",
+    "primary_product_id": "83679",
+    "printed_revision": "2020-06",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "83679",
+        "brand": "INTERTOS 15 MG COMPRIMIDOS",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "15 mg tablet",
+        "route": "Oral",
+        "classification": "Nonprescription",
+        "registration_expiry": "",
+        "record_url": "https://cima.aemps.es/cima/dochtml/p/83679/P_83679.html"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/83679 - INTERTOS 15 MG COMPRIMIDOS.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-470af3472797d2a2",
+    "source_pdf": "data/raw/pils/47/470af3472797d2a214f9af47698131ed594e1b38cc14dd3198147ada739c6015.pdf",
+    "source_pdf_sha256": "470af3472797d2a214f9af47698131ed594e1b38cc14dd3198147ada739c6015",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.2086.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Bisalax 5 mg Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 2086",
+    "printed_revision": "2024-03",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "emc 2086",
+        "brand": "Bisalax 5 mg Tablets",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg gastro-resistant tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/2086/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 2086 - Bisalax 5 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-48af773e5e661f92",
+    "source_pdf": "data/raw/pils/48/48af773e5e661f9283dd697c0b99dda5b2eeecf4f645d7498b1dccdd32e511c4.pdf",
+    "source_pdf_sha256": "48af773e5e661f9283dd697c0b99dda5b2eeecf4f645d7498b1dccdd32e511c4",
+    "source_url": "https://drive.google.com/file/d/163BpED_8Q64k7Q-JnMdRFzea23_SPYTg/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Bioflu",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-13914",
+    "printed_revision": "2023-06",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-13914",
+        "brand": "Bioflu",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate + Paracetamol",
+        "registered_strength_and_form": "2.5 mg/ 500 mcg/ 125 mg per 5 mL Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13914"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-13914 - Bioflu - 2.5 mg-500 mcg-125 mg per 5 mL Suspension.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-13914",
+        "brand": "Bioflu",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate + Paracetamol",
+        "registered_strength_and_form": "2.5 mg/ 500 mcg/ 125 mg per 5 mL Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13914"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-52abcc7aa34adb8a",
+    "source_pdf": "data/raw/pils/52/52abcc7aa34adb8a26e14334310db3d48687b74de61030832afdef85bacc5663.pdf",
+    "source_pdf_sha256": "52abcc7aa34adb8a26e14334310db3d48687b74de61030832afdef85bacc5663",
+    "source_url": "https://drive.google.com/file/d/1Ptpk3MjQK59bbDR0KTSic9S0QNJ5KsN0/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "H-ONE",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY35936",
+    "printed_revision": "2021-04",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY35936",
+        "brand": "H-ONE",
+        "active_ingredients": "Cetirizine (as hydrochloride)",
+        "registered_strength_and_form": "1 mg/mL Oral Solution",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-05-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY35936"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DR-XY35936 - H-ONE - 1 mg-mL Oral Solution.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-52e303d9add86246",
+    "source_pdf": "data/raw/pils/52/52e303d9add86246917afe474e09f0befdca425f2d011c15ae70e6fa1e52c8f2.pdf",
+    "source_pdf_sha256": "52e303d9add86246917afe474e09f0befdca425f2d011c15ae70e6fa1e52c8f2",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.11689.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Dulcolax Twelve Plus 5 mg Gastro-resistant Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 11689",
+    "printed_revision": "2026-04",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 11689",
+        "brand": "Dulcolax Twelve Plus 5 mg Gastro-resistant Tablets",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg gastro-resistant tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/11689/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 11689 - Dulcolax Twelve Plus 5 mg Gastro-resistant Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-538fbc191bb0dc20",
+    "source_pdf": "data/raw/pils/53/538fbc191bb0dc20f93a0207de550735c52d5478e81ba8bd3b0b0733f78934fa.pdf",
+    "source_pdf_sha256": "538fbc191bb0dc20f93a0207de550735c52d5478e81ba8bd3b0b0733f78934fa",
+    "source_url": "https://medsinfoportal.sahpra.org.za/pil/ae13295f1e239b83fd03c4b9fe307f1e.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "Benylin Dry Cough 15 mg/5 mL Syrup",
+    "language": "English",
+    "country": "South Africa",
+    "primary_product_id": "SAHPRA 538fbc",
+    "printed_revision": "2021-12-21",
+    "page_count": 8,
+    "product_mappings": [
+      {
+        "product_id": "SAHPRA 538fbc",
+        "brand": "Benylin Dry Cough 15 mg/5 mL Syrup",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "15 mg/5 mL syrup",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://medsinfoportal.sahpra.org.za/pil/ae13295f1e239b83fd03c4b9fe307f1e.pdf"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/SAHPRA 538fbc - Benylin Dry Cough 15 mg-5 mL Syrup.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-55bcbf1af86ff4aa",
+    "source_pdf": "data/raw/pils/55/55bcbf1af86ff4aa78de42f005521924a5193598e6008abda030ba15b03ce2ae.pdf",
+    "source_pdf_sha256": "55bcbf1af86ff4aa78de42f005521924a5193598e6008abda030ba15b03ce2ae",
+    "source_url": "https://drive.google.com/file/d/157Ox1XDscY_ueSoldsAFx_krS9B3UOeL/view?usp=drivesdk",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Diaplus",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-11778",
+    "printed_revision": "2022-08-09",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-11778",
+        "brand": "Diaplus",
+        "active_ingredients": "Loperamide + Simeticone",
+        "registered_strength_and_form": "2 mg/125 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2030-04-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11778"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/DRP-11778 - Diaplus - 2 mg-125 mg Tablet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-56ae8265e6094152",
+    "source_pdf": "data/raw/pils/56/56ae8265e60941520f0f08df463809a6457fb56c48f0a91c3a76002aac5ba6b9.pdf",
+    "source_pdf_sha256": "56ae8265e60941520f0f08df463809a6457fb56c48f0a91c3a76002aac5ba6b9",
+    "source_url": "https://assets.hpra.ie/products/Human/22022/092f0dd0-a51d-49b1-b4cb-bdaccc1e67ca.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "Robitussin Dry Cough 7.5 mg/5 mL Oral Solution",
+    "language": "English",
+    "country": "Ireland",
+    "primary_product_id": "PA0678/155/001",
+    "printed_revision": "2025-01",
+    "page_count": 4,
+    "product_mappings": [
+      {
+        "product_id": "PA0678/155/001",
+        "brand": "Robitussin Dry Cough 7.5 mg/5 mL Oral Solution",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "7.5 mg/5 mL oral solution",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/22022"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/PA0678-155-001 - Robitussin Dry Cough 7.5 mg-5 mL Oral Solution.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-56ce0eeb640d2339",
+    "source_pdf": "data/raw/pils/56/56ce0eeb640d2339f95e505e0aa21c15b6ac01a4fcdb6001489db2ab7effec1f.pdf",
+    "source_pdf_sha256": "56ce0eeb640d2339f95e505e0aa21c15b6ac01a4fcdb6001489db2ab7effec1f",
+    "source_url": "https://drive.google.com/file/d/1RQkMSsf2K8BIvMh0_f2OIRl0pxgYpOLu/view",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7602-02",
+    "printed_revision": "2024-03",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7602-02",
+        "brand": "None",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-03-12",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7602-02"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-7602-02 - Unbranded - 500 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7602-02",
+        "brand": "None",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-03-12",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7602-02"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-595155685de6f6d0",
+    "source_pdf": "data/raw/pils/59/595155685de6f6d04cabaf952cc192005bf8b6d8da1cf251ca5d05b3b989328a.pdf",
+    "source_pdf_sha256": "595155685de6f6d04cabaf952cc192005bf8b6d8da1cf251ca5d05b3b989328a",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.11581.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Norimode 2 mg Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 11581",
+    "printed_revision": "2022-01",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "emc 11581",
+        "brand": "Norimode 2 mg Tablets",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/11581/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 11581 - Norimode 2 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-5acc6a2ecf6a4cb7",
+    "source_pdf": "data/raw/pils/5a/5acc6a2ecf6a4cb7db1b2ca79945924609f4d970e5dcca1ef68439433b1491ba.pdf",
+    "source_pdf_sha256": "5acc6a2ecf6a4cb7db1b2ca79945924609f4d970e5dcca1ef68439433b1491ba",
+    "source_url": "https://drive.google.com/file/d/1YXdvxIvKX2IgYvyG9rOIgADBJNKIV6lv/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-3689-03",
+    "printed_revision": "2021-12-16",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-3689-03",
+        "brand": "Unbranded",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "10 mg Film-Coated Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-03-27",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3689-03"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3689-03 - Unbranded - 10 mg Film-Coated Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-3689-03",
+        "brand": "Unbranded",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "10 mg Film-Coated Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-03-27",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3689-03"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-5c306b100b09e127",
+    "source_pdf": "data/raw/pils/5c/5c306b100b09e1278c90a86b8192f8b1b43cc39d07320cec81c2864eb9932aab.pdf",
+    "source_pdf_sha256": "5c306b100b09e1278c90a86b8192f8b1b43cc39d07320cec81c2864eb9932aab",
+    "source_url": "https://drive.google.com/file/d/1hG3lb-RJYByk4IT6VSQbjOa3xtYePbMF/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Pain Gard",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-6980",
+    "printed_revision": "2020-04-21",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-6980",
+        "brand": "Pain Gard",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter Drug (OTC)",
+        "registration_expiry": "2030-04-20",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-6980"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-6980 - Pain Gard - 200 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-6980",
+        "brand": "Pain Gard",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter Drug (OTC)",
+        "registration_expiry": "2030-04-20",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-6980"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-60992f50b7a357a2",
+    "source_pdf": "data/raw/pils/60/60992f50b7a357a20dcc3a3fcdeef7a4ec19d8bb1f5ad7ac5ac4e432cb22a920.pdf",
+    "source_pdf_sha256": "60992f50b7a357a20dcc3a3fcdeef7a4ec19d8bb1f5ad7ac5ac4e432cb22a920",
+    "source_url": "https://drive.google.com/file/d/1YGjlsaxCJ0wvRRaKLwXn0jn7FJn2UfdQ/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Alagesic",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7814",
+    "printed_revision": "2023-05-30",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7814",
+        "brand": "Alagesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7814"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-7814 - Alagesic - 250 mg-5 mL Suspension (Orange Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7814",
+        "brand": "Alagesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7814"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-6103d82c63947d57",
+    "source_pdf": "data/raw/pils/61/6103d82c63947d57af4c38388ebd3da965b5ad431a91fe0b69f77d3c667585cf.pdf",
+    "source_pdf_sha256": "6103d82c63947d57af4c38388ebd3da965b5ad431a91fe0b69f77d3c667585cf",
+    "source_url": "https://drive.google.com/file/d/1bjd7NxIg90dv-QotUz6lHpQqbXQu-I5z/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Dolan FP",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-13866",
+    "printed_revision": "2023-09",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-13866",
+        "brand": "Dolan FP",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "100 mg / 5 mL Suspension",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2037-12-06",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13866"
+      },
+      {
+        "product_id": "DRP-13865",
+        "brand": "Dolan FP Forte",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg / 5 mL Suspension",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2037-12-07",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13865"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-13866 - Dolan FP - shared leaflet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-63a11c766315d52f",
+    "source_pdf": "data/raw/pils/63/63a11c766315d52f9a60ac193fe1e9f59db04ffac02649fc041bfff692d0c489.pdf",
+    "source_pdf_sha256": "63a11c766315d52f9a60ac193fe1e9f59db04ffac02649fc041bfff692d0c489",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.5505.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Dulcolax 5 mg and 10 mg Suppositories",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 5505",
+    "printed_revision": "2026-07",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 5505",
+        "brand": "Dulcolax 5 mg and 10 mg Suppositories",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg and 10 mg suppositories",
+        "route": "Rectal",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/5505/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 5505 - Dulcolax 5 mg and 10 mg Suppositories.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-681dbb5049d9a214",
+    "source_pdf": "data/raw/pils/68/681dbb5049d9a214ed45077f8d6e110e1700a840e9471e46f66d0dd32b60f44c.pdf",
+    "source_pdf_sha256": "681dbb5049d9a214ed45077f8d6e110e1700a840e9471e46f66d0dd32b60f44c",
+    "source_url": "https://drive.google.com/file/d/1T_bcnFHzVpzpNkhxgY8CkuIiiYx81AUo/view?usp=drivesdk",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Canesten",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY42700",
+    "printed_revision": "2022-11",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY42700",
+        "brand": "Canesten",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g (1% w/w) Cream",
+        "route": "External topical",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-09-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY42700"
+      },
+      {
+        "product_id": "DR-8992",
+        "brand": "Canesten",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g cream and 10 mg/mL topical solution",
+        "route": "",
+        "classification": "Unverified",
+        "registration_expiry": "",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-8992"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DR-XY42700 - Canesten - shared leaflet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY42700",
+        "brand": "Canesten",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g (1% w/w) Cream",
+        "route": "External topical",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-09-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY42700"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-6be724afaa52d9c2",
+    "source_pdf": "data/raw/pils/6b/6be724afaa52d9c20812d25bbb767ac054d655127e9fc02779bb55a3a89c0e14.pdf",
+    "source_pdf_sha256": "6be724afaa52d9c20812d25bbb767ac054d655127e9fc02779bb55a3a89c0e14",
+    "source_url": "https://drive.google.com/file/d/1O7pWmYl3XwfXTRd3ZlLMMRFXFH_GKWL2/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Alpremin",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY33259",
+    "printed_revision": "2018-09",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY33259",
+        "brand": "Alpremin",
+        "active_ingredients": "Phenylephrine Hydrochloride + Brompheniramine Maleate",
+        "registered_strength_and_form": "5 mg/2 mg per 5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-05-03",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY33259"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY33259 - Alpremin - 5 mg-2 mg per 5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY33259",
+        "brand": "Alpremin",
+        "active_ingredients": "Phenylephrine Hydrochloride + Brompheniramine Maleate",
+        "registered_strength_and_form": "5 mg/2 mg per 5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-05-03",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY33259"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-6c51ab147e77131e",
+    "source_pdf": "data/raw/pils/6c/6c51ab147e77131ec09a193de1b73280dc6125105c2237e52a0deab038d845b9.pdf",
+    "source_pdf_sha256": "6c51ab147e77131ec09a193de1b73280dc6125105c2237e52a0deab038d845b9",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.9110.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Bisacodyl 5 mg Laxative Tablets 12+",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 9110",
+    "printed_revision": "2024-02",
+    "page_count": 3,
+    "product_mappings": [
+      {
+        "product_id": "emc 9110",
+        "brand": "Bisacodyl 5 mg Laxative Tablets 12+",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg gastro-resistant tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/9110/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 9110 - Bisacodyl 5 mg Laxative Tablets 12+.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-6d65111aa78dfc3b",
+    "source_pdf": "data/raw/pils/6d/6d65111aa78dfc3baa0e1cf7250edddbb03ae2ddd665fc638ab4f6db1e214a73.pdf",
+    "source_pdf_sha256": "6d65111aa78dfc3baa0e1cf7250edddbb03ae2ddd665fc638ab4f6db1e214a73",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.1523.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "Benylin Dry Coughs 7.5 mg/5 mL Syrup",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 1523",
+    "printed_revision": "2026-05",
+    "page_count": 3,
+    "product_mappings": [
+      {
+        "product_id": "emc 1523",
+        "brand": "Benylin Dry Coughs 7.5 mg/5 mL Syrup",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "7.5 mg/5 mL syrup",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/1523/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/emc 1523 - Benylin Dry Coughs 7.5 mg-5 mL Syrup.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-72b09856198255cc",
+    "source_pdf": "data/raw/pils/72/72b09856198255cc7e0cdea1b3a089258e4bee021b575e573b568e82c3853b41.pdf",
+    "source_pdf_sha256": "72b09856198255cc7e0cdea1b3a089258e4bee021b575e573b568e82c3853b41",
+    "source_url": "https://drive.google.com/file/d/17rPnCHShfkeFJkrX_0NDAQjkEOe9dv1n/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "CLOCEPHEN",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-X7696",
+    "printed_revision": "2020-06",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-X7696",
+        "brand": "Clocephen",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-06-05",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-X7696"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-X7696 - CLOCEPHEN - 500 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-X7696",
+        "brand": "Clocephen",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-06-05",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-X7696"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-7682bf81b3afaf50",
+    "source_pdf": "data/raw/pils/76/7682bf81b3afaf503a4ece8aee94e48d150344512d74db3165184ccddafbea57.pdf",
+    "source_pdf_sha256": "7682bf81b3afaf503a4ece8aee94e48d150344512d74db3165184ccddafbea57",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.2207.pdf",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Canesten Dermatological Spray 1%",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 2207",
+    "printed_revision": "2021-04",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 2207",
+        "brand": "Canesten Dermatological Spray 1%",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/mL cutaneous spray",
+        "route": "External topical",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/2207/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/emc 2207 - Canesten Dermatological Spray 1%.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-7c62b1c80564b035",
+    "source_pdf": "data/raw/pils/7c/7c62b1c80564b03592dd7de6761c0e20353c7d11e9795a18d20ab2ef2b5e1b2b.pdf",
+    "source_pdf_sha256": "7c62b1c80564b03592dd7de6761c0e20353c7d11e9795a18d20ab2ef2b5e1b2b",
+    "source_url": "https://drive.google.com/file/d/118Wz9RDlIWGwtWRndutxO5Ob0bOSknk-/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Cetrisaph-OD",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-9294",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-9294",
+        "brand": "Cetrisaph-OD",
+        "active_ingredients": "Cetirizine hydrochloride",
+        "registered_strength_and_form": "2.5 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-08-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-9294"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-9294 - Cetrisaph-OD - 2.5 mg-mL Syrup (Oral Drops).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-9294",
+        "brand": "Cetrisaph-OD",
+        "active_ingredients": "Cetirizine hydrochloride",
+        "registered_strength_and_form": "2.5 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-08-24",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-9294"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-7deb00b9ad41d8ca",
+    "source_pdf": "data/raw/pils/7d/7deb00b9ad41d8ca8e6a0936f4664bac6497186080acc9d097ec3a7f83b81b5d.pdf",
+    "source_pdf_sha256": "7deb00b9ad41d8ca8e6a0936f4664bac6497186080acc9d097ec3a7f83b81b5d",
+    "source_url": "https://drive.google.com/file/d/1yx34JcFAE4SowWbjZMT0FOpEuowXVfeX/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-8067",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-8067",
+        "brand": "None",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "30 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2030-05-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8067"
+      },
+      {
+        "product_id": "DRP-8068",
+        "brand": "None",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "15 mg / 5 mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2030-09-13",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8068"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-8067 - Unbranded - shared leaflet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-8067",
+        "brand": "None",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "30 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2030-05-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8067"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-7eeea037fbcfad8a",
+    "source_pdf": "data/raw/pils/7e/7eeea037fbcfad8af319b5e24ba93bf620c551fd315f64e132774f1c54aef0fb.pdf",
+    "source_pdf_sha256": "7eeea037fbcfad8af319b5e24ba93bf620c551fd315f64e132774f1c54aef0fb",
+    "source_url": "https://drive.google.com/file/d/1-WnGhP0XGm9fpo6yyJYoAwFKLWF5nMn6/view",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-3707-05",
+    "printed_revision": "2023-09-25",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-3707-05",
+        "brand": "None",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707-05"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707-05 - Unbranded - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-3707-05",
+        "brand": "None",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707-05"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-7face2364cbf544c",
+    "source_pdf": "data/raw/pils/7f/7face2364cbf544cdbced725147d7edefc157896fbd5e7cf8be0f5e9fa5fff53.pdf",
+    "source_pdf_sha256": "7face2364cbf544cdbced725147d7edefc157896fbd5e7cf8be0f5e9fa5fff53",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.8297.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Boots Diarrhoea Relief 2 mg Capsules",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 8297",
+    "printed_revision": "2026-08",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "emc 8297",
+        "brand": "Boots Diarrhoea Relief 2 mg Capsules",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg capsule",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/8297/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 8297 - Boots Diarrhoea Relief 2 mg Capsules.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-82f512a47096fc5f",
+    "source_pdf": "data/raw/pils/82/82f512a47096fc5fbab082943d022e6760a1cc78495bdb7efc3b3482789c1e62.pdf",
+    "source_pdf_sha256": "82f512a47096fc5fbab082943d022e6760a1cc78495bdb7efc3b3482789c1e62",
+    "source_url": "https://drive.google.com/file/d/1rM7VzwT3IV-dTjfCz0qajU9PMYReDA2k/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "PARABUFEN",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-8549",
+    "printed_revision": "2020-01-14",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-8549",
+        "brand": "Parabufen",
+        "active_ingredients": "Paracetamol +Ibuprofen",
+        "registered_strength_and_form": "162.50 mg/100 mg Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-11-14",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8549"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-8549 - PARABUFEN - 162.50 mg-100 mg Suspension.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-83251df6a315e63d",
+    "source_pdf": "data/raw/pils/83/83251df6a315e63d2ba97d3961369988acf92164ce975fade850439393afa241.pdf",
+    "source_pdf_sha256": "83251df6a315e63d2ba97d3961369988acf92164ce975fade850439393afa241",
+    "source_url": "https://drive.google.com/file/d/1iKPerUfIbpKVMNAOqsa6_ZlAZ_6yDFsA/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Aletor",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-3707",
+    "printed_revision": "2023-07-26",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-3707",
+        "brand": "Aletor",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707 - Aletor - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-3707",
+        "brand": "Aletor",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-864171a57af8d006",
+    "source_pdf": "data/raw/pils/86/864171a57af8d00685017e8aae0093541e9c45c05907bc004ba7f6cec794f20e.pdf",
+    "source_pdf_sha256": "864171a57af8d00685017e8aae0093541e9c45c05907bc004ba7f6cec794f20e",
+    "source_url": "https://drive.google.com/file/d/1sPje80KDLaAh8s9Vnsaa_eUuO2eORcTA/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Alletrin",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-6229",
+    "printed_revision": "2023-05",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-6229",
+        "brand": "Alletrin",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-06-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-6229"
+      },
+      {
+        "product_id": "DRP-740",
+        "brand": "Alletrin",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "10 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-08-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-740"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-6229 - Alletrin - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-6229",
+        "brand": "Alletrin",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-06-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-6229"
+      },
+      {
+        "product_id": "DRP-740",
+        "brand": "Alletrin",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "10 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-08-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-740"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-86df509d78fac221",
+    "source_pdf": "data/raw/pils/86/86df509d78fac221343f991b0e030cd1c827659f76e18a8bdcf5efbecf06e5e2.pdf",
+    "source_pdf_sha256": "86df509d78fac221343f991b0e030cd1c827659f76e18a8bdcf5efbecf06e5e2",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.4079.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Boots Constipation Relief 5 mg Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 4079",
+    "printed_revision": "2024-03",
+    "page_count": 4,
+    "product_mappings": [
+      {
+        "product_id": "emc 4079",
+        "brand": "Boots Constipation Relief 5 mg Tablets",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg gastro-resistant tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/4079/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 4079 - Boots Constipation Relief 5 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-886a860ee30988f1",
+    "source_pdf": "data/raw/pils/88/886a860ee30988f11a5f8aa6bae5d79f08935bbcd07da3dffb82f6628462c825.pdf",
+    "source_pdf_sha256": "886a860ee30988f11a5f8aa6bae5d79f08935bbcd07da3dffb82f6628462c825",
+    "source_url": "https://drive.google.com/file/d/1SeQvM-ElkZQqgWRE1CvGOXVCOiEQeguM/view",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Biogesic",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY46366",
+    "printed_revision": "2023-05",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY46366",
+        "brand": "Biogesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5mL Syrup (Melon Flavor) Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-11-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY46366"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY46366 - Biogesic - 250 mg-5 mL Syrup (Melon Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY46366",
+        "brand": "Biogesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5mL Syrup (Melon Flavor) Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-11-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY46366"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-8a838e8d947c37cf",
+    "source_pdf": "data/raw/pils/8a/8a838e8d947c37cf28d65c6c042e38d9eb68d3be6711b7e464cd7ee6c00661a0.pdf",
+    "source_pdf_sha256": "8a838e8d947c37cf28d65c6c042e38d9eb68d3be6711b7e464cd7ee6c00661a0",
+    "source_url": "https://cima.aemps.es/cima/pdfs/p/64797/P_64797.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "CINFATOS ANTITUSIVO 10 mg PASTILLAS PARA CHUPAR",
+    "language": "Spanish",
+    "country": "Spain",
+    "primary_product_id": "64797",
+    "printed_revision": "2019-10",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "64797",
+        "brand": "CINFATOS ANTITUSIVO 10 mg PASTILLAS PARA CHUPAR",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "10 mg lozenge",
+        "route": "Oral",
+        "classification": "Nonprescription",
+        "registration_expiry": "",
+        "record_url": "https://cima.aemps.es/cima/dochtml/p/64797/P_64797.html"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/64797 - CINFATOS ANTITUSIVO 10 mg PASTILLAS PARA CHUPAR.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-8b031ee1f1a5d52d",
+    "source_pdf": "data/raw/pils/8b/8b031ee1f1a5d52d1d15d92e2e15c740a4f3a82ac122fdd2ec04deda826c141d.pdf",
+    "source_pdf_sha256": "8b031ee1f1a5d52d1d15d92e2e15c740a4f3a82ac122fdd2ec04deda826c141d",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.369.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Imodium Dual Action Relief 2 mg / 125 mg Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 369",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 4,
+    "product_mappings": [
+      {
+        "product_id": "emc 369",
+        "brand": "Imodium Dual Action Relief 2 mg / 125 mg Tablets",
+        "active_ingredients": "Loperamide hydrochloride + simeticone",
+        "registered_strength_and_form": "2 mg / 125 mg tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/369/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 369 - Imodium Dual Action Relief 2 mg - 125 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-8f0f8a7c40257958",
+    "source_pdf": "data/raw/pils/8f/8f0f8a7c40257958f84651faa15192162cc52b0c9c47a566c21292ee7f5c6229.pdf",
+    "source_pdf_sha256": "8f0f8a7c40257958f84651faa15192162cc52b0c9c47a566c21292ee7f5c6229",
+    "source_url": "https://drive.google.com/file/d/1-ZO966WqE3wiSpc6saBmECJJ6czfsY6G/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "H-One",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-262-01",
+    "printed_revision": "2017-06",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-262-01",
+        "brand": "H-One",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "10 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-06-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-262-01"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-262-01 - H-One - 10 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-262-01",
+        "brand": "H-One",
+        "active_ingredients": "Cetirizine Dihydrochloride",
+        "registered_strength_and_form": "10 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-06-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-262-01"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-8f183c81239c11ec",
+    "source_pdf": "data/raw/pils/8f/8f183c81239c11ecf3e9e0f59deb9d2e5ebab85db76be12b944d04f32bc9d204.pdf",
+    "source_pdf_sha256": "8f183c81239c11ecf3e9e0f59deb9d2e5ebab85db76be12b944d04f32bc9d204",
+    "source_url": "https://drive.google.com/file/d/1OvvwZzUNMcnrEeSk-Q1fkrsTsdIVPzIG/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Cetirine",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-1896",
+    "printed_revision": "2022-05",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-1896",
+        "brand": "Cetirine",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "10 mg Film-Coated Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-01-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1896"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-1896 - Cetirine - 10 mg Film-Coated Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-1896",
+        "brand": "Cetirine",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "10 mg Film-Coated Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-01-30",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1896"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-939250ad0ddc0be1",
+    "source_pdf": "data/raw/pils/93/939250ad0ddc0be101e3698111ce6d6d2ae0cc658b4b20ad137c075ebe7f4abf.pdf",
+    "source_pdf_sha256": "939250ad0ddc0be101e3698111ce6d6d2ae0cc658b4b20ad137c075ebe7f4abf",
+    "source_url": "https://drive.google.com/file/d/1jPJd8T-6zy1xEM1oAlLGhRPqxCTov6wx/view?usp=drivesdk",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Magalum",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7407",
+    "printed_revision": "2019-07",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7407",
+        "brand": "Magalum",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide",
+        "registered_strength_and_form": "250 mg/250 mg per 5mL Suspension",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-09-06",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7407"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-7407 - Magalum - 250 mg-250 mg per 5 mL Suspension.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-95998f33644c298c",
+    "source_pdf": "data/raw/pils/95/95998f33644c298cce1b38b2e710c05c3f4770db0ce86b64a491cecde95bf3af.pdf",
+    "source_pdf_sha256": "95998f33644c298cce1b38b2e710c05c3f4770db0ce86b64a491cecde95bf3af",
+    "source_url": "https://drive.google.com/file/d/1244H19scqWVDPTzdPJJJWv4LPWdBOvYK/view?usp=drivesdk",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Lorban",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY25228",
+    "printed_revision": "2022-04",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY25228",
+        "brand": "Lorban",
+        "active_ingredients": "Loperamide Hydrochloride",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-05-25",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY25228"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/DR-XY25228 - Lorban - 2 mg Capsule.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY25228",
+        "brand": "Lorban",
+        "active_ingredients": "Loperamide Hydrochloride",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-05-25",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY25228"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-966dea4547f14d60",
+    "source_pdf": "data/raw/pils/96/966dea4547f14d60555731ac79a0cd3ed34b2c2e5aaa2fa869bb3dfb77d5efa6.pdf",
+    "source_pdf_sha256": "966dea4547f14d60555731ac79a0cd3ed34b2c2e5aaa2fa869bb3dfb77d5efa6",
+    "source_url": "https://drive.google.com/file/d/1wmrj5QYe1PueKxn18B9Zdq_6jYfp2ZJe/view?usp=drivesdk",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7552-01",
+    "printed_revision": "2023-02",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7552-01",
+        "brand": "Unbranded",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Delayed-Release Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-02-12",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7552-01"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-7552-01 - Unbranded - 5 mg Delayed-Release Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7552-01",
+        "brand": "Unbranded",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Delayed-Release Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-02-12",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7552-01"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-a00651464d04a5f1",
+    "source_pdf": "data/raw/pils/a0/a00651464d04a5f10bcf6ef5e5333af883c862f03f5acf651036b56702f27ef7.pdf",
+    "source_pdf_sha256": "a00651464d04a5f10bcf6ef5e5333af883c862f03f5acf651036b56702f27ef7",
+    "source_url": "https://drive.google.com/file/d/1IuuaYK09dujUr5ExO_JZpgAWwjdig0ch/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Diatafen",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7173",
+    "printed_revision": "2017-08-25",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7173",
+        "brand": "Diatafen",
+        "active_ingredients": "Paracetamol + Ibuprofen",
+        "registered_strength_and_form": "325 mg/ 200 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-11-05",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7173"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-7173 - Diatafen - 325 mg-200 mg Capsule.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-a3118466a58fa153",
+    "source_pdf": "data/raw/pils/a3/a3118466a58fa1532d24a213f062647f169531062227c8e152e9c46bf45c590a.pdf",
+    "source_pdf_sha256": "a3118466a58fa1532d24a213f062647f169531062227c8e152e9c46bf45c590a",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.13049.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Bisacodyl 5 mg Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 13049",
+    "printed_revision": "2026-05",
+    "page_count": 6,
+    "product_mappings": [
+      {
+        "product_id": "emc 13049",
+        "brand": "Bisacodyl 5 mg Tablets",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg gastro-resistant tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/13049/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 13049 - Bisacodyl 5 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-a36fae11dd621f38",
+    "source_pdf": "data/raw/pils/a3/a36fae11dd621f3825203f9fec84b28c42e64723157e8868b5293f567ab519f1.pdf",
+    "source_pdf_sha256": "a36fae11dd621f3825203f9fec84b28c42e64723157e8868b5293f567ab519f1",
+    "source_url": "https://drive.google.com/file/d/1z-N7Xep1NXJ4z6h_UyP8ujZ1MREjkYoG/view?usp=drivesdk",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Destrimole",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-14344",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-14344",
+        "brand": "Destrimole",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g (1% w/w) Topical Cream",
+        "route": "External topical",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-08-23",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-14344"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DRP-14344 - Destrimole - 10 mg-g (1% w-w) Topical Cream.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-14344",
+        "brand": "Destrimole",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g (1% w/w) Topical Cream",
+        "route": "External topical",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-08-23",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-14344"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-a465228ec98d64b6",
+    "source_pdf": "data/raw/pils/a4/a465228ec98d64b6ac170e9c63151d99dfa9cc932a2a7274e0f2a92a0c600b2e.pdf",
+    "source_pdf_sha256": "a465228ec98d64b6ac170e9c63151d99dfa9cc932a2a7274e0f2a92a0c600b2e",
+    "source_url": "https://drive.google.com/file/d/1TPa77Z_T8QJahlyo6MkemgVLP4w9M9zT/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Disudrin",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-14735",
+    "printed_revision": "2021-07",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-14735",
+        "brand": "Disudrin",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate",
+        "registered_strength_and_form": "5 mg/1 mg per 5 mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-03-16",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-14735"
+      },
+      {
+        "product_id": "DRP-14736",
+        "brand": "Disudrin",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate",
+        "registered_strength_and_form": "2.5 mg / 500 mcg per mL Syrup (Oral Drops)",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-03-16",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-14736"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-14735 - Disudrin - shared leaflet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-a5532dd3c12f9291",
+    "source_pdf": "data/raw/pils/a5/a5532dd3c12f929151642024dd6e75db3b4a8f58de06f4aba7386b6364d6f544.pdf",
+    "source_pdf_sha256": "a5532dd3c12f929151642024dd6e75db3b4a8f58de06f4aba7386b6364d6f544",
+    "source_url": "https://drive.google.com/file/d/1eJtrPMZK1tF4Cny9cQxV5S7h0T2VJZy1/view",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Qualcet",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-3707-04",
+    "printed_revision": "2023-09-15",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-3707-04",
+        "brand": "Qualcet",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707-04"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707-04 - Qualcet - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-3707-04",
+        "brand": "Qualcet",
+        "active_ingredients": "Cetirizine Hydrochloride",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-12-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3707-04"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-a71bf017878fa393",
+    "source_pdf": "data/raw/pils/a7/a71bf017878fa39371607e803210d12ac20f7a9d49b1b47ec6bebfbba06d0ef7.pdf",
+    "source_pdf_sha256": "a71bf017878fa39371607e803210d12ac20f7a9d49b1b47ec6bebfbba06d0ef7",
+    "source_url": "https://drive.google.com/file/d/18q8fxre8MD6F1pqEfuFhsMzcrjpbfv5m/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7247",
+    "printed_revision": "2022-08-19",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7247",
+        "brand": "None",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-18",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7247"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-7247 - Unbranded - 200 mg Capsule.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7247",
+        "brand": "None",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg Capsule",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-18",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7247"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-a92354a7fbeba245",
+    "source_pdf": "data/raw/pils/a9/a92354a7fbeba2452de53a82acd53113b5e94b5ce2a128e0bcb8a10914362727.pdf",
+    "source_pdf_sha256": "a92354a7fbeba2452de53a82acd53113b5e94b5ce2a128e0bcb8a10914362727",
+    "source_url": "https://drive.google.com/file/d/1Nh6o8gZkORqjVx6DUqmdI9WMUjxmKXYH/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "United Home Fevertab",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-561-04",
+    "printed_revision": "2013-03",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-561-04",
+        "brand": "United Home Fevertab",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-04-01",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-561-04"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-561-04 - United Home Fevertab - 500 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-561-04",
+        "brand": "United Home Fevertab",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-04-01",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-561-04"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-a994d9fe57a561c9",
+    "source_pdf": "data/raw/pils/a9/a994d9fe57a561c9a454febc0432845cc73542448581d3fe4479e30d68d3f7ca.pdf",
+    "source_pdf_sha256": "a994d9fe57a561c9a454febc0432845cc73542448581d3fe4479e30d68d3f7ca",
+    "source_url": "https://medsinfoportal.sahpra.org.za/pil/dde9afaefb9317e4f41d352931b64c6a.pdf",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Fungistop Topical 10 mg/g Cream",
+    "language": "English",
+    "country": "South Africa",
+    "primary_product_id": "27/20.2.2/0337",
+    "printed_revision": "2023-09-29",
+    "page_count": 7,
+    "product_mappings": [
+      {
+        "product_id": "27/20.2.2/0337",
+        "brand": "Fungistop Topical 10 mg/g Cream",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g cream",
+        "route": "External topical",
+        "classification": "OTC",
+        "registration_expiry": "",
+        "record_url": "https://medsinfoportal.sahpra.org.za/pil/dde9afaefb9317e4f41d352931b64c6a.pdf"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/27-20.2.2-0337 - Fungistop Topical 10 mg-g Cream.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-add8528560b47736",
+    "source_pdf": "data/raw/pils/ad/add8528560b4773659681b4cb2d5a7f92643a1bbf3599a35e3e117744e16a994.pdf",
+    "source_pdf_sha256": "add8528560b4773659681b4cb2d5a7f92643a1bbf3599a35e3e117744e16a994",
+    "source_url": "https://drive.google.com/file/d/1FJRigTWGe_wCErp1Wdgw4meARCa9OmFQ/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Broloxin",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-1206",
+    "printed_revision": "2021-07",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-1206",
+        "brand": "Broloxin",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-05-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1206"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-1206 - Broloxin - 6 mg-mL Syrup (Oral Drops).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-1206",
+        "brand": "Broloxin",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-05-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1206"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-ae1b538c45a2f09e",
+    "source_pdf": "data/raw/pils/ae/ae1b538c45a2f09e2962361bbb43db1b29bc82c993bc76c0a11f3bca1bd037d8.pdf",
+    "source_pdf_sha256": "ae1b538c45a2f09e2962361bbb43db1b29bc82c993bc76c0a11f3bca1bd037d8",
+    "source_url": "https://drive.google.com/file/d/1zXa2eM3HF00dSz0daYmQl4iRGjDzy1Bf/view?usp=drivesdk",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7044",
+    "printed_revision": "2016-04",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7044",
+        "brand": "None",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Enteric Coated",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-02-26",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7044"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-7044 - Unbranded - 5 mg Enteric-Coated Tablet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-b0dae3357209aa9d",
+    "source_pdf": "data/raw/pils/b0/b0dae3357209aa9d36430e668738efe3a5d91ec42ab09d6870367ca2a200699b.pdf",
+    "source_pdf_sha256": "b0dae3357209aa9d36430e668738efe3a5d91ec42ab09d6870367ca2a200699b",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.13050.pdf",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Sovolax 5 mg Tablets",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 13050",
+    "printed_revision": "2026-01",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "emc 13050",
+        "brand": "Sovolax 5 mg Tablets",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg gastro-resistant tablet",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/13050/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/emc 13050 - Sovolax 5 mg Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-b0e67bc524be169b",
+    "source_pdf": "data/raw/pils/b0/b0e67bc524be169b96c6d2c137cac892337b0bf4cf2eeffd8a6d26a9234ba771.pdf",
+    "source_pdf_sha256": "b0e67bc524be169b96c6d2c137cac892337b0bf4cf2eeffd8a6d26a9234ba771",
+    "source_url": "https://assets.hpra.ie/products/Human/30057/37e6a567-64fd-4b2e-a3c5-9a74695efa53.pdf",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Brufen 400 mg Effervescent Granules",
+    "language": "English",
+    "country": "Ireland",
+    "primary_product_id": "HPRA 30057",
+    "printed_revision": "2020-12",
+    "page_count": 9,
+    "product_mappings": [
+      {
+        "product_id": "HPRA 30057",
+        "brand": "Brufen 400 mg Effervescent Granules",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "400 mg effervescent granules",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/30057"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/HPRA 30057 - Brufen 400 mg Effervescent Granules.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-b41d201d75c055fe",
+    "source_pdf": "data/raw/pils/b4/b41d201d75c055fe1d038ecfa9580c112b1be96a609ca852cf954f0a40f03d45.pdf",
+    "source_pdf_sha256": "b41d201d75c055fe1d038ecfa9580c112b1be96a609ca852cf954f0a40f03d45",
+    "source_url": "https://drive.google.com/file/d/1SQh8EG7Mbk4J_TBA1-engeaGRMx1uhXt/view",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Unigesic",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-1408",
+    "printed_revision": "2022-12-14",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-1408",
+        "brand": "Unigesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-12-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1408"
+      },
+      {
+        "product_id": "DRP-3529",
+        "brand": "Unigesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "100 mg/mL Solution (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-08-01",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3529"
+      },
+      {
+        "product_id": "DRP-3644",
+        "brand": "Unigesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Oral Solution",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-08-11",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3644"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-1408 - Unigesic - 500 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-1408",
+        "brand": "Unigesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-12-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1408"
+      },
+      {
+        "product_id": "DRP-3529",
+        "brand": "Unigesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "100 mg/mL Solution (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-08-01",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3529"
+      },
+      {
+        "product_id": "DRP-3644",
+        "brand": "Unigesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Oral Solution",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-08-11",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-3644"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-b4cc3b496b737b4d",
+    "source_pdf": "data/raw/pils/b4/b4cc3b496b737b4dc1b6e4b420baab29773019b2cb36e0253ca173554f2d5a26.pdf",
+    "source_pdf_sha256": "b4cc3b496b737b4dc1b6e4b420baab29773019b2cb36e0253ca173554f2d5a26",
+    "source_url": "https://drive.google.com/file/d/10po2YagIFIQ25OBH613E7lElnp_jq1wg/view?usp=drivesdk",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Dialomide",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7212",
+    "printed_revision": "2022-01-08",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7212",
+        "brand": "Dialomide",
+        "active_ingredients": "Loperamide Hydrochloride",
+        "registered_strength_and_form": "2 mg Capsule",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2032-02-12",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7212"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/DRP-7212 - Dialomide - 2 mg Capsule.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-b507bdf99e7850ba",
+    "source_pdf": "data/raw/pils/b5/b507bdf99e7850babea0ca949968b08d921b0283ab42a3317817dfcf4609ecb5.pdf",
+    "source_pdf_sha256": "b507bdf99e7850babea0ca949968b08d921b0283ab42a3317817dfcf4609ecb5",
+    "source_url": "https://drive.google.com/file/d/1oNeX4Rfdi5dodnb0P9fwMJKa_piY7Le-/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Alnix",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-14187",
+    "printed_revision": "2024-01",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-14187",
+        "brand": "Alnix",
+        "active_ingredients": "Cetirizine dihydrochloride",
+        "registered_strength_and_form": "2.5 mg / mL Syrup (Oral Drops) [Grape Flavor]",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-04-06",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-14187"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-14187 - Alnix - 2.5 mg-mL Syrup (Oral Drops) (Grape Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-14187",
+        "brand": "Alnix",
+        "active_ingredients": "Cetirizine dihydrochloride",
+        "registered_strength_and_form": "2.5 mg / mL Syrup (Oral Drops) [Grape Flavor]",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-04-06",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-14187"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-b6607a8fabf9e6e8",
+    "source_pdf": "data/raw/pils/b6/b6607a8fabf9e6e8b9f76cd9063ebeb5063734ee1d5f76539a5f7e7ba9a06067.pdf",
+    "source_pdf_sha256": "b6607a8fabf9e6e8b9f76cd9063ebeb5063734ee1d5f76539a5f7e7ba9a06067",
+    "source_url": "https://drive.google.com/file/d/1IsFGBsM0G14xqrNirOJrUVnZ_10sZ25J/view?usp=drivesdk",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Barudon",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-15301",
+    "printed_revision": "2024-06",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-15301",
+        "brand": "Barudon",
+        "active_ingredients": "Aluminum hydroxide + Magnesium hydroxide + Oxetacaine",
+        "registered_strength_and_form": "582 mg / 196 mg / 20 mg per 10 mL Oral Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-06-13",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-15301"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-15301 - Barudon - 582 mg-196 mg-20 mg per 10 mL Oral Suspension.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-15301",
+        "brand": "Barudon",
+        "active_ingredients": "Aluminum hydroxide + Magnesium hydroxide + Oxetacaine",
+        "registered_strength_and_form": "582 mg / 196 mg / 20 mg per 10 mL Oral Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-06-13",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-15301"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-babf9cbb08dc3353",
+    "source_pdf": "data/raw/pils/ba/babf9cbb08dc3353d349cb5478832c477213363e8e0b26f087e4d2b71e2aeb7b.pdf",
+    "source_pdf_sha256": "babf9cbb08dc3353d349cb5478832c477213363e8e0b26f087e4d2b71e2aeb7b",
+    "source_url": "https://cima.aemps.es/cima/pdfs/p/56826/P_56826.pdf",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "CANESTEN 10 mg/g POLVO CUTANEO",
+    "language": "Spanish",
+    "country": "Spain",
+    "primary_product_id": "56826",
+    "printed_revision": "2021-07",
+    "page_count": 4,
+    "product_mappings": [
+      {
+        "product_id": "56826",
+        "brand": "CANESTEN 10 mg/g POLVO CUTANEO",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g cutaneous powder",
+        "route": "External topical",
+        "classification": "Prescription",
+        "registration_expiry": "",
+        "record_url": "https://cima.aemps.es/cima/dochtml/p/56826/P_56826.html"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/56826 - CANESTEN 10 mg-g POLVO CUTANEO.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-bbf2118cbfb60a98",
+    "source_pdf": "data/raw/pils/bb/bbf2118cbfb60a9809ed0d508225d955d1d6090ddb08e2b75508688fab8666ef.pdf",
+    "source_pdf_sha256": "bbf2118cbfb60a9809ed0d508225d955d1d6090ddb08e2b75508688fab8666ef",
+    "source_url": "https://drive.google.com/file/d/14d_k1foDg2JMAClgzVLoqvphTrQP1p1v/view?usp=drivesdk",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Neutracid",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-1112-01",
+    "printed_revision": "2018-07",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-1112-01",
+        "brand": "Neutracid",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide",
+        "registered_strength_and_form": "200 mg / 100 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2030-01-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1112-01"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-1112-01 - Neutracid - 200 mg-100 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-1112-01",
+        "brand": "Neutracid",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide",
+        "registered_strength_and_form": "200 mg / 100 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2030-01-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-1112-01"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-bdbad7115184b77f",
+    "source_pdf": "data/raw/pils/bd/bdbad7115184b77f75f55a9ea53bf9d185e6476f3a019ee0360362e7627a77f8.pdf",
+    "source_pdf_sha256": "bdbad7115184b77f75f55a9ea53bf9d185e6476f3a019ee0360362e7627a77f8",
+    "source_url": "https://drive.google.com/file/d/1u3-oXIysvshXTOLTIDggwfG3jx8mHNey/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Expel OD",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-10864",
+    "printed_revision": "2020-07",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-10864",
+        "brand": "Expel OD",
+        "active_ingredients": "Ambroxol hydrochloride",
+        "registered_strength_and_form": "75 mg Sustained-Release Capsule",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-02-20",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-10864"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-10864 - Expel OD - 75 mg Sustained-Release Capsule.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-be74c7d169a1b712",
+    "source_pdf": "data/raw/pils/be/be74c7d169a1b712ec39c17c7f42140270ccb9af8265f0137980be810264969e.pdf",
+    "source_pdf_sha256": "be74c7d169a1b712ec39c17c7f42140270ccb9af8265f0137980be810264969e",
+    "source_url": "https://drive.google.com/file/d/1ZS_apF63hbLBGUBZTUN8qf9McbYXzIZ1/view?usp=drivesdk",
+    "group_id": 7,
+    "group": "Cetirizine",
+    "brand": "Allerkid",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-13730",
+    "printed_revision": "2023-01",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-13730",
+        "brand": "Allerkid",
+        "active_ingredients": "Cetirizine dihydrochloride",
+        "registered_strength_and_form": "2.5 mg/ mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-04-06",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13730"
+      },
+      {
+        "product_id": "DRP-13729",
+        "brand": "Allerkid",
+        "active_ingredients": "Cetirizine dihydrochloride",
+        "registered_strength_and_form": "5 mg/ 5 mL Syrup (Grape Flavor)",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-07-12",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13729"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-13730 - Allerkid - shared leaflet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-13730",
+        "brand": "Allerkid",
+        "active_ingredients": "Cetirizine dihydrochloride",
+        "registered_strength_and_form": "2.5 mg/ mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-04-06",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-13730"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-c08384c76535f83b",
+    "source_pdf": "data/raw/pils/c0/c08384c76535f83bb056b3ae38fd574c03dcb8001c42160badc8c9ac3770412b.pdf",
+    "source_pdf_sha256": "c08384c76535f83bb056b3ae38fd574c03dcb8001c42160badc8c9ac3770412b",
+    "source_url": "https://drive.google.com/file/d/106tx1f0Gab2nG7PVIET0iBS08YCu9sc-/view?usp=drivesdk",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-5349",
+    "printed_revision": "2019-05",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-5349",
+        "brand": "Unbranded",
+        "active_ingredients": "Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-07-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-5349"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/DR-5349 - Unbranded - 5 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-5349",
+        "brand": "Unbranded",
+        "active_ingredients": "Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "5 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-07-21",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-5349"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-c29a3c2f12e7783f",
+    "source_pdf": "data/raw/pils/c2/c29a3c2f12e7783fd7cdd25416178565aaf4871e456097b0cf49c08e03ad47a5.pdf",
+    "source_pdf_sha256": "c29a3c2f12e7783fd7cdd25416178565aaf4871e456097b0cf49c08e03ad47a5",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.14353.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Loritax 2 mg Capsules",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 14353",
+    "printed_revision": "2025-07",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 14353",
+        "brand": "Loritax 2 mg Capsules",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg capsule",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/14353/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 14353 - Loritax 2 mg Capsules.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-c2b6af82d5abd138",
+    "source_pdf": "data/raw/pils/c2/c2b6af82d5abd1381429ebb36263c05021d5e6d1eb352a3094897459bab93ada.pdf",
+    "source_pdf_sha256": "c2b6af82d5abd1381429ebb36263c05021d5e6d1eb352a3094897459bab93ada",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.2206.pdf",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Canesten Thrush External Cream 2%",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 2206",
+    "printed_revision": "2021-02",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 2206",
+        "brand": "Canesten Thrush External Cream 2%",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "20 mg/g external cream",
+        "route": "External topical",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/2206/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/emc 2206 - Canesten Thrush External Cream 2%.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-c3d305c92ba97d23",
+    "source_pdf": "data/raw/pils/c3/c3d305c92ba97d2328123cfcb251aab61c21f56c0ca790f7ddf9a3f2c6cd5f6e.pdf",
+    "source_pdf_sha256": "c3d305c92ba97d2328123cfcb251aab61c21f56c0ca790f7ddf9a3f2c6cd5f6e",
+    "source_url": "https://drive.google.com/file/d/1xo4Lh312akW9H2S8tIoyFNzleyLP_1_y/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Broxitrol",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY33112",
+    "printed_revision": "2018-03-22",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY33112",
+        "brand": "Broxitrol",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "15 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-03-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY33112"
+      },
+      {
+        "product_id": "DR-XY33561",
+        "brand": "Broxitrol",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-07-10",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY33561"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DR-XY33112 - Broxitrol - shared leaflet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY33112",
+        "brand": "Broxitrol",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "15 mg/5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-03-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY33112"
+      },
+      {
+        "product_id": "DR-XY33561",
+        "brand": "Broxitrol",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-07-10",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY33561"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-c9e7a9663b9d8195",
+    "source_pdf": "data/raw/pils/c9/c9e7a9663b9d8195a3c29edda56c9c6b38ae80de7da9958da979ae4a1da66af6.pdf",
+    "source_pdf_sha256": "c9e7a9663b9d8195a3c29edda56c9c6b38ae80de7da9958da979ae4a1da66af6",
+    "source_url": "https://drive.google.com/file/d/1MX9D70ldEHATjN3Ma7iAy23zJNLCtdar/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Pleuragex",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY44106",
+    "printed_revision": "2020-03-02",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY44106",
+        "brand": "Pleuragex",
+        "active_ingredients": "Guaifenesin + Phenylephrine Hydrochloride + Chlorphenamine Maleate",
+        "registered_strength_and_form": "100 mg / 5 mg / 2 mg per 5 mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2030-01-26",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY44106"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY44106 - Pleuragex - 100 mg-5 mg-2 mg per 5 mL Syrup.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-ca00b0f7ba54a9c6",
+    "source_pdf": "data/raw/pils/ca/ca00b0f7ba54a9c635e3abd519b708d53a9063aa3b036df7412b1dcef926b9a4.pdf",
+    "source_pdf_sha256": "ca00b0f7ba54a9c635e3abd519b708d53a9063aa3b036df7412b1dcef926b9a4",
+    "source_url": "https://drive.google.com/file/d/1vE-fhhSmN1TYMjx3dZvVXrhdwVPaWkMi/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Neozep",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-9659",
+    "printed_revision": "2023-03",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-9659",
+        "brand": "Neozep",
+        "active_ingredients": "Phenylephrine HCl + Chlorphenamine Maleate",
+        "registered_strength_and_form": "1 mg/ 0.8 mg per mL Syrup (Oral Drops)",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-02-01",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-9659"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-9659 - Neozep - 1 mg-0.8 mg per mL Syrup (Oral Drops).pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-cad0fb33747727b6",
+    "source_pdf": "data/raw/pils/ca/cad0fb33747727b66a1614be4e90bda6b1f9d1896dd6e19f6266cacc88084164.pdf",
+    "source_pdf_sha256": "cad0fb33747727b66a1614be4e90bda6b1f9d1896dd6e19f6266cacc88084164",
+    "source_url": "https://drive.google.com/file/d/1g3_GNc3jRqI4zD1bMazAi8BOFBI132D_/view",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Zilgam",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-10779",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-10779",
+        "brand": "Zilgam",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide",
+        "registered_strength_and_form": "200 mg / 200 mg Chewable Tablet (Peppermint Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-19",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-10779"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-10779 - Zilgam - 200 mg - 200 mg Chewable Tablet (Peppermint Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-10779",
+        "brand": "Zilgam",
+        "active_ingredients": "Aluminum Hydroxide + Magnesium Hydroxide",
+        "registered_strength_and_form": "200 mg / 200 mg Chewable Tablet (Peppermint Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-11-19",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-10779"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-cddea3ad563bab6b",
+    "source_pdf": "data/raw/pils/cd/cddea3ad563bab6bf2a32a0781a8d7e10e05072aac1c9d5e6ffe979ccfe75959.pdf",
+    "source_pdf_sha256": "cddea3ad563bab6bf2a32a0781a8d7e10e05072aac1c9d5e6ffe979ccfe75959",
+    "source_url": "https://drive.google.com/file/d/1VJ9U0qX5WdKRaxFFFV_plHVNCHCRUzFH/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Equamol",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-12508",
+    "printed_revision": "2024-10-22",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-12508",
+        "brand": "Equamol",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Effervescent Tablet (Lemon Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-08-26",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-12508"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-12508 - Equamol - 500 mg Effervescent Tablet (Lemon Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-12508",
+        "brand": "Equamol",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Effervescent Tablet (Lemon Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-08-26",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-12508"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-ce12119787b61e89",
+    "source_pdf": "data/raw/pils/ce/ce12119787b61e89bb9c34d78171ece7d168212ac7274e6e66fd988a4b8b94fc.pdf",
+    "source_pdf_sha256": "ce12119787b61e89bb9c34d78171ece7d168212ac7274e6e66fd988a4b8b94fc",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.5550.pdf",
+    "group_id": 5,
+    "group": "Aluminum hydroxide (antacid combinations)",
+    "brand": "Maalox Plus Suspension",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 5550",
+    "printed_revision": "2024-05",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 5550",
+        "brand": "Maalox Plus Suspension",
+        "active_ingredients": "Aluminium hydroxide + magnesium hydroxide + simeticone",
+        "registered_strength_and_form": "175 mg / 200 mg / 25 mg per 5 mL oral suspension",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/5550/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/emc 5550 - Maalox Plus Suspension.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-d132368224be7657",
+    "source_pdf": "data/raw/pils/d1/d132368224be76579ccf40038d683e73cfd8b20baf17c214c6bc4436d5d99b48.pdf",
+    "source_pdf_sha256": "d132368224be76579ccf40038d683e73cfd8b20baf17c214c6bc4436d5d99b48",
+    "source_url": "https://drive.google.com/file/d/1p7D8ARK4axBq24VG2nwSw1Ck2zge9aeT/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Broxamed-30",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-8651",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-8651",
+        "brand": "Broxamed-30",
+        "active_ingredients": "Ambroxol (As Hydrochloride)",
+        "registered_strength_and_form": "30 mg Tablet",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2030-01-27",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-8651"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-8651 - Broxamed-30 - 30 mg Tablet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-dbd88114731300a2",
+    "source_pdf": "data/raw/pils/db/dbd88114731300a2c48151209ceb9ac95ed44016f122cba2521e4d9a6b353ecf.pdf",
+    "source_pdf_sha256": "dbd88114731300a2c48151209ceb9ac95ed44016f122cba2521e4d9a6b353ecf",
+    "source_url": "https://drive.google.com/file/d/1y_zmiSA3Bo12qq81AQ6LY7MnPohIceLd/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Mucosolin",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY23628",
+    "printed_revision": "2017-12",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY23628",
+        "brand": "Mucosolin",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "15 mg / 5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-12-10",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY23628"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DR-XY23628 - Mucosolin - 15 mg-5 mL Syrup.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY23628",
+        "brand": "Mucosolin",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "15 mg / 5 mL Syrup",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-12-10",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY23628"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-dbe7aa05f580f544",
+    "source_pdf": "data/raw/pils/db/dbe7aa05f580f5448a90c61d9cb06fcc061268f8b5b4c2a9da73a44ccbfa891c.pdf",
+    "source_pdf_sha256": "dbe7aa05f580f5448a90c61d9cb06fcc061268f8b5b4c2a9da73a44ccbfa891c",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.368.pdf",
+    "group_id": 4,
+    "group": "Loperamide",
+    "brand": "Imodium Instant Melts 2 mg",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 368",
+    "printed_revision": "2026-02",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "emc 368",
+        "brand": "Imodium Instant Melts 2 mg",
+        "active_ingredients": "Loperamide hydrochloride",
+        "registered_strength_and_form": "2 mg oral lyophilisate",
+        "route": "Oral",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/368/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/04 Loperamide/emc 368 - Imodium Instant Melts 2 mg.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-dd1ea1d47f081bfb",
+    "source_pdf": "data/raw/pils/dd/dd1ea1d47f081bfb3f9f1e1f35f83b3a2e807619f31064555d8a5d46e53146a7.pdf",
+    "source_pdf_sha256": "dd1ea1d47f081bfb3f9f1e1f35f83b3a2e807619f31064555d8a5d46e53146a7",
+    "source_url": "https://drive.google.com/file/d/1d3SscFBfuXwEjYOtpeVQEUkgVp5quiSI/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Kidiron-120",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-11228-01",
+    "printed_revision": "2024-06",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-11228-01",
+        "brand": "Kidiron-120",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "120 mg/ 5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-02-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11228-01"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-11228-01 - Kidiron-120 - 120 mg-5 mL Suspension (Orange Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-11228-01",
+        "brand": "Kidiron-120",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "120 mg/ 5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-02-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11228-01"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-dd4fda26d7fad6cd",
+    "source_pdf": "data/raw/pils/dd/dd4fda26d7fad6cdb728b1510933efed753fea9e5759d2d053c72bd649f4cdeb.pdf",
+    "source_pdf_sha256": "dd4fda26d7fad6cdb728b1510933efed753fea9e5759d2d053c72bd649f4cdeb",
+    "source_url": "https://drive.google.com/file/d/1RryT8_VkN4HbEBxCC2gy3obWSWSZvY9g/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-2960",
+    "printed_revision": "2020-06",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-2960",
+        "brand": "None",
+        "active_ingredients": "Ibuprofen + Paracetamol",
+        "registered_strength_and_form": "200 mg/325 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2030-04-22",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-2960"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-2960 - Unbranded - 200 mg-325 mg Tablet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-ddc9bb212dff1c4e",
+    "source_pdf": "data/raw/pils/dd/ddc9bb212dff1c4e609f2e405d72ff62b5c60b6197a77b28a145b360c61ce5b7.pdf",
+    "source_pdf_sha256": "ddc9bb212dff1c4e609f2e405d72ff62b5c60b6197a77b28a145b360c61ce5b7",
+    "source_url": "https://drive.google.com/file/d/1e9YtzxFl0P6rjvajRqgpSzHAFxkKRdZM/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Ambrolem",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7167",
+    "printed_revision": "2018-10-10",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7167",
+        "brand": "Ambrolem",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-09-05",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7167"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-7167 - Ambrolem - 6 mg-mL Syrup (Oral Drops).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7167",
+        "brand": "Ambrolem",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-09-05",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7167"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-de358605b46755d3",
+    "source_pdf": "data/raw/pils/de/de358605b46755d3086afcd59bd97e01d1a5eb8fbdfcf5c6746468d7646a963c.pdf",
+    "source_pdf_sha256": "de358605b46755d3086afcd59bd97e01d1a5eb8fbdfcf5c6746468d7646a963c",
+    "source_url": "https://drive.google.com/file/d/1n8iEMznt_lYydt_AOYPUXRpGqOXaJ_zO/view?usp=drivesdk",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "Bronchilax",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY46756",
+    "printed_revision": "2020-01-08",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY46756",
+        "brand": "Bronchilax",
+        "active_ingredients": "Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "10 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY46756"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/DR-XY46756 - Bronchilax - 10 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY46756",
+        "brand": "Bronchilax",
+        "active_ingredients": "Dextromethorphan Hydrobromide",
+        "registered_strength_and_form": "10 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2027-10-28",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY46756"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-df2481e84fa761c3",
+    "source_pdf": "data/raw/pils/df/df2481e84fa761c32e87a931f012aa8bc073ef337f937d5422995658048be3f2.pdf",
+    "source_pdf_sha256": "df2481e84fa761c32e87a931f012aa8bc073ef337f937d5422995658048be3f2",
+    "source_url": "https://drive.google.com/file/d/1OHNP6Po_k-z35girmnvL31wQjzD_7z2m/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-11227",
+    "printed_revision": "2024-06",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-11227",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-02-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11227"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-11227 - Unbranded - 250 mg-5 mL Suspension (Orange Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-11227",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-02-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11227"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-df778f628ea5448a",
+    "source_pdf": "data/raw/pils/df/df778f628ea5448ac76d10a9b8ef7f175b1e17ac18882bf8c4fd7a9357d1d2b1.pdf",
+    "source_pdf_sha256": "df778f628ea5448ac76d10a9b8ef7f175b1e17ac18882bf8c4fd7a9357d1d2b1",
+    "source_url": "https://drive.google.com/file/d/1BekMOt_TttqSs7rB8UcVi6WNwyo3i7e4/view",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Higesic",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY24137",
+    "printed_revision": "2018-07",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY24137",
+        "brand": "Higesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-04-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY24137"
+      },
+      {
+        "product_id": "DR-XY7198",
+        "brand": "Higesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "125 mg/5 mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-02-23",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY7198"
+      },
+      {
+        "product_id": "DR-XY8460",
+        "brand": "Higesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-09-13",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY8460"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY24137 - Higesic - 250 mg-5 mL Suspension.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY24137",
+        "brand": "Higesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "250 mg/5 mL Suspension",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-04-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY24137"
+      },
+      {
+        "product_id": "DR-XY8460",
+        "brand": "Higesic",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2028-09-13",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY8460"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-eba781aba4147fc7",
+    "source_pdf": "data/raw/pils/eb/eba781aba4147fc70bc6091fbf10018b41ebb0135a57bd4cc117149a95fc3577.pdf",
+    "source_pdf_sha256": "eba781aba4147fc70bc6091fbf10018b41ebb0135a57bd4cc117149a95fc3577",
+    "source_url": "https://drive.google.com/file/d/1LJSV-_nVtRx7jF3fjr4YkdqDemRlm_vx/view?usp=drivesdk",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-10514",
+    "printed_revision": "2024-11-04",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-10514",
+        "brand": "Unbranded",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Enteric-Coated Tablet",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-10-08",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-10514"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-10514 - Unbranded - 5 mg Enteric-Coated Tablet.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-ecc18c3a7ee07fca",
+    "source_pdf": "data/raw/pils/ec/ecc18c3a7ee07fca68bf0f9b9481b272cad954424d6802fe542f6d5fcf01ab10.pdf",
+    "source_pdf_sha256": "ecc18c3a7ee07fca68bf0f9b9481b272cad954424d6802fe542f6d5fcf01ab10",
+    "source_url": "https://www.medicines.org.uk/emc/files/pil.8388.pdf",
+    "group_id": 10,
+    "group": "Clotrimazole (topical)",
+    "brand": "Boots Thrush 1% Cream",
+    "language": "English",
+    "country": "United Kingdom",
+    "primary_product_id": "emc 8388",
+    "printed_revision": "2023-05",
+    "page_count": 4,
+    "product_mappings": [
+      {
+        "product_id": "emc 8388",
+        "brand": "Boots Thrush 1% Cream",
+        "active_ingredients": "Clotrimazole",
+        "registered_strength_and_form": "10 mg/g external cream",
+        "route": "External topical",
+        "classification": "See source record",
+        "registration_expiry": "",
+        "record_url": "https://www.medicines.org.uk/emc/product/8388/pil"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/emc 8388 - Boots Thrush 1% Cream.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-eeb6528ef018f0dc",
+    "source_pdf": "data/raw/pils/ee/eeb6528ef018f0dc73f0733c1cce55acdb036b466b1c5de8b754c349635512e4.pdf",
+    "source_pdf_sha256": "eeb6528ef018f0dc73f0733c1cce55acdb036b466b1c5de8b754c349635512e4",
+    "source_url": "https://drive.google.com/file/d/1y97vej-aoO7cqjH9jp8o3fjls4pXUzt1/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Gofen 400",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY38708",
+    "printed_revision": "2024-05",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY38708",
+        "brand": "Gofen 400",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "400 mg Softgel Capsule",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-11-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY38708"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DR-XY38708 - Gofen 400 - 400 mg Softgel Capsule.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-f0d79447e1594583",
+    "source_pdf": "data/raw/pils/f0/f0d79447e159458360eb3d7038234ea5763694ddd12ef6c31d6785dbeb0bac60.pdf",
+    "source_pdf_sha256": "f0d79447e159458360eb3d7038234ea5763694ddd12ef6c31d6785dbeb0bac60",
+    "source_url": "https://cima.aemps.es/cima/pdfs/p/67155/P_67155.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "NORMOTUS ANTITUSIVO 2 MG/ML SOLUCIÓN ORAL",
+    "language": "Spanish",
+    "country": "Spain",
+    "primary_product_id": "67155",
+    "printed_revision": "2023-01",
+    "page_count": 6,
+    "product_mappings": [
+      {
+        "product_id": "67155",
+        "brand": "NORMOTUS ANTITUSIVO 2 MG/ML SOLUCIÓN ORAL",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "2 mg/mL oral solution",
+        "route": "Oral",
+        "classification": "Nonprescription",
+        "registration_expiry": "",
+        "record_url": "https://cima.aemps.es/cima/dochtml/p/67155/P_67155.html"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/67155 - NORMOTUS ANTITUSIVO 2 MG-ML SOLUCION ORAL.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-f16916eec2ce32dd",
+    "source_pdf": "data/raw/pils/f1/f16916eec2ce32dd1b7aae3e1c119e1549baa3cac79bac20c8c184f4c1916afd.pdf",
+    "source_pdf_sha256": "f16916eec2ce32dd1b7aae3e1c119e1549baa3cac79bac20c8c184f4c1916afd",
+    "source_url": "https://cima.aemps.es/cima/pdfs/p/66417/P_66417.pdf",
+    "group_id": 9,
+    "group": "Dextromethorphan (single ingredient)",
+    "brand": "NOTUS ANTITUSIVO 2 mg/ml SOLUCION ORAL",
+    "language": "Spanish",
+    "country": "Spain",
+    "primary_product_id": "66417",
+    "printed_revision": "2022-01",
+    "page_count": 6,
+    "product_mappings": [
+      {
+        "product_id": "66417",
+        "brand": "NOTUS ANTITUSIVO 2 mg/ml SOLUCION ORAL",
+        "active_ingredients": "Dextromethorphan hydrobromide",
+        "registered_strength_and_form": "2 mg/mL oral solution",
+        "route": "Oral",
+        "classification": "Nonprescription",
+        "registration_expiry": "",
+        "record_url": "https://cima.aemps.es/cima/dochtml/p/66417/P_66417.html"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/66417 - NOTUS ANTITUSIVO 2 mg-ml SOLUCION ORAL.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-f1f879fb9f4915e9",
+    "source_pdf": "data/raw/pils/f1/f1f879fb9f4915e94d0fdb4c316754005f9b4c8785d329f72801c17f26b94b46.pdf",
+    "source_pdf_sha256": "f1f879fb9f4915e94d0fdb4c316754005f9b4c8785d329f72801c17f26b94b46",
+    "source_url": "https://drive.google.com/file/d/1ZbdzvXQQXmhaC2e3QCrPfovYqmZqroIY/view?usp=drivesdk",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Midol",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY30477",
+    "printed_revision": "2024-08-19",
+    "page_count": 5,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY30477",
+        "brand": "Midol",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-The-Counter (OTC) Drug",
+        "registration_expiry": "2030-01-17",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY30477"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/DR-XY30477 - Midol - 200 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY30477",
+        "brand": "Midol",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "200 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-The-Counter (OTC) Drug",
+        "registration_expiry": "2030-01-17",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY30477"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-f3b51ee8db4b76fb",
+    "source_pdf": "data/raw/pils/f3/f3b51ee8db4b76fb5bb8bfe8886769b4db79cbbe53ca2da134c5b99ff7aae3c6.pdf",
+    "source_pdf_sha256": "f3b51ee8db4b76fb5bb8bfe8886769b4db79cbbe53ca2da134c5b99ff7aae3c6",
+    "source_url": "https://drive.google.com/file/d/1dZ-4JKPgfUMHTnRW2cjN0twgIbVCLFSj/view",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Bisapro",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-7552",
+    "printed_revision": "Unclear or unstated",
+    "page_count": 2,
+    "product_mappings": [
+      {
+        "product_id": "DRP-7552",
+        "brand": "Bisapro",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Delayed-Release Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-03-31",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7552"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-7552 - Bisapro - 5 mg Delayed-Release Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-7552",
+        "brand": "Bisapro",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Delayed-Release Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2031-03-31",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-7552"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-f57409795c99db31",
+    "source_pdf": "data/raw/pils/f5/f57409795c99db316834c20efe4b50724f1d85a238f79d0f557646aaa34c925c.pdf",
+    "source_pdf_sha256": "f57409795c99db316834c20efe4b50724f1d85a238f79d0f557646aaa34c925c",
+    "source_url": "https://drive.google.com/file/d/1XKaJx9w-P0NE6xdH04-mqPjg09JtMffw/view?usp=drivesdk",
+    "group_id": 8,
+    "group": "Ambroxol",
+    "brand": "Sybron",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY27723",
+    "printed_revision": "2023-09-20",
+    "page_count": 3,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY27723",
+        "brand": "Sybron",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-09-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY27723"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/08 Ambroxol/DR-XY27723 - Sybron - 6 mg-mL Syrup (Oral Drops).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY27723",
+        "brand": "Sybron",
+        "active_ingredients": "Ambroxol Hydrochloride",
+        "registered_strength_and_form": "6 mg/mL Syrup (Oral Drops)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-09-29",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY27723"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-f5ce26224769dfd7",
+    "source_pdf": "data/raw/pils/f5/f5ce26224769dfd72d5ee1f21b2e93aa8e81142259b07399353162759d3a5007.pdf",
+    "source_pdf_sha256": "f5ce26224769dfd72d5ee1f21b2e93aa8e81142259b07399353162759d3a5007",
+    "source_url": "https://drive.google.com/file/d/1bdbsK1tg9mJ0MKbesV_I-dBr4r44tpe2/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Neozep",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY29558",
+    "printed_revision": "2019-10",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY29558",
+        "brand": "Neozep",
+        "active_ingredients": "Phenylephrine Hydrochloride + Chlorphenamine Maleate + Paracetamol",
+        "registered_strength_and_form": "2.5 mg/500 mcg/125 mg per 5 mL Syrup",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-02-01",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY29558"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY29558 - Neozep - 2.5 mg-500 mcg-125 mg per 5 mL Syrup.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-f5dae6c9d8f4154c",
+    "source_pdf": "data/raw/pils/f5/f5dae6c9d8f4154ce1b3aaba4c384a427e027ee6a22a48022af607097f04a145.pdf",
+    "source_pdf_sha256": "f5dae6c9d8f4154ce1b3aaba4c384a427e027ee6a22a48022af607097f04a145",
+    "source_url": "https://drive.google.com/file/d/1c1qZ0s4bxsrQhnUnV1qLb7qzoVllqzVp/view?usp=drivesdk",
+    "group_id": 1,
+    "group": "Paracetamol",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-11228",
+    "printed_revision": "2024-06",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-11228",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "120 mg/5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-02-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11228"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-11228 - Unbranded - 120 mg-5 mL Suspension (Orange Flavor).pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DRP-11228",
+        "brand": "Unbranded",
+        "active_ingredients": "Paracetamol",
+        "registered_strength_and_form": "120 mg/5 mL Suspension (Orange Flavor)",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2032-02-15",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-11228"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-fb0145e43c36090b",
+    "source_pdf": "data/raw/pils/fb/fb0145e43c36090b65003d0e9d45a409d8c5236cd85971abd2323d2ee7ab3dc3.pdf",
+    "source_pdf_sha256": "fb0145e43c36090b65003d0e9d45a409d8c5236cd85971abd2323d2ee7ab3dc3",
+    "source_url": "https://assets.hpra.ie/products/Human/13791/bed785a5-a815-4554-990f-7b3873f079e9.pdf",
+    "group_id": 6,
+    "group": "Ibuprofen",
+    "brand": "Brufen 600 mg Film-Coated Tablets",
+    "language": "English",
+    "country": "Ireland",
+    "primary_product_id": "HPRA 13791",
+    "printed_revision": "2026-02",
+    "page_count": 9,
+    "product_mappings": [
+      {
+        "product_id": "HPRA 13791",
+        "brand": "Brufen 600 mg Film-Coated Tablets",
+        "active_ingredients": "Ibuprofen",
+        "registered_strength_and_form": "600 mg film-coated tablet",
+        "route": "Oral",
+        "classification": "Prescription",
+        "registration_expiry": "",
+        "record_url": "https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/13791"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/06 Ibuprofen/HPRA 13791 - Brufen 600 mg Film-Coated Tablets.pdf",
+    "screened": false
+  },
+  {
+    "leaflet_id": "PIL-fd22a19c2d52947a",
+    "source_pdf": "data/raw/pils/fd/fd22a19c2d52947abf3173671c9e67c44878bcae2ad5f66da9c6c85ea2df8d06.pdf",
+    "source_pdf_sha256": "fd22a19c2d52947abf3173671c9e67c44878bcae2ad5f66da9c6c85ea2df8d06",
+    "source_url": "https://drive.google.com/file/d/1hS_ZY3XTat_-Jtv7Lx_zbhXtjAMqjMEW/view?usp=drivesdk",
+    "group_id": 2,
+    "group": "Phenylephrine (cold combinations)",
+    "brand": "Neozep Non-Drowsy",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DR-XY30216",
+    "printed_revision": "2019-10",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DR-XY30216",
+        "brand": "Neozep Non-Drowsy",
+        "active_ingredients": "Phenylephrine Hydrochloride + Paracetamol",
+        "registered_strength_and_form": "10 mg / 500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-11-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY30216"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY30216 - Neozep Non-Drowsy - 10 mg-500 mg Tablet.pdf",
+    "screened": true,
+    "screened_product_mappings": [
+      {
+        "product_id": "DR-XY30216",
+        "brand": "Neozep Non-Drowsy",
+        "active_ingredients": "Phenylephrine Hydrochloride + Paracetamol",
+        "registered_strength_and_form": "10 mg / 500 mg Tablet",
+        "route": "Oral",
+        "classification": "Over-the-Counter (OTC) Drug",
+        "registration_expiry": "2029-11-02",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DR-XY30216"
+      }
+    ]
+  },
+  {
+    "leaflet_id": "PIL-ff1e3ce045ba9448",
+    "source_pdf": "data/raw/pils/ff/ff1e3ce045ba944883d1dc2819f233f48e0349c96fd953c53f031939de92adee.pdf",
+    "source_pdf_sha256": "ff1e3ce045ba944883d1dc2819f233f48e0349c96fd953c53f031939de92adee",
+    "source_url": "https://drive.google.com/file/d/1O6ywyqKepdAt89fYR6gYA8_TEwCEto5n/view?usp=drivesdk",
+    "group_id": 3,
+    "group": "Bisacodyl",
+    "brand": "Unbranded",
+    "language": "English",
+    "country": "Philippines",
+    "primary_product_id": "DRP-6328",
+    "printed_revision": "2015-05",
+    "page_count": 1,
+    "product_mappings": [
+      {
+        "product_id": "DRP-6328",
+        "brand": "Unbranded",
+        "active_ingredients": "Bisacodyl",
+        "registered_strength_and_form": "5 mg Delayed-Release Tablet",
+        "route": "",
+        "classification": "Prescription Drug (Rx)",
+        "registration_expiry": "2031-05-04",
+        "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-6328"
+      }
+    ],
+    "original_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-6328 - Unbranded - 5 mg Delayed-Release Tablet.pdf",
+    "screened": false
+  }
+]

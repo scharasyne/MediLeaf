@@ -1,0 +1,379 @@
+{
+  "snapshot_version": "step3-v1-2026-12-12",
+  "date": "2026-12-12",
+  "snapshot_sha256": "480c207c935595e449d3a144268088ade16e62a893e787a3650e9b504f59b98f",
+  "source_file_count": 117,
+  "screened_leaflet_count": 59,
+  "target": 100,
+  "seed": 42,
+  "rule": "Keep ten medicine groups. Allocate up to ten per group, then allocate the shortfall to surplus groups up to fifteen, using the same candidate pool. Report the actual count.",
+  "group_counts": {
+    "1": 14,
+    "2": 7,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 3,
+    "7": 14,
+    "8": 7,
+    "9": 2,
+    "10": 3
+  },
+  "eligibility": "Philippine FDA OTC registration current on the screening date, official English patient leaflet, guide formulation and route, and verified product mapping.",
+  "leaflets": [
+    {
+      "leaflet_id": "PIL-04c6196436c095f3",
+      "sha256": "04c6196436c095f373d8cf242b6aee5a77e0387b786a66a7f0e9c553581cc3b6",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY34979 - Tusedex - 325 mg-25 mg-10 mg Capsule.pdf",
+      "group_id": 2
+    },
+    {
+      "leaflet_id": "PIL-0559c0b287be92d2",
+      "sha256": "0559c0b287be92d2f8ee4565ec770f55bd8b666f1de433f18101a6a824987441",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY18300 - Anaseran - 500 mg Tablet.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-0589dac4983771a1",
+      "sha256": "0589dac4983771a19c5c73ed28ba6a490e048f8fcfe6d935801914d003a4bbda",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DR-XY48304 - Simtec - 10 mg Tablet.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-0998c68fdeb64205",
+      "sha256": "0998c68fdeb6420570872564f80e1900e75505c6aef7242cf842873bdfbe6177",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY45681 - Unbranded - 250 mg-5 mL Oral Suspension (Orange Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-0efa5646f3931b13",
+      "sha256": "0efa5646f3931b13e07e408ef36b5a35ac8410d77c289cb846d493f2131148cf",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY46248 - Disudrin - 5 mg-1 mg Tablet.pdf",
+      "group_id": 2
+    },
+    {
+      "leaflet_id": "PIL-195b89535763da3b",
+      "sha256": "195b89535763da3b979f2e8db7c3830a7079f9fa88246aa6eec95ba5b7dcce10",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-7015 - Ambrolem - 30 mg Tablet.pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-23763c9c4917d081",
+      "sha256": "23763c9c4917d0813b660e7d51bcd7eb5199583f509b120af47d6a4a6a5a2c1a",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY28501 - Unbranded - 125 mg Rectal Suppository.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-23fb6c256a7e35db",
+      "sha256": "23fb6c256a7e35dbccfeb310dbb213a6d0e6cfcd82ca40d987c8d162b8db0ef6",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-7145 - Mucolem Plus - 325 mg-25 mg-10 mg Capsule.pdf",
+      "group_id": 2
+    },
+    {
+      "leaflet_id": "PIL-24491c1c302732de",
+      "sha256": "24491c1c302732de02bb1d47700d677084876dda5a769697fc197e1158ce1582",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DR-XY43686 - One-Cet - 5 mg-5 mL Syrup.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-2f25ce5965c47a62",
+      "sha256": "2f25ce5965c47a620a1ce74e048373120baad9ebfa91e8dbb0d5076d5195c920",
+      "source_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-2912-05 - Monnax Plus - shared leaflet.pdf",
+      "group_id": 5
+    },
+    {
+      "leaflet_id": "PIL-2fdfb87a842fdf94",
+      "sha256": "2fdfb87a842fdf940b91f2bba6beba42ea56c82994680de05219aaddafaf6e11",
+      "source_pdf": "Medicines - Verified PILs/04 Loperamide/DR-XY22591-B - Harvimide - 2 mg Capsule.pdf",
+      "group_id": 4
+    },
+    {
+      "leaflet_id": "PIL-3089b5885cbc3182",
+      "sha256": "3089b5885cbc3182d412ba3c5042143ac72c01ff3272690799a598259529b5ae",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-11136 - Nasalnova - 500 mg-10 mg-2 mg Tablet.pdf",
+      "group_id": 2
+    },
+    {
+      "leaflet_id": "PIL-331d025a095a3ab3",
+      "sha256": "331d025a095a3ab35a226dd56e51c2ef14f658943872ec2188274b2a869bc767",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707-06 - Ziridim - 5 mg-5 mL Syrup.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-3611ce364b06719d",
+      "sha256": "3611ce364b06719dfb0c4e9daa67e55fd37fff826e279a9d9a03c11715428e2b",
+      "source_pdf": "Medicines - Verified PILs/04 Loperamide/DR-X6084 - United Home Lormide - 2 mg Capsule.pdf",
+      "group_id": 4
+    },
+    {
+      "leaflet_id": "PIL-448e9d5af68c5543",
+      "sha256": "448e9d5af68c55433a735c94ccd5a44509231e615ab12bbbaa6b179b564313a8",
+      "source_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DRP-11339 - Novamet - 1% w-w Cream.pdf",
+      "group_id": 10
+    },
+    {
+      "leaflet_id": "PIL-45125218bc836980",
+      "sha256": "45125218bc8369803ae5eef9b442a6b1de4aab30fef1feabb966d55e575dbd42",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-8727-03 - Cetirilife - 10 mg Film-Coated Tablet.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-48af773e5e661f92",
+      "sha256": "48af773e5e661f9283dd697c0b99dda5b2eeecf4f645d7498b1dccdd32e511c4",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DRP-13914 - Bioflu - 2.5 mg-500 mcg-125 mg per 5 mL Suspension.pdf",
+      "group_id": 2
+    },
+    {
+      "leaflet_id": "PIL-56ce0eeb640d2339",
+      "sha256": "56ce0eeb640d2339f95e505e0aa21c15b6ac01a4fcdb6001489db2ab7effec1f",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-7602-02 - Unbranded - 500 mg Tablet.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-5acc6a2ecf6a4cb7",
+      "sha256": "5acc6a2ecf6a4cb7db1b2ca79945924609f4d970e5dcca1ef68439433b1491ba",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3689-03 - Unbranded - 10 mg Film-Coated Tablet.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-5c306b100b09e127",
+      "sha256": "5c306b100b09e1278c90a86b8192f8b1b43cc39d07320cec81c2864eb9932aab",
+      "source_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-6980 - Pain Gard - 200 mg Tablet.pdf",
+      "group_id": 6
+    },
+    {
+      "leaflet_id": "PIL-60992f50b7a357a2",
+      "sha256": "60992f50b7a357a20dcc3a3fcdeef7a4ec19d8bb1f5ad7ac5ac4e432cb22a920",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-7814 - Alagesic - 250 mg-5 mL Suspension (Orange Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-681dbb5049d9a214",
+      "sha256": "681dbb5049d9a214ed45077f8d6e110e1700a840e9471e46f66d0dd32b60f44c",
+      "source_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DR-XY42700 - Canesten - shared leaflet.pdf",
+      "group_id": 10
+    },
+    {
+      "leaflet_id": "PIL-6be724afaa52d9c2",
+      "sha256": "6be724afaa52d9c20812d25bbb767ac054d655127e9fc02779bb55a3a89c0e14",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY33259 - Alpremin - 5 mg-2 mg per 5 mL Syrup.pdf",
+      "group_id": 2
+    },
+    {
+      "leaflet_id": "PIL-72b09856198255cc",
+      "sha256": "72b09856198255cc7e0cdea1b3a089258e4bee021b575e573b568e82c3853b41",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-X7696 - CLOCEPHEN - 500 mg Tablet.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-7c62b1c80564b035",
+      "sha256": "7c62b1c80564b03592dd7de6761c0e20353c7d11e9795a18d20ab2ef2b5e1b2b",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-9294 - Cetrisaph-OD - 2.5 mg-mL Syrup (Oral Drops).pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-7deb00b9ad41d8ca",
+      "sha256": "7deb00b9ad41d8ca8e6a0936f4664bac6497186080acc9d097ec3a7f83b81b5d",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-8067 - Unbranded - shared leaflet.pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-7eeea037fbcfad8a",
+      "sha256": "7eeea037fbcfad8af319b5e24ba93bf620c551fd315f64e132774f1c54aef0fb",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707-05 - Unbranded - 5 mg-5 mL Syrup.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-83251df6a315e63d",
+      "sha256": "83251df6a315e63d2ba97d3961369988acf92164ce975fade850439393afa241",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707 - Aletor - 5 mg-5 mL Syrup.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-864171a57af8d006",
+      "sha256": "864171a57af8d00685017e8aae0093541e9c45c05907bc004ba7f6cec794f20e",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-6229 - Alletrin - 5 mg-5 mL Syrup.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-886a860ee30988f1",
+      "sha256": "886a860ee30988f11a5f8aa6bae5d79f08935bbcd07da3dffb82f6628462c825",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY46366 - Biogesic - 250 mg-5 mL Syrup (Melon Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-8f0f8a7c40257958",
+      "sha256": "8f0f8a7c40257958f84651faa15192162cc52b0c9c47a566c21292ee7f5c6229",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-262-01 - H-One - 10 mg Tablet.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-8f183c81239c11ec",
+      "sha256": "8f183c81239c11ecf3e9e0f59deb9d2e5ebab85db76be12b944d04f32bc9d204",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-1896 - Cetirine - 10 mg Film-Coated Tablet.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-95998f33644c298c",
+      "sha256": "95998f33644c298cce1b38b2e710c05c3f4770db0ce86b64a491cecde95bf3af",
+      "source_pdf": "Medicines - Verified PILs/04 Loperamide/DR-XY25228 - Lorban - 2 mg Capsule.pdf",
+      "group_id": 4
+    },
+    {
+      "leaflet_id": "PIL-966dea4547f14d60",
+      "sha256": "966dea4547f14d60555731ac79a0cd3ed34b2c2e5aaa2fa869bb3dfb77d5efa6",
+      "source_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-7552-01 - Unbranded - 5 mg Delayed-Release Tablet.pdf",
+      "group_id": 3
+    },
+    {
+      "leaflet_id": "PIL-a36fae11dd621f38",
+      "sha256": "a36fae11dd621f3825203f9fec84b28c42e64723157e8868b5293f567ab519f1",
+      "source_pdf": "Medicines - Verified PILs/10 Clotrimazole (topical)/DRP-14344 - Destrimole - 10 mg-g (1% w-w) Topical Cream.pdf",
+      "group_id": 10
+    },
+    {
+      "leaflet_id": "PIL-a5532dd3c12f9291",
+      "sha256": "a5532dd3c12f929151642024dd6e75db3b4a8f58de06f4aba7386b6364d6f544",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-3707-04 - Qualcet - 5 mg-5 mL Syrup.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-a71bf017878fa393",
+      "sha256": "a71bf017878fa39371607e803210d12ac20f7a9d49b1b47ec6bebfbba06d0ef7",
+      "source_pdf": "Medicines - Verified PILs/06 Ibuprofen/DRP-7247 - Unbranded - 200 mg Capsule.pdf",
+      "group_id": 6
+    },
+    {
+      "leaflet_id": "PIL-a92354a7fbeba245",
+      "sha256": "a92354a7fbeba2452de53a82acd53113b5e94b5ce2a128e0bcb8a10914362727",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-561-04 - United Home Fevertab - 500 mg Tablet.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-add8528560b47736",
+      "sha256": "add8528560b4773659681b4cb2d5a7f92643a1bbf3599a35e3e117744e16a994",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-1206 - Broloxin - 6 mg-mL Syrup (Oral Drops).pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-b41d201d75c055fe",
+      "sha256": "b41d201d75c055fe1d038ecfa9580c112b1be96a609ca852cf954f0a40f03d45",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-1408 - Unigesic - 500 mg Tablet.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-b507bdf99e7850ba",
+      "sha256": "b507bdf99e7850babea0ca949968b08d921b0283ab42a3317817dfcf4609ecb5",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-14187 - Alnix - 2.5 mg-mL Syrup (Oral Drops) (Grape Flavor).pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-b6607a8fabf9e6e8",
+      "sha256": "b6607a8fabf9e6e8b9f76cd9063ebeb5063734ee1d5f76539a5f7e7ba9a06067",
+      "source_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-15301 - Barudon - 582 mg-196 mg-20 mg per 10 mL Oral Suspension.pdf",
+      "group_id": 5
+    },
+    {
+      "leaflet_id": "PIL-bbf2118cbfb60a98",
+      "sha256": "bbf2118cbfb60a9809ed0d508225d955d1d6090ddb08e2b75508688fab8666ef",
+      "source_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-1112-01 - Neutracid - 200 mg-100 mg Tablet.pdf",
+      "group_id": 5
+    },
+    {
+      "leaflet_id": "PIL-be74c7d169a1b712",
+      "sha256": "be74c7d169a1b712ec39c17c7f42140270ccb9af8265f0137980be810264969e",
+      "source_pdf": "Medicines - Verified PILs/07 Cetirizine/DRP-13730 - Allerkid - shared leaflet.pdf",
+      "group_id": 7
+    },
+    {
+      "leaflet_id": "PIL-c08384c76535f83b",
+      "sha256": "c08384c76535f83bb056b3ae38fd574c03dcb8001c42160badc8c9ac3770412b",
+      "source_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/DR-5349 - Unbranded - 5 mg-5 mL Syrup.pdf",
+      "group_id": 9
+    },
+    {
+      "leaflet_id": "PIL-c3d305c92ba97d23",
+      "sha256": "c3d305c92ba97d2328123cfcb251aab61c21f56c0ca790f7ddf9a3f2c6cd5f6e",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DR-XY33112 - Broxitrol - shared leaflet.pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-cad0fb33747727b6",
+      "sha256": "cad0fb33747727b66a1614be4e90bda6b1f9d1896dd6e19f6266cacc88084164",
+      "source_pdf": "Medicines - Verified PILs/05 Aluminum hydroxide (antacid combinations)/DRP-10779 - Zilgam - 200 mg - 200 mg Chewable Tablet (Peppermint Flavor).pdf",
+      "group_id": 5
+    },
+    {
+      "leaflet_id": "PIL-cddea3ad563bab6b",
+      "sha256": "cddea3ad563bab6bf2a32a0781a8d7e10e05072aac1c9d5e6ffe979ccfe75959",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-12508 - Equamol - 500 mg Effervescent Tablet (Lemon Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-dbd88114731300a2",
+      "sha256": "dbd88114731300a2c48151209ceb9ac95ed44016f122cba2521e4d9a6b353ecf",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DR-XY23628 - Mucosolin - 15 mg-5 mL Syrup.pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-dd1ea1d47f081bfb",
+      "sha256": "dd1ea1d47f081bfb3f9f1e1f35f83b3a2e807619f31064555d8a5d46e53146a7",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-11228-01 - Kidiron-120 - 120 mg-5 mL Suspension (Orange Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-ddc9bb212dff1c4e",
+      "sha256": "ddc9bb212dff1c4e609f2e405d72ff62b5c60b6197a77b28a145b360c61ce5b7",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DRP-7167 - Ambrolem - 6 mg-mL Syrup (Oral Drops).pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-de358605b46755d3",
+      "sha256": "de358605b46755d3086afcd59bd97e01d1a5eb8fbdfcf5c6746468d7646a963c",
+      "source_pdf": "Medicines - Verified PILs/09 Dextromethorphan (single ingredient)/DR-XY46756 - Bronchilax - 10 mg Tablet.pdf",
+      "group_id": 9
+    },
+    {
+      "leaflet_id": "PIL-df2481e84fa761c3",
+      "sha256": "df2481e84fa761c32e87a931f012aa8bc073ef337f937d5422995658048be3f2",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-11227 - Unbranded - 250 mg-5 mL Suspension (Orange Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-df778f628ea5448a",
+      "sha256": "df778f628ea5448ac76d10a9b8ef7f175b1e17ac18882bf8c4fd7a9357d1d2b1",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DR-XY24137 - Higesic - 250 mg-5 mL Suspension.pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-f1f879fb9f4915e9",
+      "sha256": "f1f879fb9f4915e94d0fdb4c316754005f9b4c8785d329f72801c17f26b94b46",
+      "source_pdf": "Medicines - Verified PILs/06 Ibuprofen/DR-XY30477 - Midol - 200 mg Tablet.pdf",
+      "group_id": 6
+    },
+    {
+      "leaflet_id": "PIL-f3b51ee8db4b76fb",
+      "sha256": "f3b51ee8db4b76fb5bb8bfe8886769b4db79cbbe53ca2da134c5b99ff7aae3c6",
+      "source_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-7552 - Bisapro - 5 mg Delayed-Release Tablet.pdf",
+      "group_id": 3
+    },
+    {
+      "leaflet_id": "PIL-f57409795c99db31",
+      "sha256": "f57409795c99db316834c20efe4b50724f1d85a238f79d0f557646aaa34c925c",
+      "source_pdf": "Medicines - Verified PILs/08 Ambroxol/DR-XY27723 - Sybron - 6 mg-mL Syrup (Oral Drops).pdf",
+      "group_id": 8
+    },
+    {
+      "leaflet_id": "PIL-f5dae6c9d8f4154c",
+      "sha256": "f5dae6c9d8f4154ce1b3aaba4c384a427e027ee6a22a48022af607097f04a145",
+      "source_pdf": "Medicines - Verified PILs/01 Paracetamol/DRP-11228 - Unbranded - 120 mg-5 mL Suspension (Orange Flavor).pdf",
+      "group_id": 1
+    },
+    {
+      "leaflet_id": "PIL-fd22a19c2d52947a",
+      "sha256": "fd22a19c2d52947abf3173671c9e67c44878bcae2ad5f66da9c6c85ea2df8d06",
+      "source_pdf": "Medicines - Verified PILs/02 Phenylephrine (cold combinations)/DR-XY30216 - Neozep Non-Drowsy - 10 mg-500 mg Tablet.pdf",
+      "group_id": 2
+    }
+  ]
+}
