@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "leaflet_id": "PIL-ff1e3ce045ba9448",
+  "source_pdf": "Medicines - Verified PILs/03 Bisacodyl/DRP-6328 - Unbranded - 5 mg Delayed-Release Tablet.pdf",
+  "source_pdf_sha256": "ff1e3ce045ba944883d1dc2819f233f48e0349c96fd953c53f031939de92adee",
+  "source_url": "https://drive.google.com/file/d/1O6ywyqKepdAt89fYR6gYA8_TEwCEto5n/view?usp=drivesdk",
+  "group_id": 3,
+  "group": "Bisacodyl",
+  "brand": "Unbranded",
+  "language": "English",
+  "country": "Philippines",
+  "primary_product_id": "DRP-6328",
+  "printed_revision": "2015-05",
+  "normalized_text_sha256": "7f133e06715ca9c27fc091a49e8bf0b1104667d6c03f08b9c1d63495adfb850d",
+  "canonical_text": "Date of Revision: May 2015\nP300000017693\nSee Formulation.\nby\nfor",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 1224.0,
+      "height_pt": 792.0,
+      "text": "Date of Revision: May 2015\nP300000017693\nSee Formulation.\nby\nfor",
+      "method": "native_pdf",
+      "ocr_attempted": false,
+      "ocr_rotation_deg": 0,
+      "layout": "source_order",
+      "bbox_units": "PDF points, top-left origin",
+      "regions": [
+        {
+          "bbox": [
+            582.5,
+            585.19,
+            637.9,
+            592.86
+          ],
+          "start": 0,
+          "end": 26
+        },
+        {
+          "bbox": [
+            808.24,
+            587.86,
+            841.34,
+            595.52
+          ],
+          "start": 27,
+          "end": 40
+        },
+        {
+          "bbox": [
+            161.59,
+            352.39,
+            199.06,
+            360.75
+          ],
+          "start": 41,
+          "end": 57
+        },
+        {
+          "bbox": [
+            678.28,
+            350.95,
+            683.3,
+            359.03
+          ],
+          "start": 58,
+          "end": 60
+        },
+        {
+          "bbox": [
+            582.74,
+            566.74,
+            587.91,
+            574.26
+          ],
+          "start": 61,
+          "end": 64
+        }
+      ],
+      "review_flags": [],
+      "native_character_count": 64,
+      "start": 0,
+      "end": 64
+    }
+  ],
+  "review_required": false,
+  "product_mappings": [
+    {
+      "product_id": "DRP-6328",
+      "brand": "Unbranded",
+      "active_ingredients": "Bisacodyl",
+      "registered_strength_and_form": "5 mg Delayed-Release Tablet",
+      "route": "",
+      "classification": "Prescription Drug (Rx)",
+      "registration_expiry": "2031-05-04",
+      "record_url": "https://verification.fda.gov.ph/api/search?q=DRP-6328"
+    }
+  ]
+}
