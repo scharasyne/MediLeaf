@@ -1,0 +1,100 @@
+leaflet_id,product_id,page,occurrence_ids,page_flags,nearby_term_differences
+PIL-0559c0b287be92d2,DR-XY18300,2,PIL-0559c0b287be92d2-R0020,check_table_or_columns|fragmented_lines,{}
+PIL-0589dac4983771a1,DR-XY48304,1,PIL-0589dac4983771a1-R0007,check_dose|check_reading_order|check_split_number|possible_merged_words|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-0998c68fdeb64205,DR-XY45681,1,PIL-0998c68fdeb64205-R0003,check_reading_order|possible_merged_words|verify_column_reading_order,{}
+PIL-0d4ac7d0018f5233,emc 15151,1,PIL-0d4ac7d0018f5233-R0007,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|verify_rotated_text_order,{}
+PIL-0efa5646f3931b13,DR-XY46248,1,PIL-0efa5646f3931b13-R0008,check_missing_text|check_reading_order|check_table_or_columns|verify_rotated_text_order,{}
+PIL-137110acd9b80169,emc 13356,2,PIL-137110acd9b80169-R0008,,{}
+PIL-195b89535763da3b,DRP-7015,1,PIL-195b89535763da3b-R0008,check_dose|verify_ocr_text_against_page,{}
+PIL-198d1d388dc9a92e,emc 100748,1,PIL-198d1d388dc9a92e-R0006,check_dose|check_reading_order|check_table_or_columns|possible_merged_words|verify_rotated_text_order,{}
+PIL-1eee2f45376398ba,emc 8329,1,PIL-1eee2f45376398ba-R0007,check_pregnancy|check_reading_order|check_section_boundaries|reconstructed_columns|verify_column_reading_order,{}
+PIL-23763c9c4917d081,DR-XY28501,1,PIL-23763c9c4917d081-R0023,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_table_or_columns|verify_pregnancy_terms|verify_rotated_text_order,"{""canonical_only"": {}, ""vision_only"": {""not"": 1}}"
+PIL-23fb6c256a7e35db,DRP-7145,1,PIL-23fb6c256a7e35db-R0007,check_dose|check_reading_order|check_table_or_columns|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-241a62a9cca02170,SAHPRA 241a62,4,PIL-241a62a9cca02170-R0010,,{}
+PIL-28e33271fc45339b,emc 8552,1,PIL-28e33271fc45339b-R0005,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|check_table_or_columns|verify_rotated_text_order,{}
+PIL-29002b50c33c5ff9,DRP-525,1,PIL-29002b50c33c5ff9-R0009,check_reading_order|verify_column_reading_order,{}
+PIL-2dcb88ed99b468d5,SAHPRA 2dcb88,2,PIL-2dcb88ed99b468d5-R0007,check_reading_order,{}
+PIL-2dcb88ed99b468d5,SAHPRA 2dcb88,3,PIL-2dcb88ed99b468d5-R0013,check_reading_order,{}
+PIL-2f25ce5965c47a62,DRP-2912-05,1,PIL-2f25ce5965c47a62-R0008,fragmented_lines|possible_merged_words|repositioned_bullet|verify_column_reading_order,{}
+PIL-2f25ce5965c47a62,DRP-2912-05,2,PIL-2f25ce5965c47a62-R0017,check_table_or_columns|fragmented_lines,{}
+PIL-2f5d8bfeeff43dec,emc 522,2,PIL-2f5d8bfeeff43dec-R0006,verify_rotated_text_order,{}
+PIL-3089b5885cbc3182,DRP-11136,1,PIL-3089b5885cbc3182-R0007,check_dose|check_missing_text|check_table_or_columns|verify_column_reading_order,{}
+PIL-331d025a095a3ab3,DRP-3707-06,1,PIL-331d025a095a3ab3-R0010|PIL-331d025a095a3ab3-R0020,check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|check_table_or_columns|verify_column_reading_order|verify_pregnancy_terms,"{""canonical_only"": {""not"": 1}, ""vision_only"": {}}"
+PIL-3611ce364b06719d,DR-X6084,1,PIL-3611ce364b06719d-R0008|PIL-3611ce364b06719d-R0018,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_table_or_columns|verify_pregnancy_terms|verify_rotated_text_order,"{""canonical_only"": {}, ""vision_only"": {""not"": 1}}"
+PIL-3cac9a80a32a327b,DRP-10554,1,PIL-3cac9a80a32a327b-R0001,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|verify_rotated_text_order,{}
+PIL-441d12d213d4884c,emc 102509,1,PIL-441d12d213d4884c-R0011,check_dose|check_negation|check_section_boundaries|check_table_or_columns|fragmented_lines|possible_merged_words|verify_column_reading_order,{}
+PIL-448e9d5af68c5543,DRP-11339,1,PIL-448e9d5af68c5543-R0010,verify_column_reading_order,{}
+PIL-45125218bc836980,DRP-8727-03,1,PIL-45125218bc836980-R0007,check_section_boundaries|verify_column_reading_order,{}
+PIL-470af3472797d2a2,emc 2086,1,PIL-470af3472797d2a2-R0005,,{}
+PIL-470af3472797d2a2,emc 2086,3,PIL-470af3472797d2a2-R0011,,{}
+PIL-48af773e5e661f92,DRP-13914,1,PIL-48af773e5e661f92-R0008,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_table_or_columns|native_and_ocr_text_differ|possible_merged_words|repositioned_bullet|suspect_pregnancy_wording|verify_column_reading_order|verify_ocr_text_against_page|verify_pregnancy_terms,"{""canonical_only"": {""unless"": 1}, ""vision_only"": {}}"
+PIL-52e303d9add86246,emc 11689,1,PIL-52e303d9add86246-R0005|PIL-52e303d9add86246-R0012,check_dose|check_missing_text|check_negation|check_reading_order|check_table_or_columns,{}
+PIL-538fbc191bb0dc20,SAHPRA 538fbc,3,PIL-538fbc191bb0dc20-R0011,check_reading_order|check_table_or_columns,{}
+PIL-538fbc191bb0dc20,SAHPRA 538fbc,4,PIL-538fbc191bb0dc20-R0011,check_reading_order|check_section_boundaries|check_table_or_columns,{}
+PIL-56ae8265e6094152,PA0678/155/001,1,PIL-56ae8265e6094152-R0004,check_section_boundaries,{}
+PIL-56ae8265e6094152,PA0678/155/001,2,PIL-56ae8265e6094152-R0004|PIL-56ae8265e6094152-R0008,,{}
+PIL-56ce0eeb640d2339,DRP-7602-02,1,PIL-56ce0eeb640d2339-R0018,check_age|check_dose|check_negation|check_reading_order,{}
+PIL-595155685de6f6d0,emc 11581,2,PIL-595155685de6f6d0-R0009|PIL-595155685de6f6d0-R0010,check_pregnancy|check_reading_order,{}
+PIL-5acc6a2ecf6a4cb7,DRP-3689-03,1,PIL-5acc6a2ecf6a4cb7-R0007|PIL-5acc6a2ecf6a4cb7-R0014,check_negation|check_reading_order|check_section_boundaries|check_table_or_columns|verify_rotated_text_order,{}
+PIL-5c306b100b09e127,DRP-6980,1,PIL-5c306b100b09e127-R0008,check_table_or_columns|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-63a11c766315d52f,emc 5505,1,PIL-63a11c766315d52f-R0006|PIL-63a11c766315d52f-R0010,check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|check_table_or_columns|verify_pregnancy_terms|verify_rotated_text_order,"{""canonical_only"": {""not"": 3}, ""vision_only"": {}}"
+PIL-681dbb5049d9a214,DR-XY42700,1,PIL-681dbb5049d9a214-R0012,check_negation|check_reading_order|check_section_boundaries|check_table_or_columns|reconstructed_columns|verify_column_reading_order,{}
+PIL-6be724afaa52d9c2,DR-XY33259,1,PIL-6be724afaa52d9c2-R0008,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_split_number|verify_column_reading_order|verify_ocr_text_against_page|verify_pregnancy_terms,"{""canonical_only"": {}, ""vision_only"": {""unless"": 1}}"
+PIL-6c51ab147e77131e,emc 9110,1,PIL-6c51ab147e77131e-R0004,check_pregnancy|verify_pregnancy_terms,"{""canonical_only"": {""not"": 2}, ""vision_only"": {}}"
+PIL-6c51ab147e77131e,emc 9110,2,PIL-6c51ab147e77131e-R0010,possible_merged_words,{}
+PIL-6d65111aa78dfc3b,emc 1523,1,PIL-6d65111aa78dfc3b-R0007,check_age|check_dose|check_reading_order|check_split_number|native_text_difference|reconstructed_columns|suspect_pregnancy_wording|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-7682bf81b3afaf50,emc 2207,1,PIL-7682bf81b3afaf50-R0005,check_missing_text|verify_column_reading_order,{}
+PIL-7eeea037fbcfad8a,DRP-3707-05,1,PIL-7eeea037fbcfad8a-R0010|PIL-7eeea037fbcfad8a-R0020,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|verify_column_reading_order|verify_pregnancy_terms,"{""canonical_only"": {""not"": 1}, ""vision_only"": {}}"
+PIL-7face2364cbf544c,emc 8297,1,PIL-7face2364cbf544c-R0005,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|check_table_or_columns|reconstructed_columns|verify_column_reading_order,{}
+PIL-83251df6a315e63d,DRP-3707,1,PIL-83251df6a315e63d-R0009|PIL-83251df6a315e63d-R0019,check_negation|check_pregnancy|check_reading_order|check_section_boundaries|verify_rotated_text_order,{}
+PIL-86df509d78fac221,emc 4079,1,PIL-86df509d78fac221-R0004,check_dose|check_missing_text|check_negation|check_reading_order|check_section_boundaries|check_table_or_columns|fragmented_lines|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-86df509d78fac221,emc 4079,2,PIL-86df509d78fac221-R0010,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-8b031ee1f1a5d52d,emc 369,2,PIL-8b031ee1f1a5d52d-R0006|PIL-8b031ee1f1a5d52d-R0009,verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-8b031ee1f1a5d52d,emc 369,3,PIL-8b031ee1f1a5d52d-R0009,check_section_boundaries|check_table_or_columns|repositioned_bullet|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-939250ad0ddc0be1,DRP-7407,2,PIL-939250ad0ddc0be1-R0014|PIL-939250ad0ddc0be1-R0020,check_section_boundaries|suspect_pregnancy_wording|verify_ocr_text_against_page,{}
+PIL-95998f33644c298c,DR-XY25228,1,PIL-95998f33644c298c-R0009|PIL-95998f33644c298c-R0018,repositioned_bullet|verify_column_reading_order,{}
+PIL-a00651464d04a5f1,DRP-7173,1,PIL-a00651464d04a5f1-R0008,check_reading_order|check_table_or_columns|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-a3118466a58fa153,emc 13049,1,PIL-a3118466a58fa153-R0004,check_table_or_columns,{}
+PIL-a3118466a58fa153,emc 13049,2,PIL-a3118466a58fa153-R0004,check_section_boundaries,{}
+PIL-a3118466a58fa153,emc 13049,3,PIL-a3118466a58fa153-R0010,,{}
+PIL-a36fae11dd621f38,DRP-14344,1,PIL-a36fae11dd621f38-R0009,check_table_or_columns|verify_ocr_text_against_page,{}
+PIL-a465228ec98d64b6,DRP-14735,1,PIL-a465228ec98d64b6-R0010,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_split_number|check_table_or_columns|native_and_ocr_text_differ|native_text_difference|verify_column_reading_order|verify_ocr_text_against_page|verify_pregnancy_terms,"{""canonical_only"": {""unless"": 1}, ""vision_only"": {}}"
+PIL-a5532dd3c12f9291,DRP-3707-04,1,PIL-a5532dd3c12f9291-R0010|PIL-a5532dd3c12f9291-R0020,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|check_table_or_columns|verify_column_reading_order|verify_pregnancy_terms,"{""canonical_only"": {""not"": 1}, ""vision_only"": {}}"
+PIL-a71bf017878fa393,DRP-7247,1,PIL-a71bf017878fa393-R0008,check_table_or_columns|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-a92354a7fbeba245,DRP-561-04,1,PIL-a92354a7fbeba245-R0016,verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-a994d9fe57a561c9,27/20.2.2/0337,3,PIL-a994d9fe57a561c9-R0010,check_reading_order,{}
+PIL-b0dae3357209aa9d,emc 13050,1,PIL-b0dae3357209aa9d-R0004,,{}
+PIL-b0dae3357209aa9d,emc 13050,2,PIL-b0dae3357209aa9d-R0004,check_section_boundaries,{}
+PIL-b0dae3357209aa9d,emc 13050,3,PIL-b0dae3357209aa9d-R0010,,{}
+PIL-b0e67bc524be169b,HPRA 30057,2,PIL-b0e67bc524be169b-R0005|PIL-b0e67bc524be169b-R0007,,{}
+PIL-b0e67bc524be169b,HPRA 30057,4,PIL-b0e67bc524be169b-R0012|PIL-b0e67bc524be169b-R0014|PIL-b0e67bc524be169b-R0016,,{}
+PIL-b41d201d75c055fe,DRP-1408,1,PIL-b41d201d75c055fe-R0014,check_age|check_reading_order|check_section_boundaries|verify_column_reading_order,{}
+PIL-b507bdf99e7850ba,DRP-14187,1,PIL-b507bdf99e7850ba-R0007,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_section_boundaries|check_table_or_columns|possible_merged_words|verify_column_reading_order,{}
+PIL-b6607a8fabf9e6e8,DRP-15301,1,PIL-b6607a8fabf9e6e8-R0011,check_pregnancy|check_section_boundaries|check_table_or_columns|native_and_ocr_text_differ|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-bbf2118cbfb60a98,DRP-1112-01,2,,check_dose|check_missing_text|check_negation|check_pregnancy|verify_column_reading_order|verify_pregnancy_terms,"{""canonical_only"": {}, ""vision_only"": {""not"": 2}}"
+PIL-bdbad7115184b77f,DRP-10864,2,PIL-bdbad7115184b77f-R0015|PIL-bdbad7115184b77f-R0016,check_missing_text|check_reading_order,{}
+PIL-be74c7d169a1b712,DRP-13730,1,PIL-be74c7d169a1b712-R0002,check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_table_or_columns|possible_merged_words|verify_column_reading_order|verify_pregnancy_terms,"{""canonical_only"": {""not"": 1}, ""vision_only"": {}}"
+PIL-c08384c76535f83b,DR-5349,2,PIL-c08384c76535f83b-R0013,verify_ocr_text_against_page,{}
+PIL-c29a3c2f12e7783f,emc 14353,1,PIL-c29a3c2f12e7783f-R0009,check_dose|check_reading_order|check_section_boundaries|possible_merged_words|verify_column_reading_order,{}
+PIL-c2b6af82d5abd138,emc 2206,1,PIL-c2b6af82d5abd138-R0009,check_reading_order|verify_column_reading_order|verify_ocr_text_against_page,{}
+PIL-c2b6af82d5abd138,emc 2206,2,PIL-c2b6af82d5abd138-R0017,repositioned_bullet|verify_column_reading_order,{}
+PIL-c9e7a9663b9d8195,DR-XY44106,1,PIL-c9e7a9663b9d8195-R0008,check_dose|check_missing_text|check_negation|check_section_boundaries|native_and_ocr_text_differ|native_text_difference|verify_ocr_text_against_page|verify_pregnancy_terms,"{""canonical_only"": {""unless"": 1}, ""vision_only"": {}}"
+PIL-cad0fb33747727b6,DRP-10779,1,PIL-cad0fb33747727b6-R0008,check_missing_text|native_and_ocr_text_differ|verify_ocr_text_against_page,{}
+PIL-cddea3ad563bab6b,DRP-12508,1,PIL-cddea3ad563bab6b-R0018,verify_column_reading_order,{}
+PIL-ce12119787b61e89,emc 5550,1,PIL-ce12119787b61e89-R0018,check_section_boundaries|verify_column_reading_order,{}
+PIL-ce12119787b61e89,emc 5550,2,PIL-ce12119787b61e89-R0018,check_pregnancy|check_section_boundaries|check_table_or_columns|verify_column_reading_order,{}
+PIL-dbd88114731300a2,DR-XY23628,1,PIL-dbd88114731300a2-R0012,check_dose|check_missing_text|check_reading_order|reconstructed_columns|verify_column_reading_order|verify_pregnancy_terms,"{""canonical_only"": {""not"": 2}, ""vision_only"": {}}"
+PIL-dd4fda26d7fad6cd,DRP-2960,1,PIL-dd4fda26d7fad6cd-R0008,verify_ocr_text_against_page,{}
+PIL-dd4fda26d7fad6cd,DRP-2960,2,PIL-dd4fda26d7fad6cd-R0017,verify_ocr_text_against_page,{}
+PIL-ddc9bb212dff1c4e,DRP-7167,1,PIL-ddc9bb212dff1c4e-R0008,check_reading_order|verify_ocr_text_against_page,{}
+PIL-ecc18c3a7ee07fca,emc 8388,1,PIL-ecc18c3a7ee07fca-R0005,,{}
+PIL-ecc18c3a7ee07fca,emc 8388,2,PIL-ecc18c3a7ee07fca-R0005,check_table_or_columns,{}
+PIL-eeb6528ef018f0dc,DR-XY38708,1,PIL-eeb6528ef018f0dc-R0010,verify_ocr_text_against_page,{}
+PIL-eeb6528ef018f0dc,DR-XY38708,2,PIL-eeb6528ef018f0dc-R0017,check_reading_order|check_table_or_columns|fragmented_lines|verify_ocr_text_against_page,{}
+PIL-f1f879fb9f4915e9,DR-XY30477,2,PIL-f1f879fb9f4915e9-R0008,suspect_pregnancy_wording,{}
+PIL-f1f879fb9f4915e9,DR-XY30477,5,PIL-f1f879fb9f4915e9-R0023,,{}
+PIL-f57409795c99db31,DR-XY27723,2,PIL-f57409795c99db31-R0043,verify_column_reading_order,{}
+PIL-f5ce26224769dfd7,DR-XY29558,1,PIL-f5ce26224769dfd7-R0005,ambiguous_marker|check_age|check_dose|check_missing_text|check_negation|check_reading_order|check_table_or_columns|repositioned_bullet|verify_rotated_text_order,{}
+PIL-fb0145e43c36090b,HPRA 13791,2,PIL-fb0145e43c36090b-R0006,,{}
+PIL-fb0145e43c36090b,HPRA 13791,4,PIL-fb0145e43c36090b-R0014|PIL-fb0145e43c36090b-R0015|PIL-fb0145e43c36090b-R0016,,{}
+PIL-fd22a19c2d52947a,DR-XY30216,1,PIL-fd22a19c2d52947a-R0007,ambiguous_marker|check_age|check_dose|check_missing_text|check_negation|check_pregnancy|check_reading_order|check_table_or_columns|native_text_difference|verify_column_reading_order|verify_ocr_text_against_page|verify_pregnancy_terms,"{""canonical_only"": {""unless"": 2}, ""vision_only"": {}}"

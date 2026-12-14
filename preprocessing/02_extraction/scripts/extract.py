@@ -181,7 +181,7 @@ def make_page(page, entry, native_only=False):
     max_image=max((coverage(x['bbox'],page.rect) for x in images),default=0)
     suspect=errors>max(5,len(text)*.005)
     force=entry['primary_product_id'] in FORCE_OCR
-    need_ocr=force or suspect or (native_score<MIN_SCAN_TEXT and (images or not original)) or (max_image>.35 and native_score<1050)
+    need_ocr=force or suspect or native_score<MIN_SCAN_TEXT or (max_image>.35 and native_score<1050)
     reasons=[]
     attempted=False
     ocr_rot=0
@@ -212,6 +212,9 @@ def make_page(page, entry, native_only=False):
             reasons.append('verify_image_panel_coverage')
         if force and method=='native_pdf':
             reasons.append('verify_artwork_and_reading_order')
+    # Outlined artwork can contain a sparse text layer and no raster images.
+    if score(region_set) < MIN_SCAN_TEXT:
+        reasons.append('verify_sparse_page_against_render')
     if not region_set or score(region_set)<32:
         if images or (region_set and suspect):
             reasons.append('unreadable_or_incomplete')

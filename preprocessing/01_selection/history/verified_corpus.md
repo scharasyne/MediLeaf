@@ -20,4 +20,4 @@ The collection includes OTC and prescription leaflets. Sources include the Phili
 
 The decision log records printed revision dates, checked page counts, source links, and the outcome for all 108 original PDFs. 11 retained leaflets have an unclear or unstated revision date. A single PDF counts once even when it covers more than one strength. The dextromethorphan group contains single-ingredient products. The clotrimazole group contains cutaneous products.
 
-[Decision log](../data/manifests/archive/final_decision_log.csv)
+[Decision log](../../../data/manifests/archive/final_decision_log.csv)

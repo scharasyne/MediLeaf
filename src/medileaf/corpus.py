@@ -20,7 +20,7 @@ SOURCE_MANIFESTS = {
 }
 RELEASE = Path("data/processed/v1")
 MANIFESTS = Path("data/manifests")
-REPORTS = Path("reports")
+REPORTS = Path("preprocessing/02_extraction/reports")
 
 
 def read_json(path):

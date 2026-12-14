@@ -1,0 +1,10 @@
+# Local OCR inputs and third-party full text
+/01_selection/inputs/vision/
+/01_selection/inputs/check
+/02_extraction/outputs/*.jsonl
+/03_passages/history/pilot/
+/03_passages/history/passages/
+/03_passages/outputs/*.jsonl
+/03_passages/reports/page_audit.json
+/04_final/outputs/*.jsonl
+/04_final/outputs/*.tmp

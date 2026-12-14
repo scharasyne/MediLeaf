@@ -34,7 +34,7 @@ Native and OCR text were checked through page counts, source hashes, offset vali
 
 - Screened JSON files are stored locally under data/processed/v1/screened.
 - Direct JSON files are stored locally under data/processed/v1/direct.
-- [Step 3 manifest](../data/manifests/step3_manifest.csv)
-- [Frozen selection and source hashes](../data/manifests/step3_snapshot.json)
+- [Step 3 manifest](../../../data/manifests/step3_manifest.csv)
+- [Frozen selection and source hashes](../../../data/manifests/step3_snapshot.json)
 - [Page review queue](extraction_review_queue.csv)
 - [Extraction metrics](extraction_metrics.json)

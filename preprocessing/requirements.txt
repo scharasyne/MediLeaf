@@ -1,0 +1,2 @@
+PyMuPDF==1.28.2
+tokenizers==0.23.3
