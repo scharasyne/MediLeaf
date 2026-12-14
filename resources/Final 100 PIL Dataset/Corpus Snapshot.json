@@ -1,0 +1,1659 @@
+{
+  "snapshot_id": "fda-step3-final-100-2026-12-15-v1",
+  "date": "2026-12-15",
+  "source_assessment": "fda-step3-ingredient-coverage-2026-12-15-v2",
+  "source_assessment_snapshot": "../Archive/FDA PILs/Step 3 All Medicines/Assessment Snapshot.json",
+  "source_assessment_manifest": "../Archive/FDA PILs/Step 3 All Medicines/Product and Leaflet Manifest.csv",
+  "source_snapshot_sha256": "b633c86ee21b663a31756b2b1bd477a37f73fb79f7add28635022a22ceecc5a6",
+  "source_manifest_sha256": "4d0d0c52dcbe4101efa5d078443b169d51d85399d9d815e6e30bd555355bb029",
+  "manifest_sha256": "44afb8196206c30a67918e7039ff8007c6b905b5b820c505322b2cf3c065b56a",
+  "target_unique_pils": 100,
+  "base_pils_before_redistribution": 93,
+  "redistributed_slots": 7,
+  "selected_unique_pils": 100,
+  "swap_decisions": [
+    {
+      "original_group": "Bisacodyl",
+      "reserve_group": "Loratadine",
+      "original_available": 5,
+      "reserve_available": 13,
+      "final_reserve_pils": 11
+    },
+    {
+      "original_group": "Aluminum hydroxide",
+      "reserve_group": "Carbocisteine",
+      "original_available": 5,
+      "reserve_available": 17,
+      "final_reserve_pils": 11
+    }
+  ],
+  "excluded_reserve_groups": [
+    "Oral rehydration salts",
+    "Calcium carbonate",
+    "Sodium alginate"
+  ],
+  "group_counts": [
+    {
+      "medicine_group": "Paracetamol",
+      "pool": "Retained core",
+      "available_unique_pils": 27,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Phenylephrine",
+      "pool": "Retained core",
+      "available_unique_pils": 14,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Loratadine",
+      "pool": "Swapped-in reserve",
+      "available_unique_pils": 13,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Loperamide",
+      "pool": "Retained core",
+      "available_unique_pils": 8,
+      "base_slots_filled": 8,
+      "unused_base_slots": 2,
+      "extra_slots_received": 0,
+      "final_pils": 8
+    },
+    {
+      "medicine_group": "Carbocisteine",
+      "pool": "Swapped-in reserve",
+      "available_unique_pils": 17,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Ibuprofen",
+      "pool": "Retained core",
+      "available_unique_pils": 11,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Cetirizine",
+      "pool": "Retained core",
+      "available_unique_pils": 18,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Ambroxol",
+      "pool": "Retained core",
+      "available_unique_pils": 11,
+      "base_slots_filled": 10,
+      "unused_base_slots": 0,
+      "extra_slots_received": 1,
+      "final_pils": 11
+    },
+    {
+      "medicine_group": "Dextromethorphan",
+      "pool": "Retained core",
+      "available_unique_pils": 7,
+      "base_slots_filled": 7,
+      "unused_base_slots": 3,
+      "extra_slots_received": 0,
+      "final_pils": 7
+    },
+    {
+      "medicine_group": "Clotrimazole",
+      "pool": "Retained core",
+      "available_unique_pils": 8,
+      "base_slots_filled": 8,
+      "unused_base_slots": 2,
+      "extra_slots_received": 0,
+      "final_pils": 8
+    }
+  ],
+  "seed": 42,
+  "sampling": "Seeded interleaving of listed composition and strength/form strata, with reassignment of shared leaflets as needed to fill fixed group quotas. Each leaflet is assigned once.",
+  "leaflets": [
+    {
+      "leaflet_id": "PIL-0998c68fdeb64205",
+      "assigned_group": "Paracetamol",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DR-XY45681 - Unbranded - 0998c68f.pdf",
+      "sha256": "0998c68fdeb6420570872564f80e1900e75505c6aef7242cf842873bdfbe6177",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/16 - DR-XY45681 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY45681"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/14qHMw94EQhgIJRR0RWWAaQo_q4_tdCXh/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-23763c9c4917d081",
+      "assigned_group": "Paracetamol",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DR-XY28501 - Unbranded - 23763c9c.pdf",
+      "sha256": "23763c9c4917d0813b660e7d51bcd7eb5199583f509b120af47d6a4a6a5a2c1a",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/18 - DR-XY28501 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY28501"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/17OMGewK_QwlLwySt3prQAjcd68Djgwc-/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-42772a20052ea8c8",
+      "assigned_group": "Paracetamol",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DRP-7860 - Alagesic - 42772a20.pdf",
+      "sha256": "42772a20052ea8c811d6051525a8ce2229900af65129c9870cf0d74a3bea5cca",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/11 - DRP-7860 - Alagesic - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7860"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1bBnsds_MFs0_piIUIEs4tOav7GHXhBHm/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-3e3e2f99e3427fb8",
+      "assigned_group": "Paracetamol",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DRP-15669 - Totalgesic - 3e3e2f99.pdf",
+      "sha256": "3e3e2f99e3427fb85da914de75a3b8749d644d75d8558055d7e2e4108259f9c5",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/07 - DRP-15669 - Totalgesic - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-15669"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1a4RM1SsGfK_lzzS4_-b9lx3VYl2Zhmiw/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-0559c0b287be92d2",
+      "assigned_group": "Paracetamol",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DR-XY18300 - Anaseran - 0559c0b2.pdf",
+      "sha256": "0559c0b287be92d2f8ee4565ec770f55bd8b666f1de433f18101a6a824987441",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/09 - DR-XY18300 - Anaseran - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY18300"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Y1s-1PD-Kydd7Xozbfc3CbjzTRi6UBQf/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-0552c73215c5ac18",
+      "assigned_group": "Paracetamol",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DRP-7067 - Diaflu - 0552c732.pdf",
+      "sha256": "0552c73215c5ac1848c08e842ab14ffea839b786a6028029def9ffab29a817d8",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/14 - DRP-7067 - Diaflu - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7067"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/18QAULeDJQP2aL-jcQdL_1IEjNQmycdCQ/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-6f879061587b9e92",
+      "assigned_group": "Paracetamol",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DRP-11227 - Unbranded - 6f879061.pdf",
+      "sha256": "6f879061587b9e928e2d71c38024b44d6efced9c05c752c86b5bd0285aaa4cd1",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/05 - DRP-11227 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-11227"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1OHNP6Po_k-z35girmnvL31wQjzD_7z2m/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-f0640f4772cb7575",
+      "assigned_group": "Paracetamol",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DRP-11228-01 - Kidiron-120 - f0640f47.pdf",
+      "sha256": "f0640f4772cb7575153b534ba54c61237e1d84a053651e44ccc627ea72e6cf3b",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/04 - DRP-11228-01 - Kidiron-120 - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-11228-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1d3SscFBfuXwEjYOtpeVQEUkgVp5quiSI/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-ba17047ea13ddba6",
+      "assigned_group": "Paracetamol",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/HRP-322 - Alagesic - ba17047e.pdf",
+      "sha256": "ba17047ea13ddba607cd32f999a89ae89de9d9d2e655bdf65a1a4a684c73eb8c",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/08 - HRP-322 - Alagesic - PIL_01.pdf",
+      "fda_registrations": [
+        "HRP-322"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/11sWbf-151HCzb45LJ8xo7G2JiLpeamj_/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-a91df91df53e3c9e",
+      "assigned_group": "Paracetamol",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Paracetamol/DR-XY47371 - Tylenol - a91df91d.pdf",
+      "sha256": "a91df91df53e3c9e4d7bbc20115a886c9cba8fbd4f91e89db3a9888a83e14a20",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/01 - DR-XY47371 - Tylenol - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY47371"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1ztOqE2zywwGL-SjsvVvjrkRoK1GQgmPC/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-47cfd417277cbdf8",
+      "assigned_group": "Paracetamol",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Paracetamol/DR-XY46873 - Unbranded - 47cfd417.pdf",
+      "sha256": "47cfd417277cbdf8c91040c1ff35192ab09a69714ba72a0bb6e2dcef2145ca6c",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/15 - DR-XY46873 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY46873",
+        "DRHR-1756"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/12cPo7o1MNT5DiciBAgNLxqTpCc30ylKA/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1_dfd83UDrjlaFmTsuI9lOQfcPLMAyffP/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-fd22a19c2d52947a",
+      "assigned_group": "Phenylephrine",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DR-XY30216 - Neozep Non-Drowsy - fd22a19c.pdf",
+      "sha256": "fd22a19c2d52947abf3173671c9e67c44878bcae2ad5f66da9c6c85ea2df8d06",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/12 - DR-XY30216 - Neozep Non-Drowsy - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY30216"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1hS_ZY3XTat_-Jtv7Lx_zbhXtjAMqjMEW/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-00e8151147191e77",
+      "assigned_group": "Phenylephrine",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DRP-9675 - Unbranded - 00e81511.pdf",
+      "sha256": "00e8151147191e77875df56494f15a019778fdbb00f48d2ab12be7ebbbaf14e8",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/17 - DRP-9675 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-9675"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1lOcfYpJjllhgAk41ibK_2GAEnQ5TRfGb/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-c9e7a9663b9d8195",
+      "assigned_group": "Phenylephrine",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DR-XY44106 - Pleuragex - c9e7a966.pdf",
+      "sha256": "c9e7a9663b9d8195a3c29edda56c9c6b38ae80de7da9958da979ae4a1da66af6",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/14 - DR-XY44106 - Pleuragex - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY44106"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1MX9D70ldEHATjN3Ma7iAy23zJNLCtdar/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-48af773e5e661f92",
+      "assigned_group": "Phenylephrine",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DRP-13914 - Bioflu - 48af773e.pdf",
+      "sha256": "48af773e5e661f9283dd697c0b99dda5b2eeecf4f645d7498b1dccdd32e511c4",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/17 - DRP-13914 - Bioflu - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-13914"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/163BpED_8Q64k7Q-JnMdRFzea23_SPYTg/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-f5ce26224769dfd7",
+      "assigned_group": "Phenylephrine",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DR-XY29558 - Neozep - f5ce2622.pdf",
+      "sha256": "f5ce26224769dfd72d5ee1f21b2e93aa8e81142259b07399353162759d3a5007",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/20 - DR-XY29558 - Neozep - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY29558"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1bdbsK1tg9mJ0MKbesV_I-dBr4r44tpe2/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-ca00b0f7ba54a9c6",
+      "assigned_group": "Phenylephrine",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DRP-9659 - Neozep - ca00b0f7.pdf",
+      "sha256": "ca00b0f7ba54a9c635e3abd519b708d53a9063aa3b036df7412b1dcef926b9a4",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/07 - DRP-9659 - Neozep - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-9659"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1vE-fhhSmN1TYMjx3dZvVXrhdwVPaWkMi/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-3089b5885cbc3182",
+      "assigned_group": "Phenylephrine",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DRP-11136 - Nasalnova - 3089b588.pdf",
+      "sha256": "3089b5885cbc3182d412ba3c5042143ac72c01ff3272690799a598259529b5ae",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/18 - DRP-11136 - Nasalnova - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-11136"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1gjvfiHoSfR1NAuvmfRCpmtTiuqfUmseE/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-6be724afaa52d9c2",
+      "assigned_group": "Phenylephrine",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DR-XY33259 - Alpremin - 6be724af.pdf",
+      "sha256": "6be724afaa52d9c20812d25bbb767ac054d655127e9fc02779bb55a3a89c0e14",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/01 - DR-XY33259 - Alpremin - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY33259"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1O7pWmYl3XwfXTRd3ZlLMMRFXFH_GKWL2/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-a465228ec98d64b6",
+      "assigned_group": "Phenylephrine",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DRP-14736 - Disudrin - a465228e.pdf",
+      "sha256": "a465228ec98d64b6ac170e9c63151d99dfa9cc932a2a7274e0f2a92a0c600b2e",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/06 - DRP-14736 - Disudrin - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-14736",
+        "DRP-14735"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1oKDDpw0JeSBIUMl3U4ibFfIHEz-R5vgA/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1TPa77Z_T8QJahlyo6MkemgVLP4w9M9zT/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-0efa5646f3931b13",
+      "assigned_group": "Phenylephrine",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Phenylephrine/DR-XY46248 - Disudrin - 0efa5646.pdf",
+      "sha256": "0efa5646f3931b13e07e408ef36b5a35ac8410d77c289cb846d493f2131148cf",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/04 - DR-XY46248 - Disudrin - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY46248"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1KawJL1osWBYqwDmsasqOM48yeqwRcxyI/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-109128fab9312f31",
+      "assigned_group": "Phenylephrine",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Phenylephrine/DRP-4066-02 - Unbranded - 109128fa.pdf",
+      "sha256": "109128fab9312f31455ab0b20503e0d77348959a943fbd6a11e6c1c80060b684",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/09 - DRP-4066-02 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-4066-02"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1N7Q0ZiMXACISdI0kO_wNa3duZMwt-0MY/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-86677799553505b4",
+      "assigned_group": "Loratadine",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-852-03 - Godine - 86677799.pdf",
+      "sha256": "86677799553505b414a91ed062d3f8e468cb3af5544cbc96b15c4c664be43d08",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DRP-852-03 - Godine - 866777995.pdf",
+      "fda_registrations": [
+        "DRP-852-03"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1407c3Ip0bzQFtd_jCjYKLlakipRiniPk/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-eac9ce47f370e898",
+      "assigned_group": "Loratadine",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-896-01 - Lorato - eac9ce47.pdf",
+      "sha256": "eac9ce47f370e898a24d55960f4cb30235d30b7f17da0872c5b62b2e6c5f7b55",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DRP-896-01 - Lorato - eac9ce47f.pdf",
+      "fda_registrations": [
+        "DRP-896-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1PetE6x4d4XPc6G_BZJBwaftUc2YM-9mE/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-1a85587be0393ef9",
+      "assigned_group": "Loratadine",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DR-XY37553 - Lorange - 1a85587b.pdf",
+      "sha256": "1a85587be0393ef9738fdb042e553327e7e119c02d43a0d80d1c8ff56780c509",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DR-XY37553 - Lorange - 1a85587be.pdf",
+      "fda_registrations": [
+        "DR-XY37553"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1pSd8x_zdLLeU7rngz2U0yKLsjKBuORHI/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-6d33ed11de271a7d",
+      "assigned_group": "Loratadine",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-9296 - Allersaph-5 - 6d33ed11.pdf",
+      "sha256": "6d33ed11de271a7df8c56b8591040bcfd66a6f52b78ba4324b237f35c0a5c333",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Loratadine/DRP-9296 - Allersaph-5 - 6d33ed11d.pdf",
+      "fda_registrations": [
+        "DRP-9296"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Zmb_WEE9vLrzGgGa8ZpoQscXz4Mp_b_Q/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-621011191ad1e558",
+      "assigned_group": "Loratadine",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DR-XY46593 - Claritin - 62101119.pdf",
+      "sha256": "621011191ad1e558bec53b883dd104f31cd08ae228dbdbadafb8859712d85d75",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DR-XY46593 - Claritin - 621011191.pdf",
+      "fda_registrations": [
+        "DR-XY46593"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Gk7rVWMsF411j8O_uHooCB0y8cp_tZJM/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-809c72b665078a3d",
+      "assigned_group": "Loratadine",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-12191 - Loratamed - 809c72b6.pdf",
+      "sha256": "809c72b665078a3d9626ba65aa5a2926979f7b19dccf49753680f47267829010",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DRP-12191 - Loratamed - 809c72b66.pdf",
+      "fda_registrations": [
+        "DRP-12191"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1wMdgyWOCOZX8-IP7UABpu6KQ6ot-56wb/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-83b9d6dbb0f54654",
+      "assigned_group": "Loratadine",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DR-XY39650 - Unbranded - 83b9d6db.pdf",
+      "sha256": "83b9d6dbb0f546544f97965856b05036031844307334c423f1c75c364c59d19f",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Loratadine/DR-XY39650 - None - 83b9d6dbb.pdf",
+      "fda_registrations": [
+        "DR-XY39650",
+        "DRP-8794"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/191I6fzbjyChEBlNlxRYEqMaZaysMJr5t/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1l4oWL582i17hcFADhmRhCOOHovi3RV9Q/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-5ccc62f765e50001",
+      "assigned_group": "Loratadine",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-9296-01 - Allos - 5ccc62f7.pdf",
+      "sha256": "5ccc62f765e500013e910228f5ead68f99ef99471c68f058d083905c74421496",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DRP-9296-01 - Allos - 5ccc62f76.pdf",
+      "fda_registrations": [
+        "DRP-9296-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1XPUDpLsPDagNK5L12EWXHjta9zOW20H1/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-7abe12c345e10165",
+      "assigned_group": "Loratadine",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-852-05 - Unbranded - 7abe12c3.pdf",
+      "sha256": "7abe12c345e101650c2ffe359bc09eddddb3e12641ebc96bc6196fd4a03bcb19",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DRP-852-05 - Unbranded - 7abe12c34.pdf",
+      "fda_registrations": [
+        "DRP-852-05"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/16yHLZwPTIIXfYULgHnrfcOu9d_Xocgtg/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-897a67812ba850fc",
+      "assigned_group": "Loratadine",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loratadine/DRP-12191-01 - Loranix - 897a6781.pdf",
+      "sha256": "897a67812ba850fca0437ce2b097a97a99ea1d29fa40e94047c2efc23ba038d7",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Loratadine/DRP-12191-01 - Loranix - 897a67812.pdf",
+      "fda_registrations": [
+        "DRP-12191-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1e-4wXTX3mbO5HGPlbGcyrZfTA_os3GY9/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-acfa9efca392a425",
+      "assigned_group": "Loratadine",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Loratadine/DR-XY47109 - Claritin - acfa9efc.pdf",
+      "sha256": "acfa9efca392a425c113fa9be0ef44deed12c3d9c5215a958a16d0f5b2d25707",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/DR-XY47109 - Claritin - acfa9efca.pdf",
+      "fda_registrations": [
+        "DR-XY47109"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/10NuxUOqDIzG2o_1bnk2VHKnYC09B52C_/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-f84498a87f2d7367",
+      "assigned_group": "Loperamide",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DRP-562-05 - Unbranded - f84498a8.pdf",
+      "sha256": "f84498a87f2d73677dfd381bf741456e42bf35054ae8d9fb5ea27f2df14ba26d",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/03 - DRP-562-05 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-562-05"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1JZ5kji4moD9164FdJWc4AdXXcWMhmZ_3/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-3611ce364b06719d",
+      "assigned_group": "Loperamide",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DR-X6084 - United Home Lormide - 3611ce36.pdf",
+      "sha256": "3611ce364b06719dfb0c4e9daa67e55fd37fff826e279a9d9a03c11715428e2b",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/02 - DR-X6084 - United Home Lormide - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-X6084"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1lktCgJHy_SyqGuV2LzOMzs6o4YKjpSMX/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-db38bd589fa3934a",
+      "assigned_group": "Loperamide",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DRP-562-01 - Unbranded - db38bd58.pdf",
+      "sha256": "db38bd589fa3934a8cf37ac3790b1af6c4ece5be6a4c45a22b313252666a0fe3",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/04 - DRP-562-01 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-562-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1WJRDe7eUixMeI_pINOrFnj3yQWYAaG7p/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-97f8e57fb0ec4783",
+      "assigned_group": "Loperamide",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DRP-12190-02 - Lopedium - 97f8e57f.pdf",
+      "sha256": "97f8e57fb0ec4783e5498bd48e8c2e8cb10afff33f32064b8daac6869ce578c0",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/06 - DRP-12190-02 - Lopedium - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-12190-02"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1ivWKL9vbD6SXg-yGVMIHGgOevyRCY5Nt/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-b4cc3b496b737b4d",
+      "assigned_group": "Loperamide",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DRP-7212 - Dialomide - b4cc3b49.pdf",
+      "sha256": "b4cc3b496b737b4dc1b6e4b420baab29773019b2cb36e0253ca173554f2d5a26",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/08 - DRP-7212 - Dialomide - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7212"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/10po2YagIFIQ25OBH613E7lElnp_jq1wg/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-55bcbf1af86ff4aa",
+      "assigned_group": "Loperamide",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DRP-11778 - Diaplus - 55bcbf1a.pdf",
+      "sha256": "55bcbf1af86ff4aa78de42f005521924a5193598e6008abda030ba15b03ce2ae",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/05 - DRP-11778 - Diaplus - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-11778"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/157Ox1XDscY_ueSoldsAFx_krS9B3UOeL/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-e05ffd2277bfad81",
+      "assigned_group": "Loperamide",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DRP-12190-01 - Goperamide - e05ffd22.pdf",
+      "sha256": "e05ffd2277bfad8199d4e1f056c869fb1341ae53865db9ec9433e54436dff292",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/07 - DRP-12190-01 - Goperamide - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-12190-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1yBGYnYvaXlpimzfGBWKQipNWKAt1VQmY/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-95998f33644c298c",
+      "assigned_group": "Loperamide",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Loperamide/DR-XY25228 - Lorban - 95998f33.pdf",
+      "sha256": "95998f33644c298cce1b38b2e710c05c3f4770db0ce86b64a491cecde95bf3af",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Loperamide/01 - DR-XY25228 - Lorban - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY25228"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1244H19scqWVDPTzdPJJJWv4LPWdBOvYK/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-f3b6650f22928000",
+      "assigned_group": "Carbocisteine",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/DRP-9781 - Diacof - f3b6650f.pdf",
+      "sha256": "f3b6650f22928000c34a92c86194e668fcd337cdb74b79f4d3751b3db631b5e2",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/DRP-9781 - Diacof - f3b6650f2.pdf",
+      "fda_registrations": [
+        "DRP-9781"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Tt1WLMLUq4bsgX4dKdBpwb8UaNFtaSD1/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-4e3423b0d3599127",
+      "assigned_group": "Carbocisteine",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/DRHR-1059 - Elicough - 4e3423b0.pdf",
+      "sha256": "4e3423b0d3599127d0fc794bea9e63a3f8dbb4534db3a3c6e5cb33876b228e1d",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/DRHR-1059 - Elicough - 4e3423b0d.pdf",
+      "fda_registrations": [
+        "DRHR-1059"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1E4oUPWB_Yq5YwBTp7k-vDhsCO2zAUPUW/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-8d871efaf469a0cb",
+      "assigned_group": "Carbocisteine",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/HRP-321 - Diacof - 8d871efa.pdf",
+      "sha256": "8d871efaf469a0cb55ccfd4c267075b6af1e12d3e89bc0eb3c5fb454187cc4ea",
+      "source_library_pdf": "../Archive/FDA PILs/Reserve FDA Source Archive/Carbocisteine/HRP-321 - Diacof - 8d871efaf.pdf",
+      "fda_registrations": [
+        "HRP-321"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1kpqpB97Tqd9qzEguy-qXjcgJxd03CUv9/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-60fc2a4302242539",
+      "assigned_group": "Carbocisteine",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/HRP-122 - Diacof - 60fc2a43.pdf",
+      "sha256": "60fc2a430224253951a7c5460ea5597a87a16c073f9da509e2e820216621d03e",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/HRP-122 - Diacof - 60fc2a430.pdf",
+      "fda_registrations": [
+        "HRP-122"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1IcVq4zxbazHpt_efCWDxGO_aqNQ8BKMv/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-36e1829f25d61d8d",
+      "assigned_group": "Carbocisteine",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/DRHR-720 - Solmux Forte - 36e1829f.pdf",
+      "sha256": "36e1829f25d61d8d165227e96f531a39fd4e47607664c4d96693165e0a249ed4",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/DRHR-720 - Solmux Forte - 36e1829f2.pdf",
+      "fda_registrations": [
+        "DRHR-720"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1N374noExmBzyiOM1Ovw7SKmGV50_sfmd/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-8cd787b3fe9e9470",
+      "assigned_group": "Carbocisteine",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/HRP-306 - Laxobron - 8cd787b3.pdf",
+      "sha256": "8cd787b3fe9e947080e430313be8c5f88535084ae6c3cd7acb7a601563080516",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/HRP-306 - Laxobron - 8cd787b3f.pdf",
+      "fda_registrations": [
+        "HRP-306"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1KzoAJf0T13H1SR38quUyLG3NT4sR4_6f/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-70f71bfa6a2ed7cb",
+      "assigned_group": "Carbocisteine",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/HRP-071 - Unbranded - 70f71bfa.pdf",
+      "sha256": "70f71bfa6a2ed7cb9e9d7e86dba40a6893d369bcf173804fcabca0c971ab5913",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/HRP-071 - None - 70f71bfa6.pdf",
+      "fda_registrations": [
+        "HRP-071"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1n6knxYt3ljYFs5ObNzNiJ9f-JBfpkcX5/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-38373d89c39f466b",
+      "assigned_group": "Carbocisteine",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/DRHR-1572 - Nivicof - 38373d89.pdf",
+      "sha256": "38373d89c39f466b725ae06fd93e6802edd747acc781a977041aa18386d7035d",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/DRHR-1203 - Nivicof - 38373d89c.pdf",
+      "fda_registrations": [
+        "DRHR-1572",
+        "DRHR-1203",
+        "DRHR-1364"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/117Cu7b_IUMpZeT56uWsnMLxTYGwy-NNJ/view?usp=drivesdk",
+        "https://drive.google.com/file/d/15_uysCqsLpi327bDAP2c9TeurAoY1dcX/view?usp=drivesdk",
+        "https://drive.google.com/file/d/19CdveFJz3UlZTBDHD-QfQ6OsTO8IhPC0/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-c316a4791e092cc4",
+      "assigned_group": "Carbocisteine",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/HRP-069 - Abluent - c316a479.pdf",
+      "sha256": "c316a4791e092cc4518337d39c9525b3010f9fc4f27978ae86e411b020ea1053",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/HRP-069 - Abluent - c316a4791.pdf",
+      "fda_registrations": [
+        "HRP-069"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1adKSPPOPwQuobP_rDFaB3ksBWraMg2zr/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-0808d35a6cb155dd",
+      "assigned_group": "Carbocisteine",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Carbocisteine/DRP-9683 - Carbomux Plus - 0808d35a.pdf",
+      "sha256": "0808d35a6cb155dd9fc74b4e16eac030b7fe1e607bb23d04844a945c4050b45e",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/DRP-9683 - Carbomux Plus - 0808d35a6.pdf",
+      "fda_registrations": [
+        "DRP-9683"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1YTX5TZbcyYeIOKN4FJxl6_LWvUBHS8ij/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-9ae1993e9c6315b8",
+      "assigned_group": "Carbocisteine",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Carbocisteine/HRP-178 - Diacof - 9ae1993e.pdf",
+      "sha256": "9ae1993e9c6315b8a62ed8a495d90914e9621b0e72628f283280965b5ee7dcf4",
+      "source_library_pdf": "../Archive/FDA PILs/Additional FDA Reserve Originals/Carbocisteine/HRP-178 - Diacof - 9ae1993e9.pdf",
+      "fda_registrations": [
+        "HRP-178"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1cpa7PF0sh_QOFQyXGa8HSlSk7C1QAi2C/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-5c306b100b09e127",
+      "assigned_group": "Ibuprofen",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-6980 - Pain Gard - 5c306b10.pdf",
+      "sha256": "5c306b100b09e1278c90a86b8192f8b1b43cc39d07320cec81c2864eb9932aab",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/12 - DRP-6980 - Pain Gard - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-6980"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1hG3lb-RJYByk4IT6VSQbjOa3xtYePbMF/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-6103d82c63947d57",
+      "assigned_group": "Ibuprofen",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-13866 - Dolan FP - 6103d82c.pdf",
+      "sha256": "6103d82c63947d57af4c38388ebd3da965b5ad431a91fe0b69f77d3c667585cf",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/02 - DRP-13866 - Dolan FP - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-13866",
+        "DRP-13865"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1bjd7NxIg90dv-QotUz6lHpQqbXQu-I5z/view?usp=drivesdk",
+        "https://drive.google.com/file/d/19Lrxzp0QU6--bG8gpCi3iwLZrhSgRdQN/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-e0799bc3811af5b5",
+      "assigned_group": "Ibuprofen",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-7174 - Unbranded - e0799bc3.pdf",
+      "sha256": "e0799bc3811af5b5542d728112c0c58bc63110832de92ce7ff093fdadc09f275",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/05 - DRP-7174 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7174",
+        "DRP-7175"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1UBScNjoWH3HrPRRGIUjTs6xMMKcOEEbT/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1iMnVdaPIVpIXhvjmFN2j1U6Xxfqj7RTP/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-4ac1f1ad1a03d731",
+      "assigned_group": "Ibuprofen",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DR-XY42515 - Octagesic Plus - 4ac1f1ad.pdf",
+      "sha256": "4ac1f1ad1a03d7311b708f08d3f0900bb000fed653effeb0afb507c7b6fac306",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/10 - DR-XY42515 - Octagesic Plus - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY42515"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/18o7Ln2y9YDQqwJ8M7JNk7sUNWv7OQGkA/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-eeb6528ef018f0dc",
+      "assigned_group": "Ibuprofen",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DR-XY38708 - Gofen 400 - eeb6528e.pdf",
+      "sha256": "eeb6528ef018f0dc73f0733c1cce55acdb036b466b1c5de8b754c349635512e4",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/04 - DR-XY38708 - Gofen 400 - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY38708"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1y97vej-aoO7cqjH9jp8o3fjls4pXUzt1/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-a71bf017878fa393",
+      "assigned_group": "Ibuprofen",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-7247 - Unbranded - a71bf017.pdf",
+      "sha256": "a71bf017878fa39371607e803210d12ac20f7a9d49b1b47ec6bebfbba06d0ef7",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/11 - DRP-7247 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7247"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/18q8fxre8MD6F1pqEfuFhsMzcrjpbfv5m/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-a00651464d04a5f1",
+      "assigned_group": "Ibuprofen",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-7173 - Diatafen - a0065146.pdf",
+      "sha256": "a00651464d04a5f10bcf6ef5e5333af883c862f03f5acf651036b56702f27ef7",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/18 - DRP-7173 - Diatafen - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7173"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1IuuaYK09dujUr5ExO_JZpgAWwjdig0ch/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-0badbca29477f377",
+      "assigned_group": "Ibuprofen",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-10766 - Ibutamed - 0badbca2.pdf",
+      "sha256": "0badbca29477f377f3630cce670643f33532afb1ad215e8e9942e8624c59beac",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/17 - DRP-10766 - Ibutamed - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-10766"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1OARCGUjcIvLnwggcdMLjdaKKqxT-4yf7/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-f1f879fb9f4915e9",
+      "assigned_group": "Ibuprofen",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DR-XY30477 - Midol - f1f879fb.pdf",
+      "sha256": "f1f879fb9f4915e94d0fdb4c316754005f9b4c8785d329f72801c17f26b94b46",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/19 - DR-XY30477 - Midol - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY30477"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1ZbdzvXQQXmhaC2e3QCrPfovYqmZqroIY/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-dd4fda26d7fad6cd",
+      "assigned_group": "Ibuprofen",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ibuprofen/DRP-2960 - Unbranded - dd4fda26.pdf",
+      "sha256": "dd4fda26d7fad6cdb728b1510933efed753fea9e5759d2d053c72bd649f4cdeb",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ibuprofen/07 - DRP-2960 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-2960"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1RryT8_VkN4HbEBxCC2gy3obWSWSZvY9g/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-82f512a47096fc5f",
+      "assigned_group": "Ibuprofen",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Ibuprofen/DRP-8549 - PARABUFEN - 82f512a4.pdf",
+      "sha256": "82f512a47096fc5fbab082943d022e6760a1cc78495bdb7efc3b3482789c1e62",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/13 - DRP-8549 - PARABUFEN - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-8549"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1rM7VzwT3IV-dTjfCz0qajU9PMYReDA2k/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-be74c7d169a1b712",
+      "assigned_group": "Cetirizine",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DRP-13730 - Allerkid - be74c7d1.pdf",
+      "sha256": "be74c7d169a1b712ec39c17c7f42140270ccb9af8265f0137980be810264969e",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/05 - DRP-13730 - Allerkid - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-13730",
+        "DRP-13729"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1ZS_apF63hbLBGUBZTUN8qf9McbYXzIZ1/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1MaWnp7fAJM8doGr_qqdW1UPSfSBANjJ7/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-864171a57af8d006",
+      "assigned_group": "Cetirizine",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DRP-740 - Alletrin - 864171a5.pdf",
+      "sha256": "864171a57af8d00685017e8aae0093541e9c45c05907bc004ba7f6cec794f20e",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/15 - DRP-740 - Alletrin - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-740",
+        "DRP-6229"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1afAKv-Z7MF2vNSqFUgs43HDqpz7vlmSg/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1sPje80KDLaAh8s9Vnsaa_eUuO2eORcTA/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-b507bdf99e7850ba",
+      "assigned_group": "Cetirizine",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DRP-14187 - Alnix - b507bdf9.pdf",
+      "sha256": "b507bdf99e7850babea0ca949968b08d921b0283ab42a3317817dfcf4609ecb5",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/06 - DRP-14187 - Alnix - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-14187"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1oNeX4Rfdi5dodnb0P9fwMJKa_piY7Le-/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-52abcc7aa34adb8a",
+      "assigned_group": "Cetirizine",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DR-XY35936 - H-ONE - 52abcc7a.pdf",
+      "sha256": "52abcc7aa34adb8a26e14334310db3d48687b74de61030832afdef85bacc5663",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/04 - DR-XY35936 - H-ONE - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY35936"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Ptpk3MjQK59bbDR0KTSic9S0QNJ5KsN0/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-cd4e2791327c747e",
+      "assigned_group": "Cetirizine",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DRP-7405 - Unbranded - cd4e2791.pdf",
+      "sha256": "cd4e2791327c747e8e3b8e69af1a6079a5ccd9d4de7b2ddc7e94602ffa0187c1",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/11 - DRP-7405 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7405"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1swMYKkI5atUt233EpN_RZyOYyiNq8kZA/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-5cdbbf5fcd2ba76a",
+      "assigned_group": "Cetirizine",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DR-XY45911 - Unbranded - 5cdbbf5f.pdf",
+      "sha256": "5cdbbf5fcd2ba76ae22a2962648fed85eb09e70b060b91ff426888d64b117d30",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/10 - DR-XY45911 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY45911"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1GUgCKUvX_8RX1JtH5t_6eUfCM0gLJWkr/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-0589dac4983771a1",
+      "assigned_group": "Cetirizine",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DR-XY48304 - Simtec - 0589dac4.pdf",
+      "sha256": "0589dac4983771a19c5c73ed28ba6a490e048f8fcfe6d935801914d003a4bbda",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/07 - DR-XY48304 - Simtec - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY48304"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1q2j_BCLOIlMrFvLjlVugF4LmDmXtOMJ8/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-76e38de935e0109f",
+      "assigned_group": "Cetirizine",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DRP-3689-01 - Unbranded - 76e38de9.pdf",
+      "sha256": "76e38de935e0109fae6752f2085f78efe823f9d0e625b658e6155d785ccdd31f",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/18 - DRP-3689-01 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-3689-01"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1lKXX-OwQikMcE_WT9oTuZsXk5X0H277m/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-24491c1c302732de",
+      "assigned_group": "Cetirizine",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DR-XY43686 - One-Cet - 24491c1c.pdf",
+      "sha256": "24491c1c302732de02bb1d47700d677084876dda5a769697fc197e1158ce1582",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/17 - DR-XY43686 - One-Cet - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY43686"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1eMZS31p3D_sYNgZ_XsM45UmfyjwnMi7-/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-45125218bc836980",
+      "assigned_group": "Cetirizine",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Cetirizine/DRP-8727-03 - Cetirilife - 45125218.pdf",
+      "sha256": "45125218bc8369803ae5eef9b442a6b1de4aab30fef1feabb966d55e575dbd42",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/19 - DRP-8727-03 - Cetirilife - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-8727-03"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Xe9aW9PWGk6m7gpCu2Ojc74laOaGwznM/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-7c62b1c80564b035",
+      "assigned_group": "Cetirizine",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Cetirizine/DRP-9294 - Cetrisaph-OD - 7c62b1c8.pdf",
+      "sha256": "7c62b1c80564b03592dd7de6761c0e20353c7d11e9795a18d20ab2ef2b5e1b2b",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Cetirizine/01 - DRP-9294 - Cetrisaph-OD - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-9294"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/118Wz9RDlIWGwtWRndutxO5Ob0bOSknk-/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-add8528560b47736",
+      "assigned_group": "Ambroxol",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-1206 - Broloxin - add85285.pdf",
+      "sha256": "add8528560b4773659681b4cb2d5a7f92643a1bbf3599a35e3e117744e16a994",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/15 - DRP-1206 - Broloxin - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-1206"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1FJRigTWGe_wCErp1Wdgw4meARCa9OmFQ/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-63d3fd59215a0c25",
+      "assigned_group": "Ambroxol",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DR-XY27723 - Sybron - 63d3fd59.pdf",
+      "sha256": "63d3fd59215a0c256740f71f167ba3cbf60c37ef5c48a7114e229f55fdd4d46d",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/01 - DR-XY27723 - Sybron - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY27723"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1XKaJx9w-P0NE6xdH04-mqPjg09JtMffw/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-c3d305c92ba97d23",
+      "assigned_group": "Ambroxol",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DR-XY33112 - Broxitrol - c3d305c9.pdf",
+      "sha256": "c3d305c92ba97d2328123cfcb251aab61c21f56c0ca790f7ddf9a3f2c6cd5f6e",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/02 - DR-XY33112 - Broxitrol - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY33112",
+        "DR-XY33561"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1xo4Lh312akW9H2S8tIoyFNzleyLP_1_y/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1rzqbYIDARxGt4RZSOQGx-NgipRbMpp9v/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-7deb00b9ad41d8ca",
+      "assigned_group": "Ambroxol",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-8068 - Unbranded - 7deb00b9.pdf",
+      "sha256": "7deb00b9ad41d8ca8e6a0936f4664bac6497186080acc9d097ec3a7f83b81b5d",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/10 - DRP-8068 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-8068",
+        "DRP-8067"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1BqrtrRbMxbK5b6dkW1QQLLefYHN7M_Jr/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1yx34JcFAE4SowWbjZMT0FOpEuowXVfeX/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-bdbad7115184b77f",
+      "assigned_group": "Ambroxol",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-10864 - Expel OD - bdbad711.pdf",
+      "sha256": "bdbad7115184b77f75f55a9ea53bf9d185e6476f3a019ee0360362e7627a77f8",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/07 - DRP-10864 - Expel OD - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-10864"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1u3-oXIysvshXTOLTIDggwfG3jx8mHNey/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-dbd88114731300a2",
+      "assigned_group": "Ambroxol",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DR-XY23628 - Mucosolin - dbd88114.pdf",
+      "sha256": "dbd88114731300a2c48151209ceb9ac95ed44016f122cba2521e4d9a6b353ecf",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/06 - DR-XY23628 - Mucosolin - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY23628"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1y_zmiSA3Bo12qq81AQ6LY7MnPohIceLd/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-195b89535763da3b",
+      "assigned_group": "Ambroxol",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-7015 - Ambrolem - 195b8953.pdf",
+      "sha256": "195b89535763da3b979f2e8db7c3830a7079f9fa88246aa6eec95ba5b7dcce10",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/16 - DRP-7015 - Ambrolem - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7015"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1vSV50E16L1ct5Ag4K4dE2XLtQ3s5Ep1T/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-ddc9bb212dff1c4e",
+      "assigned_group": "Ambroxol",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-7167 - Ambrolem - ddc9bb21.pdf",
+      "sha256": "ddc9bb212dff1c4e609f2e405d72ff62b5c60b6197a77b28a145b360c61ce5b7",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/18 - DRP-7167 - Ambrolem - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7167"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1e9YtzxFl0P6rjvajRqgpSzHAFxkKRdZM/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-76e3bcc4ced12242",
+      "assigned_group": "Ambroxol",
+      "slot": 9,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-13913 - Expel - 76e3bcc4.pdf",
+      "sha256": "76e3bcc4ced1224254ee56bfbdd7e6eb8298de7585722b8c21342777f961a58a",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/05 - DRP-13913 - Expel - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-13913",
+        "DRP-13915"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/18JjJjKgsdxTrP8dmybQeSvW_EfNmTiXE/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1-TiDzTXFdzP16yWNQ6AN12D46uss9juw/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-29002b50c33c5ff9",
+      "assigned_group": "Ambroxol",
+      "slot": 10,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Ambroxol/DRP-525 - Amectuss - 29002b50.pdf",
+      "sha256": "29002b50c33c5ff9749dc34abc746b2342d751db1b2f3428264a9f1a9fb65711",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/13 - DRP-525 - Amectuss - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-525",
+        "DRP-664"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1GbOQZ69-bY6GXV8NnEC-d6CmFrqhjfTQ/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1uzPtP9m13qQEXjFA5th7Uvn-XnrzW9zP/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-d132368224be7657",
+      "assigned_group": "Ambroxol",
+      "slot": 11,
+      "slot_type": "Redistributed",
+      "selected_file": "PDFs/Ambroxol/DRP-8651 - Broxamed-30 - d1323682.pdf",
+      "sha256": "d132368224be76579ccf40038d683e73cfd8b20baf17c214c6bc4436d5d99b48",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Ambroxol/12 - DRP-8651 - Broxamed-30 - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-8651"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1p7D8ARK4axBq24VG2nwSw1Ck2zge9aeT/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-04c6196436c095f3",
+      "assigned_group": "Dextromethorphan",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DR-XY34979 - Tusedex - 04c61964.pdf",
+      "sha256": "04c6196436c095f373d8cf242b6aee5a77e0387b786a66a7f0e9c553581cc3b6",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Paracetamol/12 - DR-XY34979 - Tusedex - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY34979"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1PKJ2ErA6WGHpb3rYUb-kgsO4078h0jMu/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-c40a8071fd1a29e6",
+      "assigned_group": "Dextromethorphan",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DRP-8225 - Mucotuss - c40a8071.pdf",
+      "sha256": "c40a8071fd1a29e6bc16d2fc5dc717ee58d616ceaf2bc6a7ce72e5d5de521e60",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Dextromethorphan/05 - DRP-8225 - Mucotuss - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-8225"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1OlIB9RKYnwSe4QJkcHGy8Deyi0KG4PCj/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-2468bece0498ea2f",
+      "assigned_group": "Dextromethorphan",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DRP-7137 - Menthodex-DM - 2468bece.pdf",
+      "sha256": "2468bece0498ea2f550d232da965b613816101968480f8a36f8d7cd458b75e85",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Dextromethorphan/11 - DRP-7137 - Menthodex-DM - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7137"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1-Rrl-IU6Yf94nFe-VlB_tjFqpiCvyzy7/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-23fb6c256a7e35db",
+      "assigned_group": "Dextromethorphan",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DRP-7145 - Mucolem Plus - 23fb6c25.pdf",
+      "sha256": "23fb6c256a7e35dbccfeb310dbb213a6d0e6cfcd82ca40d987c8d162b8db0ef6",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Phenylephrine/15 - DRP-7145 - Mucolem Plus - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7145"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1dyhHv5nIA-bj48tp89KzFnuc1XXB8fCN/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-c08384c76535f83b",
+      "assigned_group": "Dextromethorphan",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DR-5349 - Unbranded - c08384c7.pdf",
+      "sha256": "c08384c76535f83bb056b3ae38fd574c03dcb8001c42160badc8c9ac3770412b",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Dextromethorphan/07 - DR-5349 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-5349"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/106tx1f0Gab2nG7PVIET0iBS08YCu9sc-/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-afe5bb63c9a68fb9",
+      "assigned_group": "Dextromethorphan",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DR-XY35351 - Flemex - afe5bb63.pdf",
+      "sha256": "afe5bb63c9a68fb916f1feda8c7ebee836da169907ac1a524305cee985d606bd",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Dextromethorphan/03 - DR-XY35351 - Flemex - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY35351"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/10ZKaYLN97yipSuS5LaV5IkV-pTFaN0ar/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-c53394c85b9bf35a",
+      "assigned_group": "Dextromethorphan",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Dextromethorphan/DRP-7131 - Menthodex-DM - c53394c8.pdf",
+      "sha256": "c53394c85b9bf35a470c899433e4ca8877a75f81ec78239b7d07da2b4b9a08b0",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Dextromethorphan/12 - DRP-7131 - Menthodex-DM - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-7131"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1jRFScdjZbWYpH79V9w3eDMXYQ_WIWCuv/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-7c78a28d484e3022",
+      "assigned_group": "Clotrimazole",
+      "slot": 1,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DRP-3179-03 - Clotrifix - 7c78a28d.pdf",
+      "sha256": "7c78a28d484e3022a71da1d3456389b1d35c45112e68d2c426cbfd45f9066cfe",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/03 - DRP-3179-03 - Clotrifix - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-3179-03"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1-KuF5OQdaseZX0k38Z6QXjAUXKbWc_qF/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-ee41ff6baa2a5016",
+      "assigned_group": "Clotrimazole",
+      "slot": 2,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DRP-3179 - Canison - ee41ff6b.pdf",
+      "sha256": "ee41ff6baa2a50160ecdd4f914f7eedab2ad9a2db615f3b66483016a0e41d4f7",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/02 - DRP-3179 - Canison - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-3179"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/19TpyLQ_9F12NObhRWxvin_6QrQQHWkz5/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-448e9d5af68c5543",
+      "assigned_group": "Clotrimazole",
+      "slot": 3,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DRP-11339 - Novamet - 448e9d5a.pdf",
+      "sha256": "448e9d5af68c55433a735c94ccd5a44509231e615ab12bbbaa6b179b564313a8",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/10 - DRP-11339 - Novamet - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-11339"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1Hz2Ki8JWbTEaBsQ_lp94kN8fTtjpha4n/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-216449e88f26ae8b",
+      "assigned_group": "Clotrimazole",
+      "slot": 4,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DR-XY47618 - Canesten - 216449e8.pdf",
+      "sha256": "216449e88f26ae8b4624194ba1ea164e06cd0aded46c77ad8766c276e50ba17b",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/07 - DR-XY47618 - Canesten - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-XY47618"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1ZRjRz4L9_JyYUokUHsZAEUdFkgnwerbS/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-681dbb5049d9a214",
+      "assigned_group": "Clotrimazole",
+      "slot": 5,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DR-8992 - Canesten - 681dbb50.pdf",
+      "sha256": "681dbb5049d9a214ed45077f8d6e110e1700a840e9471e46f66d0dd32b60f44c",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/05 - DR-8992 - Canesten - PIL_01.pdf",
+      "fda_registrations": [
+        "DR-8992",
+        "DR-XY42700"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/12Xbcr0Mvgc7trgAVrhMG-lKVRsxyWsKT/view?usp=drivesdk",
+        "https://drive.google.com/file/d/1T_bcnFHzVpzpNkhxgY8CkuIiiYx81AUo/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-3cac9a80a32a327b",
+      "assigned_group": "Clotrimazole",
+      "slot": 6,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DRP-10554 - Unbranded - 3cac9a80.pdf",
+      "sha256": "3cac9a80a32a327b927f62b7189e9902d48f5a7a1f64d4a8e91c2b061303f59e",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/01 - DRP-10554 - Unbranded - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-10554"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/11clRx1BzSHvRRQvFlQvPsfhvezd_0kI4/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-6cf8ea5777cc9434",
+      "assigned_group": "Clotrimazole",
+      "slot": 7,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DRP-3179-04 - Zodiclo - 6cf8ea57.pdf",
+      "sha256": "6cf8ea5777cc94347d6df590c77759758237bc34e84067c6d3ea4630e20d61cd",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/08 - DRP-3179-04 - Zodiclo - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-3179-04"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1iymfPh9eZGz89_u9d2HEM7ZWcfYXBHsL/view?usp=drivesdk"
+      ]
+    },
+    {
+      "leaflet_id": "PIL-a36fae11dd621f38",
+      "assigned_group": "Clotrimazole",
+      "slot": 8,
+      "slot_type": "Base",
+      "selected_file": "PDFs/Clotrimazole/DRP-14344 - Destrimole - a36fae11.pdf",
+      "sha256": "a36fae11dd621f3825203f9fec84b28c42e64723157e8868b5293f567ab519f1",
+      "source_library_pdf": "../Archive/FDA PILs/Portal PIL Collection/Clotrimazole/04 - DRP-14344 - Destrimole - PIL_01.pdf",
+      "fda_registrations": [
+        "DRP-14344"
+      ],
+      "fda_pil_urls": [
+        "https://drive.google.com/file/d/1z-N7Xep1NXJ4z6h_UyP8ujZ1MREjkYoG/view?usp=drivesdk"
+      ]
+    }
+  ]
+}

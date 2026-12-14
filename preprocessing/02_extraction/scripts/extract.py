@@ -11,7 +11,7 @@ import unicodedata
 import pymupdf as pdf
 from PIL import Image
 
-from .corpus import MANIFESTS, json_filename, read_json, resolved_child, write_json
+from medileaf.corpus import MANIFESTS, json_filename, read_json, resolved_child, write_json
 
 
 @lru_cache(maxsize=2)
@@ -248,10 +248,10 @@ def make_page(page, entry, native_only=False):
       'review_flags':list(dict.fromkeys(reasons)), 'native_character_count':len(text),
     }
 
-def extract_document(entry, repo, native_only):
+def extract_document(entry, repo, native_only, page_extractor=make_page):
     path = resolved_child(repo, entry["source_pdf"])
     with pdf.open(path) as document:
-        pages = [make_page(page, entry, native_only) for page in document]
+        pages = [page_extractor(page, entry, native_only) for page in document]
     canonical = SEP.join(p["text"] for p in pages)
     offset = 0
     for page in pages:
