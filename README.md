@@ -52,3 +52,7 @@ python -m medileaf extract --output data/processed/regenerated
 For text PDFs on another platform, install `.[pdf]` and run with `--native-only`. Pages needing OCR are marked for follow-up.
 
 The [Step 3 manifest](data/manifests/step3_manifest.csv) records eligibility and source evidence. The [extraction report](reports/extraction_summary.md) and [page review queue](reports/extraction_review_queue.csv) record the outstanding review. See [data access and provenance](docs/data_access.md) for the local payloads and source terms.
+
+## Passage preparation
+
+See the [rebuild instructions and offset conventions](docs/passages.md), [quality report](reports/passage_qc.md) and [manual review queue](reports/passage_review.csv).
