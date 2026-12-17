@@ -1,0 +1,16 @@
+{
+  "snapshot_id": "fda-step3-final-100-2026-12-15-v1",
+  "research_manifest_sha256": "f1d165502b6ec249eed5eecd21e5c9eba7e307d1dc87adca838ed1a9ba8c9d99",
+  "leaflets": 100,
+  "pages": 133,
+  "page_methods": {
+    "native_pdf": 71,
+    "ocr": 56,
+    "tesseract": 6
+  },
+  "extraction_flagged_pages": 120,
+  "tesseract_comparison_pages": 133,
+  "matching_normalized_text_groups": 0,
+  "quarantined_leaflets": 1,
+  "clinical_review_status": "pending"
+}

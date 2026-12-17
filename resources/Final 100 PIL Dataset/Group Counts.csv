@@ -1,0 +1,11 @@
+﻿medicine_group,pool,available_unique_pils,base_slots_filled,unused_base_slots,extra_slots_received,final_pils
+Paracetamol,Retained core,27,10,0,1,11
+Phenylephrine,Retained core,14,10,0,1,11
+Loratadine,Swapped-in reserve,13,10,0,1,11
+Loperamide,Retained core,8,8,2,0,8
+Carbocisteine,Swapped-in reserve,17,10,0,1,11
+Ibuprofen,Retained core,11,10,0,1,11
+Cetirizine,Retained core,18,10,0,1,11
+Ambroxol,Retained core,11,10,0,1,11
+Dextromethorphan,Retained core,7,7,3,0,7
+Clotrimazole,Retained core,8,8,2,0,8
