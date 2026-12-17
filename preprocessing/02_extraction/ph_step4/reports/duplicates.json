@@ -1,0 +1,36 @@
+[
+  {
+    "text_sha256": "baaa6ba43b77eb8e5355f4d6601fa2dffdd5bef2e6acf4c9ac8f1dac79d61cbc",
+    "occurrences": [
+      {
+        "leaflet_id": "PIL-0998c68fdeb64205",
+        "group": "Paracetamol",
+        "page": 2,
+        "product_ids": [
+          "DR-XY45681"
+        ],
+        "source_pdf": "PDFs/Paracetamol/DR-XY45681 - Unbranded - 0998c68f.pdf",
+        "source_pdf_sha256": "0998c68fdeb6420570872564f80e1900e75505c6aef7242cf842873bdfbe6177",
+        "start": 4090,
+        "end": 7371,
+        "text_sha256": "baaa6ba43b77eb8e5355f4d6601fa2dffdd5bef2e6acf4c9ac8f1dac79d61cbc",
+        "release_status": "released"
+      },
+      {
+        "leaflet_id": "PIL-47cfd417277cbdf8",
+        "group": "Paracetamol",
+        "page": 2,
+        "product_ids": [
+          "DR-XY46873",
+          "DRHR-1756"
+        ],
+        "source_pdf": "PDFs/Paracetamol/DR-XY46873 - Unbranded - 47cfd417.pdf",
+        "source_pdf_sha256": "47cfd417277cbdf8c91040c1ff35192ab09a69714ba72a0bb6e2dcef2145ca6c",
+        "start": 4111,
+        "end": 7392,
+        "text_sha256": "baaa6ba43b77eb8e5355f4d6601fa2dffdd5bef2e6acf4c9ac8f1dac79d61cbc",
+        "release_status": "released"
+      }
+    ]
+  }
+]

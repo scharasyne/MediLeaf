@@ -1,0 +1,3 @@
+# Generated working copies. Rebuild them from the frozen sources and inputs.
+/outputs/held/
+/.step4-build-*/

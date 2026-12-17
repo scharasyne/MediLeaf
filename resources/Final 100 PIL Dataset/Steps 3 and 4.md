@@ -25,4 +25,4 @@ Visual checks sampled all ten groups and investigated sparse text and OCR disagr
 
 Second-reviewer and pharmacist checks remain pending. Use the source pages to resolve uncertain readings and the prior product or formulation conflicts before using those passages as study evidence.
 
-The [Step 5 environment](../MediLeaf/rag/README.md) contains the pinned setup and offline smoke test.
+The [Step 5 environment](../../rag/README.md) contains the pinned setup and offline smoke test. The [retrieval evaluation workflow](../../experiments/model_evaluation/README.md) documents the notebooks built from this extraction.

@@ -1,0 +1,54 @@
+{
+  "total_queries": 50,
+  "dev_queries": 15,
+  "test_queries": 35,
+  "population_counts": {
+    "pregnancy": 28,
+    "pediatric": 22
+  },
+  "question_type_counts": {
+    "single_passage": 35,
+    "multi_passage": 9,
+    "unanswerable": 6
+  },
+  "information_need_counts": {
+    "conditional_use": 12,
+    "age_restriction": 9,
+    "contraindication": 8,
+    "weight_dosage": 7,
+    "unanswerable_missing_info": 6,
+    "fetal_risk": 3,
+    "trimester_restriction": 3,
+    "administration": 1,
+    "adverse_effects": 1
+  },
+  "dev_medication_families": [
+    "Carbocisteine",
+    "Clotrimazole",
+    "Dextromethorphan"
+  ],
+  "test_medication_families": [
+    "Ambroxol",
+    "Cetirizine",
+    "Ibuprofen",
+    "Loperamide",
+    "Loratadine",
+    "Paracetamol",
+    "Phenylephrine"
+  ],
+  "max_cross_split_query_tfidf_sim": 0.5232,
+  "total_qrels": 1282,
+  "qrel_grade_counts": {
+    "0": 1220,
+    "2": 2,
+    "3": 60
+  },
+  "evidence_role_counts": {
+    "mandatory": 53,
+    "alternative": 7,
+    "supporting": 2
+  },
+  "test_queries_sha256": "d3a0599e0aec8fbbf96d74cd2b7e0e50bd8fafcc67ee2dd19159e5ba34023e85",
+  "test_qrels_sha256": "1e992c25b1bd4066807afdf63533ebdb759b9ed927e4850d123b1ae3db1f2c6c",
+  "review_status": "draft_pending_pharmacist_review"
+}

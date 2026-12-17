@@ -1,0 +1,39 @@
+{
+  "status": "provisional_dev_only",
+  "review_status": "draft_pending_pharmacist_review",
+  "input_sha256": {
+    "chunks.jsonl": "1f7c66a60dcbc4763b05ac2a53d00743f37c277f3f3a064809deab944e885192",
+    "queries_dev.jsonl": "26334dc31a52812ab670e16600619ef9e86ff21067d7247e4a6cfa39bcfb5d09",
+    "qrels_dev.tsv": "046e2cc45a94f838c8dc117c2e92f806501f46a034c8abab854f0203e8dcedf2",
+    "queries_test.jsonl": "5312314bac9cdc1b552379d57cfde1d7e5cf8142bdf8d77c4b1145b4218d3bcd"
+  },
+  "binary_relevance_threshold": 1,
+  "cutoffs": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "timing_repetitions": 3,
+  "model_revisions": {
+    "sentence-transformers/all-mpnet-base-v2": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "BAAI/bge-large-en-v1.5": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+    "intfloat/e5-small-v2": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+    "pritamdeka/S-PubMedBert-MS-MARCO": "96786c7024f95c5aac7f2b9a18086c7b97b23036",
+    "Lianglab/PharmBERT-uncased": "20b8db73163cb79a3cac62791a69da3c2a60ba9f"
+  },
+  "device": "cpu",
+  "torch_threads": 2,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "python": "3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "versions": {
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.22.2",
+    "torch": "2.15.0",
+    "rank-bm25": "0.2.2",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  }
+}
