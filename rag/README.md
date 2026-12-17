@@ -42,4 +42,4 @@ Download the two public model snapshots into `.venv/rag-models` with the pinned 
 & .venv/rag/Scripts/python.exe rag/build_corpus.py extract
 ```
 
-See the [corpus and extraction notes](../../Final%20100%20PIL%20Dataset/Steps%203%20and%204.md) for the selection scope and review status.
+See the [corpus and extraction notes](../resources/Final%20100%20PIL%20Dataset/Steps%203%20and%204.md) for the selection scope and review status.

@@ -19,6 +19,7 @@ MediLeaf is a patient information leaflet corpus and extraction pipeline for an 
 | `data/processed/v1/screened/` | Local JSON for the 59-leaflet screened track |
 | `data/processed/v1/direct/` | Local JSON for the 117-leaflet direct track |
 | [Preprocessing](preprocessing/README.md) | Step-specific scripts, datasets, and audit reports |
+| [Model evaluation](experiments/model_evaluation/README.md) | Numbered notebooks, benchmark outputs, and results from the initial development run |
 | `docs/` | Implementation guide and source policy |
 
 ## Verify the public checkout
@@ -54,3 +55,22 @@ python -m medileaf extract --output data/processed/regenerated
 For text PDFs on another platform, install `.[pdf]` and run with `--native-only`. Pages needing OCR are marked for follow-up.
 
 The [Step 3 manifest](data/manifests/step3_manifest.csv) records eligibility and source evidence. The [extraction report](preprocessing/02_extraction/reports/extraction_summary.md) and [page review queue](preprocessing/02_extraction/reports/extraction_review_queue.csv) record the outstanding review. See [data access and provenance](docs/data_access.md) for the local payloads and source terms.
+
+## Web Search Prototype
+
+The prototype indexes the evaluation passage corpus (`experiments/model_evaluation/revised_leaflet_benchmark/chunks.jsonl`) using `intfloat/e5-small-v2` (revision `ffb93f3bd4047442299a41ebb6fa998a38507c52`) and serves a local search API and web UI.
+
+1. **Build the passage index** (saves normalized vectors to `data/index/embeddings.npy` and row-aligned chunk IDs to `data/index/chunk_ids.json`):
+
+```bash
+PYTHONPATH=src ./venv/bin/python -m medileaf.search.build_index
+```
+
+2. **Start the search API and web UI**:
+
+```bash
+HF_HUB_OFFLINE=1 PYTHONPATH=src ./venv/bin/python -m medileaf.search.server
+```
+
+Then open <http://127.0.0.1:8000> in your browser.
+

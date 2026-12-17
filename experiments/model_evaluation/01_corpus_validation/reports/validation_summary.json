@@ -1,0 +1,26 @@
+{
+  "total_leaflets": 100,
+  "validated_leaflets": 99,
+  "critical_excluded_leaflets": 1,
+  "structural_error_count": 0,
+  "status_counts": {
+    "VALIDATED_WITH_FLAGS": 96,
+    "VALIDATED_CLEAN": 3,
+    "CRITICAL_EXCLUDED": 1
+  },
+  "native_pdf_jaccard_min": 1.0,
+  "near_duplicate_pairs_ge_085": 12,
+  "has_pregnancy_terms_count": 67,
+  "has_contraindication_terms_count": 82,
+  "has_negation_terms_count": 98,
+  "clinical_review_note": "Automated validation verified structure, hashes, and extraction flags; pharmacist clinical review remains pending.",
+  "excluded_records": [
+    {
+      "leaflet_id": "PIL-3e3e2f99e3427fb8",
+      "primary_product_id": "DRP-15669",
+      "brand": "Totalgesic",
+      "group": "Paracetamol",
+      "quarantine_reason": "Low-resolution annotated artwork. Safety-critical text is garbled after OCR."
+    }
+  ]
+}

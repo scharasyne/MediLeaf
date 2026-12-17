@@ -1,0 +1,7 @@
+{
+  "model_name": "intfloat/e5-small-v2",
+  "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+  "corpus_path": "experiments/model_evaluation/revised_leaflet_benchmark/chunks.jsonl",
+  "num_chunks": 1176,
+  "embedding_dim": 384
+}

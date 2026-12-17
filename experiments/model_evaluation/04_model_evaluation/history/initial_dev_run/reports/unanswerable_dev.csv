@@ -1,0 +1,8 @@
+model,query_id,top1_chunk_id,top1_score,top1_judgment
+BM25,Q046,PIL-f3b6650f22928000__c0003,13.9914,0
+sentence-transformers/all-mpnet-base-v2,Q046,PIL-f84498a87f2d7367__c0009,0.4835,-1
+sentence-transformers/all-MiniLM-L6-v2,Q046,PIL-f3b6650f22928000__c0010,0.4524,-1
+BAAI/bge-large-en-v1.5,Q046,PIL-23fb6c256a7e35db__c0012,0.6572,-1
+intfloat/e5-small-v2,Q046,PIL-48af773e5e661f92__c0021,0.836,0
+pritamdeka/S-PubMedBert-MS-MARCO,Q046,PIL-a71bf017878fa393__c0008,0.896,-1
+Lianglab/PharmBERT-uncased,Q046,PIL-38373d89c39f466b__c0013,0.7647,-1

@@ -1,0 +1,20 @@
+{
+  "registration_assessment_date": "2026-12-17",
+  "requires_recorded_live_fda_review": false,
+  "leaflets": 100,
+  "source_pages": 133,
+  "registration_mappings": {
+    "supported_by_fda_ph_archive": 101,
+    "held": 13
+  },
+  "transcription_pages": {
+    "pending": 118,
+    "verified": 12,
+    "partial": 3
+  },
+  "released_leaflets": 7,
+  "released_page_occurrences": 10,
+  "released_unique_pages": 9,
+  "held_leaflets": 93,
+  "duplicate_page_groups": 1
+}

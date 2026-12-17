@@ -1,5 +1,7 @@
 # English leaflet preprocessing
 
+For the frozen Philippine FDA collection, see the [Step 4 transcription and registration workflow](02_extraction/ph_step4/README.md) and its [release summary](02_extraction/ph_step4/reports/summary.json).
+
 **Use [04_final/outputs/chunks_100_english.jsonl](04_final/outputs/chunks_100_english.jsonl)** for the pregnancy retrieval study. This release has 100 English leaflets, 210 pages and 2,286 passages. The [quality report](04_final/reports/QC.md) records the checks and the remaining manual review.
 
 | Step | Instructions and executable script | Data and review files |

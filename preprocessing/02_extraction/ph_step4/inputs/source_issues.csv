@@ -1,0 +1,12 @@
+leaflet_id,source_pdf_sha256,reason_code,finding
+PIL-5cdbbf5fcd2ba76a,5cdbbf5fcd2ba76ae22a2962648fed85eb09e70b060b91ff426888d64b117d30,printed_concentration_conflict,The shared page 1 gives the companion oral drops as 2.5 mg/mL in the heading and 2.5 mg/5 mL in the registration block.
+PIL-38373d89c39f466b,38373d89c39f466b725ae06fd93e6802edd747acc781a977041aa18386d7035d,printed_concentration_conflict,Page 1 gives the oral drops as 50 mg per 5 mL in the heading and 50 mg per mL in the formulation.
+PIL-bdbad7115184b77f,bdbad7115184b77f75f55a9ea53bf9d185e6476f3a019ee0360362e7627a77f8,printed_registration_unresolved,The artwork names Expel OD for the Philippine market. Page 2 leaves the registration as DRP-XXXX.
+PIL-3e3e2f99e3427fb8,3e3e2f99e3427fb85da914de75a3b8749d644d75d8558055d7e2e4108259f9c5,unreadable_original_artwork,Original artwork has annotations and illegible text. Obtain a readable approved leaflet before transcribing this record.
+PIL-ee41ff6baa2a5016,ee41ff6baa2a50160ecdd4f914f7eedab2ad9a2db615f3b66483016a0e41d4f7,printed_brand_conflict,The Canison heading and Trimacort product description appear on the same page.
+PIL-7c78a28d484e3022,7c78a28d484e3022a71da1d3456389b1d35c45112e68d2c426cbfd45f9066cfe,printed_brand_conflict,The Clotrifix heading and Trimacort product description appear on the same page.
+PIL-6cf8ea5777cc9434,6cf8ea5777cc94347d6df590c77759758237bc34e84067c6d3ea4630e20d61cd,printed_brand_conflict,The Zodiclo heading and Trimacort product description appear on the same page.
+PIL-109128fab9312f31,109128fab9312f31455ab0b20503e0d77348959a943fbd6a11e6c1c80060b684,printed_registration_unresolved,The printed registration has a blank suffix. The archived guide could not match the displayed number to the selected registration.
+PIL-db38bd589fa3934a,db38bd589fa3934a8cf37ac3790b1af6c4ece5be6a4c45a22b313252666a0fe3,printed_dosage_form_conflict,Page 1 labels the product a capsule and the formulation says each tablet. The full registration number is absent.
+PIL-f84498a87f2d7367,f84498a87f2d73677dfd381bf741456e42bf35054ae8d9fb5ea27f2df14ba26d,printed_registration_unresolved,The prior guide could not identify the full registration number on either artwork sheet.
+PIL-0552c73215c5ac18,0552c73215c5ac1848c08e842ab14ffea839b786a6028029def9ffab29a817d8,printed_brand_conflict,Page 1 prints Symeril. The selected registration and manifest call the product Diaflu.

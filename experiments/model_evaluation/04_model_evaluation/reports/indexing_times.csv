@@ -1,0 +1,8 @@
+model,indexing_time_s,loaded_from_cache
+BM25,0.0193,False
+sentence-transformers/all-mpnet-base-v2,0.0021,True
+sentence-transformers/all-MiniLM-L6-v2,0.0018,True
+BAAI/bge-large-en-v1.5,0.0025,True
+intfloat/e5-small-v2,0.0019,True
+pritamdeka/S-PubMedBert-MS-MARCO,0.0021,True
+Lianglab/PharmBERT-uncased,0.0026,True

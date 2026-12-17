@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediLeaf — Medication Leaflet Assistant</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: #f0fdfa;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --danger-text: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container { max-width: 880px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 1.25rem; }
+    header h1 { margin: 0 0 0.25rem; font-size: 1.75rem; color: var(--accent); }
+    header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .controls { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; flex-wrap: wrap; }
+    .controls input {
+      flex: 1; min-width: 240px; padding: 0.75rem 1rem; font-size: 1rem;
+      border: 1px solid var(--border); border-radius: 8px; background: var(--surface);
+    }
+    .controls select {
+      padding: 0.75rem; font-size: 0.92rem; border: 1px solid var(--border);
+      border-radius: 8px; background: var(--surface); color: var(--text);
+    }
+    .controls button {
+      padding: 0.75rem 1.25rem; font-size: 1rem; font-weight: 600; border: none;
+      border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer;
+    }
+    .controls button:hover:not(:disabled) { background: var(--accent-hover); }
+    .controls button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .status { margin: 1rem 0; padding: 0.85rem 1rem; border-radius: 8px; font-size: 0.95rem; display: none; }
+    .status.loading { display: block; background: var(--accent-soft); border: 1px solid #99f6e4; color: var(--accent-hover); }
+    .status.error { display: block; background: var(--danger-bg); border: 1px solid var(--danger-border); color: var(--danger-text); }
+    .panel {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1.25rem; margin-top: 1rem;
+    }
+    .question-box { font-weight: 600; font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--text); }
+    .answer-box { font-size: 1rem; white-space: pre-wrap; margin: 0; }
+    .limitations {
+      margin-top: 0.75rem; padding: 0.65rem 0.85rem; border-radius: 6px;
+      background: #fffbeb; border: 1px solid #fde68a; font-size: 0.9rem; color: #92400e;
+    }
+    .sources-title { margin: 1.25rem 0 0.5rem; font-size: 1rem; font-weight: 700; }
+    .source-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 8px; padding: 0.9rem 1rem; margin-bottom: 0.65rem;
+    }
+    .source-head { font-weight: 700; font-size: 0.95rem; margin-bottom: 0.25rem; }
+    .source-meta { font-size: 0.84rem; color: var(--muted); margin-bottom: 0.45rem; }
+    details summary { cursor: pointer; font-size: 0.88rem; font-weight: 600; color: var(--accent); }
+    .passage-text {
+      margin-top: 0.5rem; padding: 0.75rem; background: var(--bg);
+      border-radius: 6px; white-space: pre-wrap; font-size: 0.88rem;
+    }
+    .research-details {
+      margin-top: 1.5rem; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1rem 1.25rem;
+    }
+    .research-meta { font-size: 0.85rem; color: var(--muted); margin: 0.6rem 0 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MediLeaf</h1>
+      <p>Evidence-grounded medication leaflet assistant for pregnancy and pediatric safety.</p>
+    </header>
+
+    <form id="ask-form" class="controls">
+      <input id="query-input" type="text" placeholder="Ask a medication question..." autocomplete="off" required />
+      <select id="strategy-select" title="Retrieval Strategy">
+        <option value="R1">R1: BM25</option>
+        <option value="R2">R2: Dense (E5)</option>
+        <option value="R3" selected>R3: Hybrid (RRF)</option>
+        <option value="R4">R4: BM25 + Rerank</option>
+        <option value="R5">R5: Dense + Rerank</option>
+        <option value="R6">R6: Hybrid + Rerank</option>
+      </select>
+      <button id="ask-btn" type="submit">Ask</button>
+    </form>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <div id="conversation"></div>
+  </div>
+
+  <script>
+    const form = document.getElementById("ask-form");
+    const input = document.getElementById("query-input");
+    const strategySelect = document.getElementById("strategy-select");
+    const btn = document.getElementById("ask-btn");
+    const statusEl = document.getElementById("status");
+    const convEl = document.getElementById("conversation");
+    let lastQuery = "";
+
+    function setStatus(type, msg) {
+      statusEl.className = type ? `status ${type}` : "status";
+      statusEl.textContent = msg || "";
+    }
+
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderResponse(data) {
+      const sourcesHtml = (data.supporting_sources || []).map(s => {
+        const pages = (s.source_pages && s.source_pages.length) ? `p. ${s.source_pages.join(", ")}` : "N/A";
+        const ing = (s.active_ingredients || []).join(", ") || "N/A";
+        const str = (s.strength || []).join(", ") || "N/A";
+        const form = (s.formulation || []).join(", ") || "N/A";
+        return `
+          <div class="source-card">
+            <div class="source-head">[${s.citation_number}] ${esc(s.medicine_name)}</div>
+            <div class="source-meta">
+              <strong>Active Ingredient:</strong> ${esc(ing)} |
+              <strong>Strength:</strong> ${esc(str)} |
+              <strong>Formulation:</strong> ${esc(form)} |
+              <strong>Page:</strong> ${esc(pages)} |
+              <strong>Chunk ID:</strong> ${esc(s.chunk_id)}
+            </div>
+            <details>
+              <summary>View original passage text</summary>
+              <div class="passage-text">${esc(s.text)}</div>
+            </details>
+          </div>
+        `;
+      }).join("");
+
+      const rd = data.retrieval_details || {};
+      const allPassagesHtml = (rd.passages || []).map(p => `
+        <div class="source-card">
+          <div class="source-head">#${p.retrieval_rank} · ${esc(p.medication_name)} (${esc(p.chunk_id)})</div>
+          <div class="source-meta">
+            Retrieval score: ${Number(p.retrieval_score).toFixed(4)}
+            ${p.reranking_score != null ? ` | Rerank score: ${Number(p.reranking_score).toFixed(4)}` : ""}
+          </div>
+          <div class="passage-text">${esc(p.text)}</div>
+        </div>
+      `).join("");
+
+      convEl.innerHTML = `
+        <div class="panel">
+          <div class="question-box">Q: ${esc(data.query)}</div>
+          <p class="answer-box">${esc(data.answer)}</p>
+          ${data.limitations ? `<div class="limitations"><strong>Note:</strong> ${esc(data.limitations)}</div>` : ""}
+        </div>
+
+        ${sourcesHtml ? `<div class="sources-title">Supporting Sources</div>${sourcesHtml}` : ""}
+
+        <details class="research-details">
+          <summary>Retrieval Details</summary>
+          <div class="research-meta">
+            <strong>Strategy:</strong> ${esc(rd.strategy)} |
+            <strong>Guardrail Status:</strong> ${esc(rd.guardrail_status)} |
+            <strong>Retrieval:</strong> ${Number(rd.retrieval_latency_ms || 0).toFixed(1)} ms |
+            <strong>Generation:</strong> ${Number(rd.generation_latency_ms || 0).toFixed(1)} ms
+          </div>
+          ${allPassagesHtml}
+        </details>
+      `;
+    }
+
+    async function runAsk(query) {
+      lastQuery = query;
+      setStatus("loading", "Retrieving leaflet evidence and generating answer...");
+      btn.disabled = true;
+      strategySelect.disabled = true;
+
+      try {
+        const resp = await fetch("/api/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query, strategy: strategySelect.value }),
+        });
+        const data = await resp.json();
+        if (!resp.ok) throw new Error(data.error || `Request failed (${resp.status})`);
+        setStatus("", "");
+        renderResponse(data);
+      } catch (err) {
+        setStatus("error", err.message || "Failed to generate answer.");
+      } finally {
+        btn.disabled = false;
+        strategySelect.disabled = false;
+      }
+    }
+
+    async function waitUntilReady() {
+      input.disabled = true;
+      btn.disabled = true;
+      strategySelect.disabled = true;
+      setStatus("loading", "Connecting to MediLeaf & Gemini... Please wait before asking.");
+
+      while (true) {
+        try {
+          const resp = await fetch("/api/health");
+          const data = await resp.json();
+          if (resp.ok && data.retriever_ready) {
+            setStatus("", "");
+            input.disabled = false;
+            btn.disabled = false;
+            strategySelect.disabled = false;
+            input.focus();
+            break;
+          }
+        } catch (_) {
+          // Server still starting up
+        }
+        await new Promise(r => setTimeout(r, 1000));
+      }
+    }
+
+    waitUntilReady();
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      if (!q) return setStatus("error", "Please enter a question.");
+      runAsk(q);
+    });
+
+    strategySelect.addEventListener("change", () => {
+      if (lastQuery) runAsk(lastQuery);
+    });
+  </script>
+</body>
+</html>
